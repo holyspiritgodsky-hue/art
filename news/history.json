@@ -1246,7 +1246,31 @@
           "up_probability": null
         }
       ],
-      "outcome": null
+      "outcome": {
+        "reviewed_at": "2026-12-04T15:48:42+08:00",
+        "top1_sector": "通信",
+        "top1_close_change_pct": -0.3311,
+        "top1_correct": false,
+        "top3_up_count": 2,
+        "ranked_sector_results": [
+          {
+            "name": "通信",
+            "close_change_pct": -0.3311,
+            "up": false
+          },
+          {
+            "name": "计算机",
+            "close_change_pct": 1.2043,
+            "up": true
+          },
+          {
+            "name": "机械设备",
+            "close_change_pct": 0.1978,
+            "up": true
+          }
+        ],
+        "basis": "按预测行业指数预测日收盘价是否高于前一交易日收盘价判定；不代表个股或实际交易收益。"
+      }
     },
     {
       "prediction_at": "2026-12-04T09:20:53+08:00",
