@@ -1247,6 +1247,35 @@
         }
       ],
       "outcome": null
+    },
+    {
+      "prediction_at": "2026-12-04T09:20:53+08:00",
+      "trading_date": "2026-12-04",
+      "market_date": "2026-12-03",
+      "mode": "live_forecast",
+      "ranked_sectors": [
+        "电子",
+        "机械设备",
+        "计算机"
+      ],
+      "ranked_sector_details": [
+        {
+          "name": "电子",
+          "score": 93.1,
+          "up_probability": null
+        },
+        {
+          "name": "机械设备",
+          "score": 87.6,
+          "up_probability": null
+        },
+        {
+          "name": "计算机",
+          "score": 77.7,
+          "up_probability": null
+        }
+      ],
+      "outcome": null
     }
   ],
   "backtests": [
