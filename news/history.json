@@ -1299,7 +1299,31 @@
           "up_probability": null
         }
       ],
-      "outcome": null
+      "outcome": {
+        "reviewed_at": "2026-12-07T15:48:48+08:00",
+        "top1_sector": "电子",
+        "top1_close_change_pct": -3.867,
+        "top1_correct": false,
+        "top3_up_count": 0,
+        "ranked_sector_results": [
+          {
+            "name": "电子",
+            "close_change_pct": -3.867,
+            "up": false
+          },
+          {
+            "name": "机械设备",
+            "close_change_pct": -3.8621,
+            "up": false
+          },
+          {
+            "name": "计算机",
+            "close_change_pct": -1.8659,
+            "up": false
+          }
+        ],
+        "basis": "按预测行业指数预测日收盘价是否高于前一交易日收盘价判定；不代表个股或实际交易收益。"
+      }
     },
     {
       "prediction_at": "2026-12-07T08:53:46+08:00",
