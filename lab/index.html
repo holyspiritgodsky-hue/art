@@ -1,0 +1,238 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#111815">
+  <title>创投实验室 — 换个位置，看见投资</title>
+  <style>
+    :root{--ink:#15201b;--night:#111815;--paper:#f3f1e8;--panel:#faf8f0;--muted:#58665d;--line:#d1d6c9;--lime:#d9ff73;--mono:Consolas,"SFMono-Regular",monospace}
+    *{box-sizing:border-box}
+    html{scroll-behavior:smooth}
+    body{margin:0;background:var(--paper);color:var(--ink);font-family:"PingFang SC","Microsoft YaHei",system-ui,sans-serif}
+    a{color:inherit;text-decoration:none}button,select{font:inherit;color:inherit}button{cursor:pointer}button:focus-visible,a:focus-visible,select:focus-visible{outline:3px solid #648300;outline-offset:4px}
+    h1,h2,h3,p{margin:0}svg{display:block;max-width:100%}.wrap{width:min(1260px,calc(100% - 96px));margin-inline:auto}
+    .mono{font:600 11px/1.45 var(--mono);letter-spacing:.13em}.top{background:var(--night);color:var(--paper)}.nav{display:flex;align-items:center;justify-content:space-between;gap:24px;min-height:75px;border-bottom:1px solid #344038}
+    .brand{display:flex;align-items:center;gap:12px;font-size:17px;font-weight:750;white-space:nowrap}.brand small{display:block;color:#a1afa3;font:600 9px var(--mono);letter-spacing:.14em;margin-top:4px}.mark{display:grid;place-items:center;width:34px;height:34px;border-radius:50%;background:var(--lime);color:var(--night);flex:none}
+    nav{display:flex;align-items:center;gap:30px;font-size:13px;color:#d7ded3}nav a:hover{color:var(--lime)}.edition{color:var(--lime);white-space:nowrap}
+    .hero{display:grid;grid-template-columns:1.08fr 1fr;align-items:center;min-height:490px;gap:26px;padding-block:37px 44px}.hero-copy{position:relative;z-index:1}.kicker{display:flex;align-items:center;gap:10px;color:var(--lime);margin-bottom:21px}.light{width:7px;height:7px;border-radius:50%;background:var(--lime);box-shadow:0 0 13px #d9ff7380}
+    h1{font-size:clamp(52px,7.15vw,105px);letter-spacing:-.085em;line-height:1.08;font-weight:900;margin-left:-.065em;white-space:nowrap}.hero h1 span{display:block;color:var(--lime)}.intro{font-size:15px;color:#c0cbbf;line-height:1.85;max-width:460px;margin:24px 0}.cta{display:inline-flex;align-items:center;gap:34px;padding:11px 15px;background:var(--lime);color:var(--ink);font-size:13px;font-weight:800}.cta:hover{background:white}
+    .scope{margin:0;position:relative;border:1px solid #3b4a40;background:#17231c;overflow:hidden}.scope svg{width:100%;height:auto}.scope figcaption,.scope-label{position:absolute;z-index:1;color:#b7c6b7}.scope-label{top:14px;left:15px;color:var(--lime)}.scope figcaption{bottom:13px;right:15px}
+    .strip{background:var(--lime);border-bottom:1px solid var(--ink)}.strip .wrap{display:flex;align-items:center;gap:15px;min-height:39px;font-size:12px}.strip .mono{border-right:1px solid #8ca54f;padding-right:15px;white-space:nowrap}
+    .content{padding-block:49px 65px;display:grid;grid-template-columns:minmax(0,1.75fr) minmax(0,1fr);gap:32px;align-items:start}.section{min-width:0;scroll-margin-top:18px}.section .mono{color:var(--muted)}.section h2{font-size:clamp(27px,3.35vw,46px);letter-spacing:-.07em;line-height:1.12;margin:6px 0 10px}.sub{font-size:13px;color:var(--muted);line-height:1.65;margin-bottom:16px}
+    .book{border:1px solid var(--ink);background:var(--panel);box-shadow:4px 4px 0 #d9ddd0}.controls{display:flex;gap:12px;align-items:center;justify-content:space-between;padding:10px 12px;border-bottom:1px solid var(--line)}.filters{display:flex;gap:5px;flex-wrap:wrap}.filters button{background:transparent;border:1px solid transparent;padding:6px 9px;font-size:12px;border-radius:3px}.filters button:hover{border-color:var(--line)}.filters button[aria-pressed=true]{background:var(--ink);color:var(--lime)}.controls select{background:var(--paper);border:1px solid var(--line);border-radius:3px;padding:6px;font-size:12px;max-width:100%}
+    .board{list-style:none;padding:0;margin:0}.entry{display:grid;grid-template-columns:32px 34px minmax(0,1fr) auto 15px;gap:10px;align-items:center;padding:13px 13px;border-bottom:1px solid var(--line);min-height:64px}.entry:hover{background:#eaf0dd}.rank{font:600 13px var(--mono);color:var(--muted)}.entry:first-child .rank{color:#406007}.avatar{display:grid;place-items:center;width:34px;height:34px;background:#e5e8dc;border:1px solid #d0d8c5;border-radius:50%;font:700 13px var(--mono)}.company{display:block;font-size:14px;font-weight:800}.desc{display:block;font-size:11px;color:var(--muted);margin-top:4px;line-height:1.4}.market{font-size:11px;color:var(--muted);white-space:nowrap}.entry a{font-size:14px}.entry a:hover{text-decoration:underline}
+    .empty{padding:23px 13px;color:var(--muted);font-size:13px}.method{padding:9px 12px;color:var(--muted);font-size:11px;line-height:1.6}.method summary{cursor:pointer;width:fit-content;color:var(--ink)}.method p{margin-top:5px}
+    .feature{background:var(--ink);color:var(--paper);padding:17px 18px 15px;position:relative;border:1px solid var(--ink);overflow:hidden}.feature .mono{color:var(--lime)}.feature h3{font-size:clamp(22px,2.15vw,30px);line-height:1.15;letter-spacing:-.045em;margin:9px 0 6px}.feature p{color:#ced7ca;font-size:12px;line-height:1.6;max-width:24em}.feature-number{font:800 clamp(39px,5.5vw,75px)/1 var(--mono);letter-spacing:-.09em;color:var(--lime);margin:12px 0 8px}.feature-number small{font:700 12px sans-serif;letter-spacing:.02em;margin-left:8px}.case-btn{display:flex;width:100%;justify-content:space-between;align-items:center;text-align:left;border:0;border-top:1px solid #526257;background:none;color:inherit;padding:9px 0 0;margin-top:13px;font-size:12px;font-weight:750}.case-btn:hover{color:var(--lime)}.secondary{border:1px solid var(--line);border-top:0;background:#e9eade;padding:10px 13px;color:var(--ink);margin:0}.secondary:hover{background:var(--lime);color:var(--ink)}
+    .portfolio{grid-column:1/-1;border-top:1px solid var(--ink);padding-top:27px;margin-top:5px}.holdings{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,270px),1fr));gap:1px;background:var(--line);border:1px solid var(--line);list-style:none;margin:0;padding:0}.holdings li{display:flex;flex-direction:column;align-items:flex-start;background:var(--panel);padding:16px;gap:7px}.holdings h3{font-size:17px;line-height:1.45}.holdings .mono{color:#426020}.holdings p,.pending p,.pending li{color:var(--muted);font-size:12px;line-height:1.65}.holdings a,.pending a{font-size:12px;font-weight:750;text-decoration:underline;text-underline-offset:3px}.holdings a{margin-top:auto;padding-top:4px}.pending{margin-top:13px;padding:11px 13px;background:#e9eade;border:1px solid var(--line)}.pending summary{cursor:pointer;font-size:13px;font-weight:750}.pending p{margin-top:8px}.pending ul{padding-left:19px;margin:6px 0 0}.pending li+li{margin-top:5px}
+    footer{border-top:1px solid var(--line);color:var(--muted);font-size:12px}footer .wrap{display:flex;justify-content:space-between;gap:15px;padding-block:19px}
+    dialog{border:1px solid var(--ink);padding:0;background:var(--panel);color:var(--ink);width:min(620px,calc(100% - 32px));max-height:85vh;box-shadow:8px 8px 0 #395146}dialog::backdrop{background:#111815b8}.dialog-inner{padding:25px}.dialog-top{display:flex;justify-content:space-between;align-items:center;gap:15px;margin-bottom:12px}.close{border:1px solid var(--line);background:none;padding:4px 10px;font-size:13px}.close:hover{background:var(--lime)}.dialog-inner h2{font-size:clamp(23px,5vw,34px);line-height:1.25;margin-bottom:14px}.dialog-inner p,.dialog-inner li{font-size:14px;line-height:1.75}.dialog-inner ul{padding-left:20px}.dialog-inner li+li{margin-top:8px}.source{display:inline-block;text-decoration:underline;text-underline-offset:3px;margin-top:12px;font-size:14px;font-weight:750}
+    @media(max-width:930px){.wrap{width:calc(100% - 48px)}.hero{min-height:0}.content{gap:22px}.entry{gap:7px;padding-inline:9px}.controls{padding-inline:8px}}
+    @media(max-width:740px){.wrap{width:calc(100% - 32px)}.nav{min-height:64px;gap:12px}.edition{display:none}nav{gap:13px;font-size:12px}.brand{font-size:15px;gap:7px}.mark{width:29px;height:29px}.hero{grid-template-columns:1fr;gap:26px;padding-block:33px 26px}h1{font-size:clamp(48px,12vw,80px)}.intro{margin-block:17px}.scope{max-width:590px}.content{grid-template-columns:1fr;gap:35px;padding-block:33px 40px}}
+    @media(max-width:360px){.brand small{display:none}nav{gap:8px;font-size:11px}h1{font-size:44px}.entry{grid-template-columns:25px 27px minmax(0,1fr) auto 12px;gap:5px}.avatar{width:27px;height:27px}.controls{flex-wrap:wrap}}
+    @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+  </style>
+  <link rel="stylesheet" href="experience.css">
+</head>
+<body id="top">
+  <header class="top">
+    <div class="wrap nav">
+      <a class="brand" href="#top"><span class="mark" aria-hidden="true"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"><circle cx="12" cy="12" r="8"/><path d="M12 1v8m0 6v8M1 12h8m6 0h8"/><circle cx="12" cy="12" r="2"/></svg></span><span>创投实验室<small>VENTURE LAB</small></span></a>
+      <nav aria-label="主导航"><a href="#meeting">投资实验</a><a href="#watchlist">行业观察</a><a href="archive.html">投资档案</a></nav>
+      <span class="edition mono">VENTURE LAB / 01</span>
+    </div>
+    <div class="wrap hero">
+      <div class="hero-copy">
+        <p class="kicker mono"><span class="light"></span> AN INTERACTIVE VENTURE LAB</p>
+        <h1 class="lab-title">换个角度，<span>观测未来。</span></h1>
+        <p class="intro">这一次，你坐在投资人一侧。了解一家企业，做出选择，再改变条件，看看未来会如何变化。</p>
+        <a class="cta" href="#meeting">开始一场投资实验 <span aria-hidden="true">↘</span></a>
+        <p class="hero-caption">无需注册 · 示例企业 · 约 3 分钟</p>
+      </div>
+      <div class="quick-lab">
+        <div class="quick-head"><span class="mono">QUICK EXPERIMENT / 01</span><span class="quick-dot">● LIVE</span></div>
+        <p class="quick-eyebrow">先试一个小问题</p>
+        <h2>后续融资，你的股权<br>会发生什么？</h2>
+        <p class="quick-description">调整原有持股和新投资者持股，看看融资后你的股权如何变化。</p>
+        <label class="quick-control" for="quick-initial-share"><span>你原来的持股</span><strong id="quick-initial-value">70%</strong></label>
+        <input id="quick-initial-share" type="range" min="0" max="100" step="1" value="70">
+        <div class="quick-scale"><span>0%</span><span>100%</span></div>
+        <label class="quick-control quick-control-next" for="quick-dilution"><span>新投资者融资后持股</span><strong id="quick-dilution-value">10%</strong></label>
+        <input id="quick-dilution" type="range" min="0" max="50" step="1" value="10">
+        <div class="quick-scale"><span>0%</span><span>50%</span></div>
+        <div class="quick-result"><span>你剩下的持股</span><strong id="quick-share">63%</strong></div>
+        <p class="quick-foot" id="quick-formula">70% ×（1 − 10%），假设老股东按比例稀释。</p>
+        <a href="#meeting" class="quick-next">把这个问题带进会议室 <span aria-hidden="true">↗</span></a>
+        <noscript><p class="quick-foot">启用 JavaScript 后可调整比例。</p></noscript>
+      </div>
+    </div>
+  </header>
+  <div class="strip"><div class="wrap"><span class="mono">THE EXPERIMENT</span><span>一场会谈，一次选择，多种可能。</span></div></div>
+  <main>
+    <section class="experience wrap" id="meeting" aria-labelledby="meeting-title">
+      <div class="experience-heading">
+        <div><h2 id="meeting-title">现在，轮到你来判断。</h2></div>
+      </div>
+      <div class="meeting-grid">
+        <article class="brief-card">
+          <div class="card-top"><span>企业档案</span><span class="sample-tag">虚构案例</span></div>
+          <div class="case-symbol" aria-hidden="true"><span>V</span><i></i></div>
+          <p class="case-category">智能设备 / 企业服务</p>
+          <h3>青禾智能</h3>
+          <p class="brief-intro">一家为小型工厂提供设备监测服务的创业公司，希望融资扩大销售团队。</p>
+          <div class="case-facts">
+            <div><span>上一年收入</span><strong>1,000 <small>万元</small></strong></div>
+            <div><span>本轮计划融资</span><strong>200 <small>万元</small></strong></div>
+            <div><span>企业提出的投前估值</span><strong>800 <small>万元</small></strong></div>
+          </div>
+          <p class="case-note">企业、数据及对话均为虚构。</p>
+        </article>
+        <div class="meeting-table">
+          <div class="card-top"><span>现场提问</span><span class="seat"><i></i> 你是投资人</span></div>
+          <h3>你想先了解什么？</h3>
+          <p class="meeting-intro">选择问题，听听企业怎么说。</p>
+          <div class="questions" aria-label="向企业代表提问">
+            <button type="button" class="question" data-question="business" aria-pressed="false"><span>01</span> 客户为什么买单？ <b>↗</b></button>
+            <button type="button" class="question" data-question="risk" aria-pressed="false"><span>02</span> 目前最大的风险？ <b>↗</b></button>
+            <button type="button" class="question" data-question="funding" aria-pressed="false"><span>03</span> 这笔钱怎么用？ <b>↗</b></button>
+          </div>
+          <div class="answer" aria-live="polite">
+            <span class="answer-label">企业代表 / 模拟回答</span>
+            <p id="meeting-answer">“你好，欢迎来到会谈。你可以先问我几个问题，再决定是否投资。”</p>
+          </div>
+          <p class="question-count" id="question-count">已了解 0 / 3 个问题</p>
+        </div>
+      </div>
+      <form class="decision-form" id="investment-form">
+        <div class="decision-header">
+          <div><h3>是否投资？</h3></div>
+        </div>
+        <div class="decision-options" role="group" aria-label="你的投资决定">
+          <button class="decision-invest" id="invest-button" type="submit" name="decision" value="invest" formnovalidate>是，投资 200 万元</button>
+          <button class="decision-decline" type="submit" name="decision" value="decline" formnovalidate>暂时不投</button>
+        </div>
+        <details class="terms-edit" id="investment-terms">
+          <summary>调整投资金额和估值</summary>
+          <div class="terms">
+            <label>拟投入金额 <span>万元</span><input id="investment" type="number" min="1" max="100000" step="any" value="200" required></label>
+            <label>投前估值 <span>万元</span><input id="pre-money" type="number" min="1" max="1000000" step="any" value="800" required></label>
+            <p>假设本轮只有你增资入股，不含其他投资人和特殊条款。</p>
+          </div>
+        </details>
+        <p class="form-error" id="form-error" role="status"></p>
+        <noscript><p class="form-error">此体验需要启用 JavaScript；下方观察名单仍可浏览说明。</p></noscript>
+      </form>
+      <section class="result-panel" id="experiment-result" aria-labelledby="result-title" hidden>
+        <div class="result-heading"><div><h3 id="result-title" tabindex="-1">你的选择，一种可能。</h3></div></div>
+        <div class="result-summary" id="decision-summary" aria-live="polite"></div>
+        <div class="projection-heading">
+          <div><h4>从现在，到十年后</h4></div>
+        </div>
+        <p class="projection-status" id="projection-status" role="status"></p>
+        <ol class="projection-steps" aria-label="十年情景推演过程">
+          <li hidden><span>现在</span><p id="projection-start"></p></li>
+          <li hidden><span>第 5 年</span><p id="projection-five"></p></li>
+          <li hidden><span>第 10 年</span><p id="projection-ten"></p></li>
+          <li hidden><span>投资结果</span><p id="projection-stake"></p></li>
+        </ol>
+        <div id="result-final" hidden>
+        <div class="result-grid">
+          <div><span>十年后企业年收入</span><strong id="future-revenue"></strong><small id="future-revenue-unit"></small></div>
+          <div><span>十年后企业股权价值</span><strong id="future-value"></strong><small id="future-value-unit"></small></div>
+          <div><span id="equity-label">稀释后持股比例</span><strong id="future-equity"></strong><small id="equity-unit"></small></div>
+          <div class="stake-result"><span id="stake-label">股权对应价值</span><strong id="stake-value"></strong><small id="stake-unit"></small></div>
+        </div>
+        <p class="result-caveat">结果基于假设，不是预测；股权价值不等于现金收益。</p>
+        <div class="decision-header assumptions-heading">
+          <div><h3>改变条件，看看另一种未来。</h3></div>
+          <p>调整后结果自动更新。</p>
+        </div>
+        <div class="assumptions">
+          <label><span>年均收入增长率 <strong id="growth-value">27%</strong></span><input id="growth" type="range" min="-10" max="300" step="1" value="27"><small>前 3 年翻倍，后 7 年增长 5%</small></label>
+          <label><span>十年后利润估值倍数 <strong id="multiple-value">20 倍</strong></span><input id="multiple" type="range" min="1" max="50" step="1" value="20"><small>净利润率假设为 20%</small></label>
+          <label><span>后续融资的累计稀释 <strong id="dilution-value">25%</strong></span><input id="dilution" type="range" min="0" max="50" step="1" value="25"><small>老股东按比例稀释</small></label>
+        </div>
+        <div class="comparison"><span>对照情景</span><p id="comparison-text"></p><small>同样的投资选择，假设年增长 10%、净利润率 20%、利润估值 7.5 倍、累计稀释 25%；仅供比较，不是预测。</small></div>
+        <details class="calculation"><summary>查看计算和假设</summary><div id="calculation-detail"></div><p>假设没有净债务，且融资金额不改变增长假设；未考虑优先权、其他股权变化、税费、分红及退出限制。</p></details>
+        <div class="reflection"><a href="#investment-form">重新选择 ↑</a></div>
+        </div>
+      </section>
+    </section>
+    <div class="library-heading wrap"><p class="eyebrow">MORE TO EXPLORE / 东亚创投观察</p><h2>从实验，走向真实世界。</h2><p>观察东亚企业，探索不同的行业。</p></div>
+  <div class="wrap content">
+    <section class="section" id="watchlist">
+      <p class="mono">01 / INDUSTRY WATCH</p>
+      <h2>东亚行业观察</h2>
+      <p class="sub">首期观察名单 · 序号代表本期研究顺序，不是融资额或投资价值排名。</p>
+      <div class="book">
+        <div class="controls">
+          <div class="filters" role="group" aria-label="行业筛选">
+            <button type="button" data-sector="ai" aria-pressed="true">AI 与模型</button>
+            <button type="button" data-sector="robotics" aria-pressed="false">机器人</button>
+          </div>
+          <select id="market" aria-label="按市场筛选">
+            <option value="all">全部市场</option><option value="cn">中国大陆</option><option value="jp">日本</option><option value="kr">韩国</option>
+          </select>
+        </div>
+        <ol class="board" id="board" aria-live="polite"></ol>
+        <noscript><p class="empty">启用 JavaScript 后即可查看和筛选观察名单。</p></noscript>
+        <details class="method"><summary>收录与排序说明</summary><p>首期选取三个市场的少量公开样本，不追求覆盖完整。编号是编辑研究顺序，筛选后保留原编号。来源链接指向企业官网；企业披露不等于独立验证。</p></details>
+      </div>
+    </section>
+  </div>
+  </main>
+  <footer><div class="wrap"><span>创投实验室 · 东亚创投观察</span><span>互动体验原型 · 不构成投资建议</span></div></footer>
+  <script>
+    const sectors = {
+      ai: [
+        ['SA', 'Sakana AI', 'jp', '东京 AI 研发与企业应用', 'https://sakana.ai/'],
+        ['DS', 'DeepSeek', 'cn', '模型、应用与开发者 API', 'https://www.deepseek.com/en/'],
+        ['UP', 'Upstage', 'kr', '企业语言模型与文档处理', 'https://upstage.ai/']
+      ],
+      robotics: [
+        ['UT', '宇树科技 · Unitree', 'cn', '四足与人形机器人', 'https://www.unitree.com/'],
+        ['MJ', 'Mujin', 'jp', '物流与工业自动化', 'https://mujin-corp.com/'],
+        ['RR', 'Rainbow Robotics', 'kr', '协作、移动与人形机器人', 'https://www.rainbow-robotics.com/en']
+      ]
+    };
+    const markets = {cn:'中国大陆', jp:'日本', kr:'韩国'};
+    const filters = [...document.querySelectorAll('[data-sector]')];
+    const market = document.querySelector('#market');
+    const board = document.querySelector('#board');
+    let active = 'ai';
+    function render() {
+      const rows = sectors[active].flatMap(([initials, name, region, description, url], index) => {
+        if (market.value !== 'all' && region !== market.value) return [];
+        const row = document.createElement('li');
+        row.className = 'entry';
+        row.innerHTML = `<span class="rank">${String(index + 1).padStart(2, '0')}</span><span class="avatar" aria-hidden="true"></span><div><strong class="company"></strong><span class="desc"></span></div><span class="market"></span><a target="_blank" rel="noopener noreferrer">↗</a>`;
+        row.querySelector('.avatar').textContent = initials;
+        row.querySelector('.company').textContent = name;
+        row.querySelector('.desc').textContent = description;
+        row.querySelector('.market').textContent = markets[region];
+        const link = row.querySelector('a');
+        link.href = url;
+        link.setAttribute('aria-label', `打开 ${name} 官网（新窗口）`);
+        return [row];
+      });
+      if (!rows.length) {
+        const empty = document.createElement('li');
+        empty.className = 'empty';
+        empty.textContent = '这个行业暂未收录该市场的企业。';
+        rows.push(empty);
+      }
+      board.replaceChildren(...rows);
+    }
+    filters.forEach(button => {
+      button.addEventListener('click', () => {
+        active = button.dataset.sector;
+        filters.forEach(filter => filter.setAttribute('aria-pressed', String(filter === button)));
+        render();
+      });
+    });
+    market.addEventListener('change', render);
+    render();
+  </script>
+  <script src="experience.js"></script>
+</body>
+</html>
