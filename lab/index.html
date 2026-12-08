@@ -14,7 +14,7 @@
     h1,h2,h3,p{margin:0}svg{display:block;max-width:100%}.wrap{width:min(1260px,calc(100% - 96px));margin-inline:auto}
     .mono{font:600 11px/1.45 var(--mono);letter-spacing:.13em}.top{background:var(--night);color:var(--paper)}.nav{display:flex;align-items:center;justify-content:space-between;gap:24px;min-height:75px;border-bottom:1px solid #344038}
     .brand{display:flex;align-items:center;gap:12px;font-size:17px;font-weight:750;white-space:nowrap}.brand small{display:block;color:#a1afa3;font:600 9px var(--mono);letter-spacing:.14em;margin-top:4px}.mark{display:grid;place-items:center;width:34px;height:34px;border-radius:50%;background:var(--lime);color:var(--night);flex:none}
-    nav{display:flex;align-items:center;gap:30px;font-size:13px;color:#d7ded3}nav a:hover{color:var(--lime)}.edition{color:var(--lime);white-space:nowrap}
+    nav{display:flex;align-items:center;gap:30px;font-size:13px;color:#d7ded3}nav a:hover{color:var(--lime)}
     .hero{display:grid;grid-template-columns:1.08fr 1fr;align-items:center;min-height:490px;gap:26px;padding-block:37px 44px}.hero-copy{position:relative;z-index:1}.kicker{display:flex;align-items:center;gap:10px;color:var(--lime);margin-bottom:21px}.light{width:7px;height:7px;border-radius:50%;background:var(--lime);box-shadow:0 0 13px #d9ff7380}
     h1{font-size:clamp(52px,7.15vw,105px);letter-spacing:-.085em;line-height:1.08;font-weight:900;margin-left:-.065em;white-space:nowrap}.hero h1 span{display:block;color:var(--lime)}.intro{font-size:15px;color:#c0cbbf;line-height:1.85;max-width:460px;margin:24px 0}.cta{display:inline-flex;align-items:center;gap:34px;padding:11px 15px;background:var(--lime);color:var(--ink);font-size:13px;font-weight:800}.cta:hover{background:white}
     .scope{margin:0;position:relative;border:1px solid #3b4a40;background:#17231c;overflow:hidden}.scope svg{width:100%;height:auto}.scope figcaption,.scope-label{position:absolute;z-index:1;color:#b7c6b7}.scope-label{top:14px;left:15px;color:var(--lime)}.scope figcaption{bottom:13px;right:15px}
@@ -28,7 +28,7 @@
     footer{border-top:1px solid var(--line);color:var(--muted);font-size:12px}footer .wrap{display:flex;justify-content:space-between;gap:15px;padding-block:19px}
     dialog{border:1px solid var(--ink);padding:0;background:var(--panel);color:var(--ink);width:min(620px,calc(100% - 32px));max-height:85vh;box-shadow:8px 8px 0 #395146}dialog::backdrop{background:#111815b8}.dialog-inner{padding:25px}.dialog-top{display:flex;justify-content:space-between;align-items:center;gap:15px;margin-bottom:12px}.close{border:1px solid var(--line);background:none;padding:4px 10px;font-size:13px}.close:hover{background:var(--lime)}.dialog-inner h2{font-size:clamp(23px,5vw,34px);line-height:1.25;margin-bottom:14px}.dialog-inner p,.dialog-inner li{font-size:14px;line-height:1.75}.dialog-inner ul{padding-left:20px}.dialog-inner li+li{margin-top:8px}.source{display:inline-block;text-decoration:underline;text-underline-offset:3px;margin-top:12px;font-size:14px;font-weight:750}
     @media(max-width:930px){.wrap{width:calc(100% - 48px)}.hero{min-height:0}.content{gap:22px}.entry{gap:7px;padding-inline:9px}.controls{padding-inline:8px}}
-    @media(max-width:740px){.wrap{width:calc(100% - 32px)}.nav{min-height:64px;gap:12px}.edition{display:none}nav{gap:13px;font-size:12px}.brand{font-size:15px;gap:7px}.mark{width:29px;height:29px}.hero{grid-template-columns:1fr;gap:26px;padding-block:33px 26px}h1{font-size:clamp(48px,12vw,80px)}.intro{margin-block:17px}.scope{max-width:590px}.content{grid-template-columns:1fr;gap:35px;padding-block:33px 40px}}
+    @media(max-width:740px){.wrap{width:calc(100% - 32px)}.nav{min-height:64px;gap:12px}nav{gap:13px;font-size:12px}.brand{font-size:15px;gap:7px}.mark{width:29px;height:29px}.hero{grid-template-columns:1fr;gap:26px;padding-block:33px 26px}h1{font-size:clamp(48px,12vw,80px)}.intro{margin-block:17px}.scope{max-width:590px}.content{grid-template-columns:1fr;gap:35px;padding-block:33px 40px}}
     @media(max-width:360px){.brand small{display:none}nav{gap:8px;font-size:11px}h1{font-size:44px}.entry{grid-template-columns:25px 27px minmax(0,1fr) auto 12px;gap:5px}.avatar{width:27px;height:27px}.controls{flex-wrap:wrap}}
     @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
   </style>
@@ -38,8 +38,7 @@
   <header class="top">
     <div class="wrap nav">
       <a class="brand" href="#top"><span class="mark" aria-hidden="true"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"><circle cx="12" cy="12" r="8"/><path d="M12 1v8m0 6v8M1 12h8m6 0h8"/><circle cx="12" cy="12" r="2"/></svg></span><span>创投实验室<small>VENTURE LAB</small></span></a>
-      <nav aria-label="主导航"><a href="#meeting">投资实验</a><a href="#watchlist">行业观察</a><a href="archive.html">投资档案</a></nav>
-      <span class="edition mono">VENTURE LAB / 01</span>
+      <nav aria-label="主导航"><a href="archive.html">投资档案</a><a href="story.html">我们的故事</a></nav>
     </div>
     <div class="wrap hero">
       <div class="hero-copy">
@@ -50,7 +49,6 @@
         <p class="hero-caption">无需注册 · 示例企业 · 约 3 分钟</p>
       </div>
       <div class="quick-lab">
-        <div class="quick-head"><span class="mono">QUICK EXPERIMENT / 01</span><span class="quick-dot">● LIVE</span></div>
         <p class="quick-eyebrow">先试一个小问题</p>
         <h2>后续融资，你的股权<br>会发生什么？</h2>
         <p class="quick-description">调整原有持股和新投资者持股，看看融资后你的股权如何变化。</p>
@@ -143,6 +141,14 @@
           <div class="stake-result"><span id="stake-label">股权对应价值</span><strong id="stake-value"></strong><small id="stake-unit"></small></div>
         </div>
         <p class="result-caveat">结果基于假设，不是预测；股权价值不等于现金收益。</p>
+        <div class="decision-share">
+          <button type="button" id="share-decision">分享我的选择</button>
+          <p id="decision-share-status" role="status"></p>
+          <div id="decision-share-preview" hidden>
+            <label for="decision-share-text">复制分享内容</label>
+            <textarea id="decision-share-text" readonly rows="3"></textarea>
+          </div>
+        </div>
         <div class="decision-header assumptions-heading">
           <div><h3>改变条件，看看另一种未来。</h3></div>
           <p>调整后结果自动更新。</p>
@@ -152,9 +158,40 @@
           <label><span>十年后利润估值倍数 <strong id="multiple-value">20 倍</strong></span><input id="multiple" type="range" min="1" max="50" step="1" value="20"><small>净利润率假设为 20%</small></label>
           <label><span>后续融资的累计稀释 <strong id="dilution-value">25%</strong></span><input id="dilution" type="range" min="0" max="50" step="1" value="25"><small>老股东按比例稀释</small></label>
         </div>
-        <div class="comparison"><span>对照情景</span><p id="comparison-text"></p><small>同样的投资选择，假设年增长 10%、净利润率 20%、利润估值 7.5 倍、累计稀释 25%；仅供比较，不是预测。</small></div>
         <details class="calculation"><summary>查看计算和假设</summary><div id="calculation-detail"></div><p>假设没有净债务，且融资金额不改变增长假设；未考虑优先权、其他股权变化、税费、分红及退出限制。</p></details>
-        <div class="reflection"><a href="#investment-form">重新选择 ↑</a></div>
+        <div class="next-actions">
+          <h3>下一步可以继续了解</h3>
+          <div class="next-actions-grid">
+            <button type="button" class="next-action" id="own-valuation-button" aria-expanded="false" aria-controls="own-valuation">试试我的企业未来估值</button>
+            <a class="next-action" href="#watchlist">看看其他企业</a>
+            <div class="next-action"><strong>电话沟通</strong><span>15221056162</span></div>
+          </div>
+          <section class="valuation-editor" id="own-valuation" aria-labelledby="own-valuation-title" hidden>
+            <h3 id="own-valuation-title">看看你的企业，十年后可能的价值</h3>
+            <div class="valuation-layout">
+              <div class="valuation-controls">
+                <label for="own-revenue">企业上一年收入（万元）</label>
+                <input id="own-revenue" type="number" min="0" max="1000000000" step="any" placeholder="输入年收入" required>
+                <p class="form-error" id="revenue-error" role="status"></p>
+                <label class="valuation-range" for="own-growth"><span>年均收入增长率 <strong id="own-growth-value">27%</strong></span></label>
+                <input id="own-growth" type="range" min="-10" max="300" step="1" value="27">
+                <label class="valuation-range" for="own-multiple"><span>十年后利润估值倍数 <strong id="own-multiple-value">20 倍</strong></span></label>
+                <input id="own-multiple" type="range" min="1" max="50" step="1" value="20">
+                <p class="valuation-assumption">净利润率按 20% 计算</p>
+              </div>
+              <div class="own-valuation-result" aria-live="polite">
+                <span>十年后企业股权价值</span>
+                <strong id="own-future-value">—</strong>
+                <button type="button" id="share-valuation" disabled>分享结果</button>
+                <p class="share-status" id="share-status" role="status"></p>
+              </div>
+            </div>
+            <div id="share-preview" hidden>
+              <label for="share-text">复制分享内容</label>
+              <textarea id="share-text" readonly rows="3"></textarea>
+            </div>
+          </section>
+        </div>
         </div>
       </section>
     </section>
@@ -184,7 +221,7 @@
     </section>
   </div>
   </main>
-  <footer><div class="wrap"><span>创投实验室 · 东亚创投观察</span><span>互动体验原型 · 不构成投资建议</span></div></footer>
+  <footer><div class="wrap"><span>创投实验室</span></div></footer>
   <script>
     const sectors = {
       ai: [
