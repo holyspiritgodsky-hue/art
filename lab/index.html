@@ -4,7 +4,7 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="theme-color" content="#111815">
-  <title>创投实验室 — 换个位置，看见投资</title>
+  <title>创投实验室 — 换个角度，观测未来</title>
   <style>
     :root{--ink:#15201b;--night:#111815;--paper:#f3f1e8;--panel:#faf8f0;--muted:#58665d;--line:#d1d6c9;--lime:#d9ff73;--mono:Consolas,"SFMono-Regular",monospace}
     *{box-sizing:border-box}
@@ -158,12 +158,10 @@
         </div>
       </section>
     </section>
-    <div class="library-heading wrap"><p class="eyebrow">MORE TO EXPLORE / 东亚创投观察</p><h2>从实验，走向真实世界。</h2><p>观察东亚企业，探索不同的行业。</p></div>
   <div class="wrap content">
     <section class="section" id="watchlist">
-      <p class="mono">01 / INDUSTRY WATCH</p>
       <h2>东亚行业观察</h2>
-      <p class="sub">首期观察名单 · 序号代表本期研究顺序，不是融资额或投资价值排名。</p>
+      <div class="watchlist-layout">
       <div class="book">
         <div class="controls">
           <div class="filters" role="group" aria-label="行业筛选">
@@ -177,6 +175,11 @@
         <ol class="board" id="board" aria-live="polite"></ol>
         <noscript><p class="empty">启用 JavaScript 后即可查看和筛选观察名单。</p></noscript>
         <details class="method"><summary>收录与排序说明</summary><p>首期选取三个市场的少量公开样本，不追求覆盖完整。编号是编辑研究顺序，筛选后保留原编号。来源链接指向企业官网；企业披露不等于独立验证。</p></details>
+      </div>
+      <div class="globe-panel">
+        <div class="earth" id="earth"></div>
+        <p class="earth-status" id="earthStatus" role="status"></p>
+      </div>
       </div>
     </section>
   </div>
@@ -234,5 +237,6 @@
     render();
   </script>
   <script src="experience.js"></script>
+  <script src="globe/globe.bundle.js" onerror="console.error('地球程序加载失败'); document.getElementById('earth').classList.add('earth-fallback'); document.getElementById('earthStatus').textContent = '地球程序加载失败。';"></script>
 </body>
 </html>
