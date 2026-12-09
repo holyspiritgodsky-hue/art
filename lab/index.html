@@ -23,13 +23,14 @@
     .book{border:1px solid var(--ink);background:var(--panel);box-shadow:4px 4px 0 #d9ddd0}.controls{display:flex;gap:12px;align-items:center;justify-content:space-between;padding:10px 12px;border-bottom:1px solid var(--line)}.filters{display:flex;gap:5px;flex-wrap:wrap}.filters button{background:transparent;border:1px solid transparent;padding:6px 9px;font-size:12px;border-radius:3px}.filters button:hover{border-color:var(--line)}.filters button[aria-pressed=true]{background:var(--ink);color:var(--lime)}.controls select{background:var(--paper);border:1px solid var(--line);border-radius:3px;padding:6px;font-size:12px;max-width:100%}
     .board{list-style:none;padding:0;margin:0}.entry{display:grid;grid-template-columns:32px 34px minmax(0,1fr) auto 15px;gap:10px;align-items:center;padding:13px 13px;border-bottom:1px solid var(--line);min-height:64px}.entry:hover{background:#eaf0dd}.rank{font:600 13px var(--mono);color:var(--muted)}.entry:first-child .rank{color:#406007}.avatar{display:grid;place-items:center;width:34px;height:34px;background:#e5e8dc;border:1px solid #d0d8c5;border-radius:50%;font:700 13px var(--mono)}.company{display:block;font-size:14px;font-weight:800}.desc{display:block;font-size:11px;color:var(--muted);margin-top:4px;line-height:1.4}.market{font-size:11px;color:var(--muted);white-space:nowrap}.entry a{font-size:14px}.entry a:hover{text-decoration:underline}
     .empty{padding:23px 13px;color:var(--muted);font-size:13px}.method{padding:9px 12px;color:var(--muted);font-size:11px;line-height:1.6}.method summary{cursor:pointer;width:fit-content;color:var(--ink)}.method p{margin-top:5px}
+    .board-label{padding:10px 13px;background:#eef0e6;border-bottom:1px solid var(--line);font-size:12px;font-weight:700;color:var(--muted)}.revenue{display:block;font-size:12px;font-weight:700;margin-top:5px}.entry{grid-template-columns:32px 34px minmax(0,1fr) auto}
     .feature{background:var(--ink);color:var(--paper);padding:17px 18px 15px;position:relative;border:1px solid var(--ink);overflow:hidden}.feature .mono{color:var(--lime)}.feature h3{font-size:clamp(22px,2.15vw,30px);line-height:1.15;letter-spacing:-.045em;margin:9px 0 6px}.feature p{color:#ced7ca;font-size:12px;line-height:1.6;max-width:24em}.feature-number{font:800 clamp(39px,5.5vw,75px)/1 var(--mono);letter-spacing:-.09em;color:var(--lime);margin:12px 0 8px}.feature-number small{font:700 12px sans-serif;letter-spacing:.02em;margin-left:8px}.case-btn{display:flex;width:100%;justify-content:space-between;align-items:center;text-align:left;border:0;border-top:1px solid #526257;background:none;color:inherit;padding:9px 0 0;margin-top:13px;font-size:12px;font-weight:750}.case-btn:hover{color:var(--lime)}.secondary{border:1px solid var(--line);border-top:0;background:#e9eade;padding:10px 13px;color:var(--ink);margin:0}.secondary:hover{background:var(--lime);color:var(--ink)}
     .portfolio{grid-column:1/-1;border-top:1px solid var(--ink);padding-top:27px;margin-top:5px}.holdings{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,270px),1fr));gap:1px;background:var(--line);border:1px solid var(--line);list-style:none;margin:0;padding:0}.holdings li{display:flex;flex-direction:column;align-items:flex-start;background:var(--panel);padding:16px;gap:7px}.holdings h3{font-size:17px;line-height:1.45}.holdings .mono{color:#426020}.holdings p,.pending p,.pending li{color:var(--muted);font-size:12px;line-height:1.65}.holdings a,.pending a{font-size:12px;font-weight:750;text-decoration:underline;text-underline-offset:3px}.holdings a{margin-top:auto;padding-top:4px}.pending{margin-top:13px;padding:11px 13px;background:#e9eade;border:1px solid var(--line)}.pending summary{cursor:pointer;font-size:13px;font-weight:750}.pending p{margin-top:8px}.pending ul{padding-left:19px;margin:6px 0 0}.pending li+li{margin-top:5px}
     footer{border-top:1px solid var(--line);color:var(--muted);font-size:12px}footer .wrap{display:flex;justify-content:space-between;gap:15px;padding-block:19px}
     dialog{border:1px solid var(--ink);padding:0;background:var(--panel);color:var(--ink);width:min(620px,calc(100% - 32px));max-height:85vh;box-shadow:8px 8px 0 #395146}dialog::backdrop{background:#111815b8}.dialog-inner{padding:25px}.dialog-top{display:flex;justify-content:space-between;align-items:center;gap:15px;margin-bottom:12px}.close{border:1px solid var(--line);background:none;padding:4px 10px;font-size:13px}.close:hover{background:var(--lime)}.dialog-inner h2{font-size:clamp(23px,5vw,34px);line-height:1.25;margin-bottom:14px}.dialog-inner p,.dialog-inner li{font-size:14px;line-height:1.75}.dialog-inner ul{padding-left:20px}.dialog-inner li+li{margin-top:8px}.source{display:inline-block;text-decoration:underline;text-underline-offset:3px;margin-top:12px;font-size:14px;font-weight:750}
     @media(max-width:930px){.wrap{width:calc(100% - 48px)}.hero{min-height:0}.content{gap:22px}.entry{gap:7px;padding-inline:9px}.controls{padding-inline:8px}}
     @media(max-width:740px){.wrap{width:calc(100% - 32px)}.nav{min-height:64px;gap:12px}nav{gap:13px;font-size:12px}.brand{font-size:15px;gap:7px}.mark{width:29px;height:29px}.hero{grid-template-columns:1fr;gap:26px;padding-block:33px 26px}h1{font-size:clamp(48px,12vw,80px)}.intro{margin-block:17px}.scope{max-width:590px}.content{grid-template-columns:1fr;gap:35px;padding-block:33px 40px}}
-    @media(max-width:360px){.brand small{display:none}nav{gap:8px;font-size:11px}h1{font-size:44px}.entry{grid-template-columns:25px 27px minmax(0,1fr) auto 12px;gap:5px}.avatar{width:27px;height:27px}.controls{flex-wrap:wrap}}
+    @media(max-width:360px){.brand small{display:none}nav{gap:8px;font-size:11px}h1{font-size:44px}.entry{grid-template-columns:25px 27px minmax(0,1fr) auto;gap:5px}.avatar{width:27px;height:27px}.controls{flex-wrap:wrap}}
     @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
   </style>
   <link rel="stylesheet" href="experience.css">
@@ -42,30 +43,24 @@
     </div>
     <div class="wrap hero">
       <div class="hero-copy">
-        <p class="kicker mono"><span class="light"></span> AN INTERACTIVE VENTURE LAB</p>
         <h1 class="lab-title">换个角度，<span>观测未来。</span></h1>
-        <p class="intro">这一次，你坐在投资人一侧。了解一家企业，做出选择，再改变条件，看看未来会如何变化。</p>
-        <a class="cta" href="#meeting">开始一场投资实验 <span aria-hidden="true">↘</span></a>
-        <p class="hero-caption">无需注册 · 示例企业 · 约 3 分钟</p>
+        <p class="intro">像投资人一样，认识企业、做判断。</p>
+        <a class="cta" href="#meeting">开始投资实验 <span aria-hidden="true">↘</span></a>
       </div>
       <div class="quick-lab">
-        <p class="quick-eyebrow">先试一个小问题</p>
-        <h2>后续融资，你的股权<br>会发生什么？</h2>
-        <p class="quick-description">调整原有持股和新投资者持股，看看融资后你的股权如何变化。</p>
-        <label class="quick-control" for="quick-initial-share"><span>你原来的持股</span><strong id="quick-initial-value">70%</strong></label>
+        <h2>融资后，股权还剩多少？</h2>
+        <label class="quick-control" for="quick-initial-share"><span>原有持股</span><strong id="quick-initial-value">70%</strong></label>
         <input id="quick-initial-share" type="range" min="0" max="100" step="1" value="70">
         <div class="quick-scale"><span>0%</span><span>100%</span></div>
-        <label class="quick-control quick-control-next" for="quick-dilution"><span>新投资者融资后持股</span><strong id="quick-dilution-value">10%</strong></label>
+        <label class="quick-control quick-control-next" for="quick-dilution"><span>新投资者持股</span><strong id="quick-dilution-value">10%</strong></label>
         <input id="quick-dilution" type="range" min="0" max="50" step="1" value="10">
         <div class="quick-scale"><span>0%</span><span>50%</span></div>
-        <div class="quick-result"><span>你剩下的持股</span><strong id="quick-share">63%</strong></div>
-        <p class="quick-foot" id="quick-formula">70% ×（1 − 10%），假设老股东按比例稀释。</p>
-        <a href="#meeting" class="quick-next">把这个问题带进会议室 <span aria-hidden="true">↗</span></a>
+        <div class="quick-result"><span>稀释后持股</span><strong id="quick-share">63%</strong></div>
+        <p class="quick-foot" id="quick-formula">按比例稀释：70% ×（1 − 10%）</p>
         <noscript><p class="quick-foot">启用 JavaScript 后可调整比例。</p></noscript>
       </div>
     </div>
   </header>
-  <div class="strip"><div class="wrap"><span class="mono">THE EXPERIMENT</span><span>一场会谈，一次选择，多种可能。</span></div></div>
   <main>
     <section class="experience wrap" id="meeting" aria-labelledby="meeting-title">
       <div class="experience-heading">
@@ -195,23 +190,96 @@
         </div>
       </section>
     </section>
+    <section class="story-feature wrap" aria-labelledby="company-story-title">
+      <div class="meeting-grid story-feature-grid">
+        <article class="brief-card">
+          <div class="card-top"><span>企业档案</span><span class="sample-tag">真实故事</span></div>
+          <p class="case-category">传统镜头 / 车载镜头</p>
+          <h3 id="company-story-title">晶华光学</h3>
+          <p class="brief-intro">从望远镜、手机镜头转向车载镜头。转型机会已经显现，但进入车厂供应链仍需多年验证。</p>
+          <div class="case-facts">
+            <div><span>当时的判断</span><strong>看好转型，仍需验证</strong></div>
+            <div><span>两年多后</span><strong>进入一线车厂供应链</strong></div>
+          </div>
+          <p class="case-note">我们最终没有投资。公司困难时期还曾把转型淘汰的光学设备处理给我们，双方至今关系不错。</p>
+        </article>
+        <div class="meeting-table story-feature-comic">
+          <div class="card-top"><span>漫画故事</span><span class="seat"><i></i>真实经历</span></div>
+          <div class="story-feature-comic-layout">
+            <div>
+              <p class="meeting-intro">我们觉得转型成功的可能性不小，但决定再等时间验证。点击缩略图，回看这次投资判断。</p>
+              <a class="story-feature-link" href="images/story-jinghua-optics.png" target="_blank" rel="noopener">查看完整漫画 ↗</a>
+            </div>
+            <a class="story-feature-art" href="images/story-jinghua-optics.png" target="_blank" rel="noopener" aria-label="查看晶华光学漫画大图">
+              <img src="images/story-jinghua-optics-display.webp" width="1024" height="1536" loading="lazy" alt="晶华光学从传统镜头转向车载镜头。我们详细尽调后因转型仍需多年验证、且经验不足而没有投资；两年多后公司进入广汽和其他一线车厂供应链，我们再次上门时对方已不那么着急。">
+            </a>
+          </div>
+        </div>
+      </div>
+      <div class="story-feature-decision">
+        <h3>如果是你，会投资吗？</h3>
+        <div class="decision-options" role="group" aria-label="你的投资决定">
+          <button class="decision-invest" id="story-invest-button" type="button">是，投资</button>
+          <button class="decision-decline" id="story-decline-button" type="button">暂时不投</button>
+        </div>
+        <p class="story-feature-feedback" id="story-decision-feedback" role="status" aria-live="polite"></p>
+      </div>
+    </section>
   <div class="wrap content">
-    <section class="section" id="watchlist">
-      <h2>东亚行业观察</h2>
+    <div class="board-switches" role="group" aria-label="选择企业列表">
+      <button type="button" data-board="fundraising" aria-controls="fundraising" aria-pressed="true">在融项目</button>
+      <button type="button" data-board="watchlist" aria-controls="watchlist" aria-pressed="false">融资总额榜</button>
+    </div>
+    <section class="section" id="fundraising" aria-labelledby="fundraising-title">
+      <h2 id="fundraising-title">在融项目</h2>
+      <p class="sub">浏览项目简介和本轮融资需求，不按融资额排名。</p>
+      <div class="book">
+        <div class="project-controls">
+          <label>搜索项目<input type="search" id="project-search" placeholder="名称、简介或地区"></label>
+          <label>行业<select id="project-industry"><option value="">全部行业</option></select></label>
+        </div>
+        <p class="project-count" id="project-count" role="status"></p>
+        <ul class="project-list" id="project-list"></ul>
+        <div class="project-pagination" aria-label="项目分页">
+          <button type="button" id="project-previous">上一页</button>
+          <span id="project-page"></span>
+          <button type="button" id="project-next">下一页</button>
+        </div>
+        <noscript><p class="empty">启用 JavaScript 后即可浏览在融项目。</p></noscript>
+      </div>
+    </section>
+    <section class="section" id="watchlist" hidden>
+      <h2>已收录企业融资榜</h2>
+      <p class="sub">按融资总额排序</p>
       <div class="watchlist-layout">
       <div class="book">
         <div class="controls">
           <div class="filters" role="group" aria-label="行业筛选">
-            <button type="button" data-sector="ai" aria-pressed="true">AI 与模型</button>
+            <button type="button" data-sector="ai" aria-pressed="true">人工智能</button>
+            <button type="button" data-sector="manufacturing" aria-pressed="false">先进制造</button>
             <button type="button" data-sector="robotics" aria-pressed="false">机器人</button>
+            <button type="button" data-sector="frontier" aria-pressed="false">前沿科技</button>
+            <button type="button" data-sector="services" aria-pressed="false">企业服务</button>
+            <button type="button" data-sector="vr" aria-pressed="false">VR/AR</button>
+            <button type="button" data-sector="health" aria-pressed="false">医疗健康</button>
+            <button type="button" data-sector="traditional" aria-pressed="false">传统制造</button>
+            <button type="button" data-sector="media" aria-pressed="false">文娱传媒</button>
           </div>
           <select id="market" aria-label="按市场筛选">
-            <option value="all">全部市场</option><option value="cn">中国大陆</option><option value="jp">日本</option><option value="kr">韩国</option>
+            <option value="all">全部市场</option><option value="cn">中国大陆</option><option value="jp">日本</option><option value="kr">韩国</option><option value="na">北美洲</option><option value="eu">欧洲</option><option value="asia">亚洲</option>
           </select>
         </div>
-        <ol class="board" id="board" aria-live="polite"></ol>
+        <div aria-live="polite">
+          <div class="board-label" aria-hidden="true"><span>排名</span><span>企业</span><span>市场</span><span>融资总额</span></div>
+          <ol class="board" id="board"></ol>
+        </div>
+        <div class="project-pagination" aria-label="融资榜分页">
+          <button type="button" id="board-previous">上一页</button>
+          <span id="board-page" aria-live="polite"></span>
+          <button type="button" id="board-next">下一页</button>
+        </div>
         <noscript><p class="empty">启用 JavaScript 后即可查看和筛选观察名单。</p></noscript>
-        <details class="method"><summary>收录与排序说明</summary><p>首期选取三个市场的少量公开样本，不追求覆盖完整。编号是编辑研究顺序，筛选后保留原编号。来源链接指向企业官网；企业披露不等于独立验证。</p></details>
+        <details class="method"><summary>数据说明</summary><p>按当前筛选范围内已收录企业的融资总额排序，金额相同并列；融资额不代表企业优劣。金额和业务简介参考 IT 桔子列表，可能不准确，上市状态未逐一核实。数据采集于 2026 年 12 月 9 日，不自动更新。</p></details>
       </div>
       <div class="globe-panel">
         <div class="earth" id="earth"></div>
@@ -221,57 +289,365 @@
     </section>
   </div>
   </main>
-  <footer><div class="wrap"><span>创投实验室</span></div></footer>
+  <dialog id="company-dialog" aria-labelledby="company-dialog-name">
+    <div class="dialog-inner">
+      <div class="dialog-top">
+        <span class="mono">企业信息</span>
+        <button type="button" class="close" id="company-dialog-close" aria-label="关闭企业信息">关闭</button>
+      </div>
+      <h2 id="company-dialog-name"></h2>
+      <dl class="company-facts">
+        <div><dt>行业</dt><dd id="company-dialog-sector"></dd></div>
+        <div><dt>市场</dt><dd id="company-dialog-market"></dd></div>
+        <div id="company-location-row"><dt>地区</dt><dd id="company-dialog-location"></dd></div>
+        <div id="company-founded-row"><dt>成立时间</dt><dd id="company-dialog-founded"></dd></div>
+        <div><dt>融资总额</dt><dd id="company-dialog-funding"></dd></div>
+        <div id="company-description-row"><dt>简介</dt><dd id="company-dialog-description"></dd></div>
+        <div id="company-detail-row"><dt>融资信息</dt><dd id="company-dialog-detail"></dd></div>
+      </dl>
+    </div>
+  </dialog>
+  <dialog id="project-dialog" aria-labelledby="project-dialog-name">
+    <div class="dialog-inner">
+      <div class="dialog-top">
+        <span class="mono">在融项目</span>
+        <button type="button" class="close" id="project-dialog-close" aria-label="关闭项目详情">关闭</button>
+      </div>
+      <h2 id="project-dialog-name"></h2>
+      <dl class="company-facts">
+        <div><dt>简介</dt><dd id="project-dialog-description"></dd></div>
+        <div><dt>行业</dt><dd id="project-dialog-industry"></dd></div>
+        <div><dt>本轮在融轮次</dt><dd id="project-dialog-round"></dd></div>
+        <div><dt>本轮在融金额</dt><dd id="project-dialog-amount"></dd></div>
+        <div><dt>所在地区</dt><dd id="project-dialog-location"></dd></div>
+        <div><dt>成立时间</dt><dd id="project-dialog-founded"></dd></div>
+      </dl>
+    </div>
+  </dialog>
+  <footer>
+    <div class="wrap"><span>创投实验室</span></div>
+    <details class="method wrap" id="terms">
+      <summary>用户协议</summary>
+      <p>我们希望让更多好企业被看见。网站公开展示企业信息，欢迎浏览和分享。</p>
+      <p>原创源码采用 <a href="LICENSE">MIT 许可证</a>；第三方组件、素材和数据的权利另行适用。</p>
+      <p>企业信息可能有误或发生变化，不构成投资建议。如需纠错，请联系 15221056162。</p>
+      <p>请尊重他人权益，不得利用网站冒用身份、传播虚假信息或从事违法活动。</p>
+    </details>
+  </footer>
   <script>
     const sectors = {
       ai: [
-        ['SA', 'Sakana AI', 'jp', '东京 AI 研发与企业应用', 'https://sakana.ai/'],
-        ['DS', 'DeepSeek', 'cn', '模型、应用与开发者 API', 'https://www.deepseek.com/en/'],
-        ['UP', 'Upstage', 'kr', '企业语言模型与文档处理', 'https://upstage.ai/']
+        {initials:'EA', name:'EvolonAI', region:'cn', description:'北京 · 2026-10', business:'AI 基础设施优化', url:'https://www.itjuzi.com/company/43298654', funding:10000, detail:'详情显示本轮数千万美元'},
+        {initials:'EX', name:'Extra AI', region:'cn', description:'湖南 · 2026-10', business:'多模态创意 AI 智能体平台', url:'https://www.itjuzi.com/company/43291399', funding:300, detail:'详情显示本轮数百万人民币'},
+        {initials:'GL', name:'光粒跃迁', region:'cn', description:'北京 · 2026-10', business:'家庭具身智能产品', funding:null},
+        {initials:'GU', name:'Guava', region:'na', description:'北美洲 · 2026-10', business:'语音智能体构建平台', funding:8125},
+        {initials:'42', name:'42AI', region:'asia', description:'亚洲 · 2026-10', business:'前沿 AI 技术服务', funding:40000},
+        {initials:'PT', name:'帕提卡智能', region:'cn', description:'北京 · 2026-09', business:'高泛化具身大脑', funding:100},
+        {initials:'GJ', name:'光炬芯元', region:'cn', description:'上海 · 2026-09', business:'人工智能技术服务', funding:100},
+        {initials:'YW', name:'元武计视界', region:'cn', description:'浙江 · 2026-09', business:'人工智能软件研发', funding:100},
+        {initials:'BY', name:'本衍极智', region:'cn', description:'北京 · 2026-09', business:'AI 智能基础设施服务', funding:2000},
+        {initials:'TY', name:'通约科技', region:'cn', description:'四川 · 2026-09', business:'一级市场投资机构 AI 产品研发', funding:null}
+      ],
+      manufacturing: [
+        {initials:'JJ', name:'金茧生物', region:'cn', description:'江苏 · 2026-12', business:'生物基材料生产', url:'https://www.itjuzi.com/company/43303522', funding:100},
+        {initials:'JJ', name:'金精碳纤维', region:'cn', description:'甘肃 · 2026-11', business:'高性能纤维及复合材料制造', url:'https://www.itjuzi.com/company/43295612', funding:100},
+        {initials:'ZH', name:'中氢绿能科技', region:'cn', description:'湖北 · 2026-11', business:'氢能设备制造', url:'https://www.itjuzi.com/company/43298297', funding:100},
+        {initials:'HQ', name:'恒勤电子', region:'cn', description:'江苏 · 2026-11', business:'电子专用材料制造', url:'https://www.itjuzi.com/company/43294317', funding:100},
+        {initials:'ZJ', name:'紫荆光刻', region:'cn', description:'广东 · 2026-11', business:'光刻设备研发', url:'https://www.itjuzi.com/company/43295604', funding:100},
+        {initials:'CX', name:'超芯科技', region:'cn', description:'上海 · 2026-11', business:'半导体产业整合平台', url:'https://www.itjuzi.com/company/43303499', funding:5000},
+        {initials:'BY', name:'本源超材料', region:'cn', description:'湖南 · 2026-11', business:'材料科技服务', url:'https://www.itjuzi.com/company/43304913', funding:100},
+        {initials:'ZK', name:'中科星云太空', region:'cn', description:'安徽 · 2026-11', business:'太空算力网建设', url:'https://www.itjuzi.com/company/43291767', funding:100},
+        {initials:'NT', name:'南泰半导体', region:'cn', description:'广东 · 2026-11', business:'半导体分立器件制造', url:'https://www.itjuzi.com/company/43295625', funding:100},
+        {initials:'ZH', name:'中核超碳', region:'cn', description:'山东 · 2026-10', business:'能源服务', url:'https://www.itjuzi.com/company/43282128', funding:100}
       ],
       robotics: [
-        ['UT', '宇树科技 · Unitree', 'cn', '四足与人形机器人', 'https://www.unitree.com/'],
-        ['MJ', 'Mujin', 'jp', '物流与工业自动化', 'https://mujin-corp.com/'],
-        ['RR', 'Rainbow Robotics', 'kr', '协作、移动与人形机器人', 'https://www.rainbow-robotics.com/en']
+        {initials:'GM', name:'伽马进化智能', region:'cn', description:'上海 · 2026-10', business:'人形机器人研发', funding:3000},
+        {initials:'YS', name:'应身智能', region:'cn', description:'上海 · 2026-10', business:'高危场景特种机器人', funding:null},
+        {initials:'JB', name:'机本智能', region:'cn', description:'北京 · 2026-09', business:'软硬一体的灵巧手解决方案', funding:8450},
+        {initials:'JJ', name:'境技智能', region:'cn', description:'上海 · 2026-09', business:'楼宇立体表面清洁机器人研发', funding:3000},
+        {initials:'HX', name:'环形奇迹', region:'cn', description:'北京 · 2026-09', business:'智能机器人研发', funding:100},
+        {initials:'QQ', name:'千巧科技', region:'cn', description:'河南 · 2026-09', business:'机器人研发', funding:100},
+        {initials:'FF', name:'FFR', region:'na', description:'北美洲 · 2026-09', business:'具身智能机器人研发', funding:null},
+        {initials:'WS', name:'伟势机器人', region:'cn', description:'江苏 · 2026-09', business:'工业场景具身智能机器人研发', funding:3000},
+        {initials:'JN', name:'极念无界', region:'cn', description:'广东 · 2026-08', business:'人工智能与智能机器人研发', funding:100},
+        {initials:'YX', name:'云仙睿洁', region:'cn', description:'上海 · 2026-08', business:'智慧清洁与综合服务', funding:100}
+      ],
+      frontier: [
+        {initials:'CF', name:'船帆座科技', region:'cn', description:'浙江 · 2026-11', funding:null},
+        {initials:'NJ', name:'脑基高科', region:'cn', description:'广东 · 2026-10', business:'脑机接口与 AI 康复', funding:100},
+        {initials:'XK', name:'心可启境', region:'cn', description:'北京 · 2026-09', business:'非侵入式脑机接口技术研发', funding:null},
+        {initials:'QY', name:'乾原量子', region:'cn', description:'安徽 · 2026-09', business:'中性原子量子计算研发', funding:10000},
+        {initials:'JY', name:'静月原点', region:'cn', description:'浙江 · 2026-09', business:'光互连与光计算', funding:100},
+        {initials:'WX', name:'万相常数', region:'cn', description:'北京 · 2026-08', business:'光计算芯片', funding:3000},
+        {initials:'YT', name:'元态量智', region:'cn', description:'浙江 · 2026-08', business:'量子技术研发', funding:100},
+        {initials:'YW', name:'跃维量子', region:'cn', description:'北京 · 2026-08', business:'中性原子阵列量子计算', funding:3000},
+        {initials:'YS', name:'一尘十方', region:'cn', description:'湖北 · 2026-08', business:'中性原子量子计算研发', funding:3100},
+        {initials:'QN', name:'全脑芯科', region:'cn', description:'上海 · 2026-08', business:'硅基柔性 CMOS 技术研发', funding:3000},
+        {initials:'HH', name:'鸿鹄未来能源', region:'cn', description:'上海 · 2026-08', business:'核聚变技术', funding:60000}
+      ],
+      services: [
+        {initials:'JL', name:'金澜智序', region:'cn', description:'重庆 · 2026-11', business:'智能信息科技服务', funding:100},
+        {initials:'MS', name:'牧神午后', region:'cn', description:'广东 · 2026-11', business:'数字技术与商贸广告服务', funding:null},
+        {initials:'SC', name:'数参造化', region:'cn', description:'广东 · 2026-11', business:'软件开发', funding:100},
+        {initials:'GR', name:'故人投资', region:'cn', description:'广东 · 2026-11', business:'市场化综合投资平台', funding:null},
+        {initials:'WN', name:'万年青科技', region:'cn', description:'广东 · 2026-09', business:'互联网数据服务', funding:100},
+        {initials:'PA', name:'湃安格物', region:'cn', description:'浙江 · 2026-09', business:'人工智能软件开发', funding:100},
+        {initials:'YK', name:'云夸知数', region:'cn', description:'上海 · 2026-09', business:'软件开发', funding:100},
+        {initials:'PA', name:'泊安睿泰', region:'cn', description:'北京 · 2026-09', business:'专业技术服务', funding:null},
+        {initials:'JC', name:'沈阳集萃科技', region:'cn', description:'辽宁 · 2026-09', business:'信息技术服务', funding:100},
+        {initials:'SY', name:'是缘科技', region:'cn', description:'浙江 · 2026-09', business:'多元技术服务', funding:100}
+      ],
+      health: [
+        {initials:'YH', name:'颐和睿康', region:'cn', description:'北京 · 2026-11', business:'医疗技术研发应用服务', url:'https://www.itjuzi.com/company/43302892', funding:100},
+        {initials:'SB', name:'Setara Biosciences', region:'na', description:'北美洲 · 2026-10', business:'生物技术研发', url:'https://www.itjuzi.com/company/43290384', funding:50000},
+        {initials:'QL', name:'启澜生物', region:'cn', description:'天津 · 2026-10', business:'干细胞培养技术研发', url:'https://www.itjuzi.com/company/43303118', funding:100},
+        {initials:'RT', name:'RougeTx', region:'eu', description:'欧洲 · 2026-10', business:'生物科技研发', url:'https://www.itjuzi.com/company/43281082', funding:30000},
+        {initials:'JF', name:'建发生命科技', region:'cn', description:'福建 · 2026-10', business:'生命科技研发', url:'https://www.itjuzi.com/company/43282039', funding:100},
+        {initials:'WC', name:'文骢生物', region:'cn', description:'安徽 · 2026-09', business:'创新生物药研发', funding:100},
+        {initials:'NP', name:'涅磐智构', region:'cn', description:'上海 · 2026-09', business:'科技研发应用服务', funding:100},
+        {initials:'YK', name:'钥小康', region:'cn', description:'贵州 · 2026-09', business:'大健康产业', funding:null},
+        {initials:'BL', name:'渤栎柯生物', region:'cn', description:'江苏 · 2026-09', funding:100},
+        {initials:'WY', name:'微源开物', region:'cn', description:'上海 · 2026-09', funding:2100}
+      ],
+      traditional: [
+        {initials:'PM', name:'跑马矿业', region:'cn', description:'四川 · 2026-11', funding:100},
+        {initials:'HL', name:'华立创益', region:'cn', description:'新疆 · 2026-11', funding:100},
+        {initials:'GZ', name:'国重新材料', region:'cn', description:'北京 · 2026-11', funding:10000},
+        {initials:'YH', name:'曜衡石油', region:'cn', description:'浙江 · 2026-10', funding:100},
+        {initials:'SD', name:'时代金属', region:'cn', description:'江西 · 2026-09', funding:100},
+        {initials:'WT', name:'维特凯', region:'cn', description:'上海 · 2026-09', funding:100},
+        {initials:'SC', name:'四川能源核产', region:'cn', description:'四川 · 2026-09', funding:100},
+        {initials:'SH', name:'上海电气变压器', region:'cn', description:'广东 · 2026-09', funding:100},
+        {initials:'SD', name:'时电智能', region:'cn', description:'浙江 · 2026-09', funding:100},
+        {initials:'YT', name:'亿天诚电力', region:'cn', description:'江苏 · 2026-09', funding:100}
+      ],
+      media: [
+        {initials:'ZB', name:'掌邦文化', region:'cn', description:'重庆 · 2026-11', funding:3000},
+        {initials:'CS', name:'创升极趣', region:'cn', description:'安徽 · 2026-09', funding:100},
+        {initials:'XM', name:'厦门影米文化', region:'cn', description:'福建 · 2026-09', funding:100},
+        {initials:'AB', name:'AniBiz', region:'na', description:'北美洲 · 2026-07', funding:3900},
+        {initials:'XM', name:'星幕宇宙', region:'cn', description:'浙江 · 2026-07', funding:100},
+        {initials:'ML', name:'美丽明天', region:'cn', description:'北京 · 2026-07', funding:null},
+        {initials:'DS', name:'独树沂帜', region:'cn', description:'江苏 · 2026-06', funding:100},
+        {initials:'HS', name:'回声共创', region:'cn', description:'广东 · 2026-05', funding:100},
+        {initials:'LJ', name:'链江科技', region:'cn', description:'江苏 · 2026-04', funding:2000},
+        {initials:'CK', name:'创酷未来', region:'cn', description:'浙江 · 2026-04', funding:8351}
+      ],
+      vr: [
+        {initials:'QM', name:'清目数字', region:'cn', description:'广东 · 2025-11', business:'轻量化 AR 眼镜研发', funding:100},
+        {initials:'SH', name:'深湖科技', region:'cn', description:'湖南 · 2025-05', business:'XR 产品研发', funding:100},
+        {initials:'XH', name:'小荷智能科技', region:'cn', description:'浙江 · 2025-03', business:'AR 眼镜和 AI 眼镜研发', funding:4000},
+        {initials:'BR', name:'BRAVR', region:'eu', description:'欧洲 · 2025-01', business:'VR 心理韧性训练系统研发', funding:101},
+        {initials:'OR', name:'ORamaVR', region:'eu', description:'欧洲 · 2025-01', business:'虚拟现实软件开发', funding:2925},
+        {initials:'GI', name:'Gixel', region:'eu', description:'欧洲 · 2025-01', business:'AR 光学显示器研发', funding:3900},
+        {initials:'AL', name:'AlphaLum', region:'eu', description:'欧洲 · 2025-01', business:'消费级智能眼镜研发', funding:2808},
+        {initials:'HD', name:'混沌互娱', region:'cn', description:'广东 · 2024-12', business:'VR 内容发行与运营', funding:null},
+        {initials:'LK', name:'光智时空Looki', region:'cn', description:'广东 · 2024-09', business:'AI 交互设备和平台开发', funding:50000},
+        {initials:'SM', name:'沉浸奇观', region:'cn', description:'陕西 · 2024-08', business:'XR 影视内容开发制作', funding:2000}
       ]
     };
-    const markets = {cn:'中国大陆', jp:'日本', kr:'韩国'};
+    const markets = {cn:'中国大陆', jp:'日本', kr:'韩国', na:'北美洲', eu:'欧洲', asia:'亚洲'};
     const filters = [...document.querySelectorAll('[data-sector]')];
     const market = document.querySelector('#market');
     const board = document.querySelector('#board');
+    const boardPrevious = document.querySelector('#board-previous');
+    const boardNext = document.querySelector('#board-next');
+    const boardPage = document.querySelector('#board-page');
+    const companyDialog = document.querySelector('#company-dialog');
+    const companyFields = {
+      name: document.querySelector('#company-dialog-name'),
+      sector: document.querySelector('#company-dialog-sector'),
+      market: document.querySelector('#company-dialog-market'),
+      location: document.querySelector('#company-dialog-location'),
+      founded: document.querySelector('#company-dialog-founded'),
+      funding: document.querySelector('#company-dialog-funding'),
+      description: document.querySelector('#company-dialog-description'),
+      detail: document.querySelector('#company-dialog-detail')
+    };
+    const optionalRows = {
+      location: document.querySelector('#company-location-row'),
+      founded: document.querySelector('#company-founded-row'),
+      description: document.querySelector('#company-description-row'),
+      detail: document.querySelector('#company-detail-row')
+    };
     let active = 'ai';
-    function render() {
-      const rows = sectors[active].flatMap(([initials, name, region, description, url], index) => {
-        if (market.value !== 'all' && region !== market.value) return [];
+    let boardPageIndex = 0;
+    const boardPageSize = 5;
+    function formatFunding(funding) {
+      if (!Number.isFinite(funding)) return '未透露';
+      return funding >= 10000
+        ? `${(funding / 10000).toLocaleString('zh-CN', {maximumFractionDigits: 4})} 亿元`
+        : `${funding.toLocaleString('zh-CN')} 万元`;
+    }
+    function showCompany(company, sector) {
+      const locationAndDate = company.description.match(/^(.+) · (\d{4}-\d{2})$/);
+      companyFields.name.textContent = company.name;
+      companyFields.sector.textContent = sector;
+      companyFields.market.textContent = markets[company.region];
+      companyFields.funding.textContent = formatFunding(company.funding);
+      const optional = {
+        location: locationAndDate ? locationAndDate[1] : '',
+        founded: locationAndDate ? locationAndDate[2] : '',
+        description: company.business || (locationAndDate ? '' : company.description),
+        detail: company.detail || ''
+      };
+      for (const [key, value] of Object.entries(optional)) {
+        companyFields[key].textContent = value;
+        optionalRows[key].hidden = !value;
+      }
+      companyDialog.showModal();
+    }
+    document.querySelector('#company-dialog-close').addEventListener('click', () => companyDialog.close());
+    function renderRows(target, companies) {
+      const rows = companies.map(({company, rank}) => {
         const row = document.createElement('li');
         row.className = 'entry';
-        row.innerHTML = `<span class="rank">${String(index + 1).padStart(2, '0')}</span><span class="avatar" aria-hidden="true"></span><div><strong class="company"></strong><span class="desc"></span></div><span class="market"></span><a target="_blank" rel="noopener noreferrer">↗</a>`;
-        row.querySelector('.avatar').textContent = initials;
-        row.querySelector('.company').textContent = name;
-        row.querySelector('.desc').textContent = description;
-        row.querySelector('.market').textContent = markets[region];
-        const link = row.querySelector('a');
-        link.href = url;
-        link.setAttribute('aria-label', `打开 ${name} 官网（新窗口）`);
-        return [row];
+        row.innerHTML = `<span class="rank"></span><div><button type="button" class="company"></button><span class="desc"></span><span class="entry-info"></span></div><span class="market"></span><span class="revenue"></span>`;
+        row.querySelector('.rank').textContent = rank === null ? '—' : String(rank).padStart(2, '0');
+        row.querySelector('.company').textContent = company.name;
+        const sector = filters.find(filter => filter.dataset.sector === active).textContent;
+        row.querySelector('.company').addEventListener('click', () => showCompany(company, sector));
+        const locationAndDate = company.description.match(/^(.+) · (\d{4}-\d{2})$/);
+        row.querySelector('.desc').textContent = company.business || (locationAndDate ? '' : company.description);
+        const info = locationAndDate ? [`地区：${locationAndDate[1]}`, `成立：${locationAndDate[2]}`] : [];
+        if (company.detail) info.push(company.detail);
+        row.querySelector('.entry-info').textContent = info.join(' · ');
+        row.querySelector('.revenue').textContent = formatFunding(company.funding);
+        row.querySelector('.market').textContent = markets[company.region];
+        return row;
       });
       if (!rows.length) {
         const empty = document.createElement('li');
         empty.className = 'empty';
-        empty.textContent = '这个行业暂未收录该市场的企业。';
+        empty.textContent = '这个行业和市场暂无企业。';
         rows.push(empty);
       }
-      board.replaceChildren(...rows);
+      target.replaceChildren(...rows);
+    }
+    function render() {
+      const companies = sectors[active].filter(company => market.value === 'all' || company.region === market.value);
+      const ranked = companies.filter(company => Number.isFinite(company.funding))
+        .sort((a, b) => b.funding - a.funding)
+        .map((company, index, list) => ({company, rank:list.findIndex(item => item.funding === company.funding) + 1}));
+      const unranked = companies.filter(company => !Number.isFinite(company.funding))
+        .map(company => ({company, rank:null}));
+      const all = [...ranked, ...unranked];
+      const pageCount = Math.ceil(all.length / boardPageSize);
+      boardPageIndex = Math.min(boardPageIndex, Math.max(0, pageCount - 1));
+      renderRows(board, all.slice(boardPageIndex * boardPageSize, (boardPageIndex + 1) * boardPageSize));
+      boardPage.textContent = pageCount ? `第 ${boardPageIndex + 1} / ${pageCount} 页` : '暂无结果';
+      boardPrevious.disabled = boardPageIndex === 0;
+      boardNext.disabled = boardPageIndex >= pageCount - 1;
     }
     filters.forEach(button => {
       button.addEventListener('click', () => {
         active = button.dataset.sector;
+        boardPageIndex = 0;
         filters.forEach(filter => filter.setAttribute('aria-pressed', String(filter === button)));
         render();
       });
     });
-    market.addEventListener('change', render);
+    market.addEventListener('change', () => { boardPageIndex = 0; render(); });
+    boardPrevious.addEventListener('click', () => { boardPageIndex--; render(); });
+    boardNext.addEventListener('click', () => { boardPageIndex++; render(); });
     render();
+  </script>
+  <script type="application/json" id="fundraising-data">[["飞驰云联","企业 AI 连接及安全治理","新一代信息技术","Pre-A轮","CNY 2,000 万","","2019-01-01"],["艾杰纳生物","AI 与 mRNA 护肤新原料研发","医疗健康","天使轮","CNY 1,200 万","深圳市","2025-01-01"],["井智高科","助残机器人研发","新一代信息技术","A轮","CNY 6,000 万","深圳市","2015-03-19"],["凯复生物","原创小分子药物研发","医疗健康","B轮","CNY 2 亿","苏州市","2020-05-19"],["泰辰木薯科技","木薯替代玉米全产业链项目","生产制造","Pre-A轮","CNY 5,000 万","南宁市","2025-12-24"],["奇妙文旅","城市文旅地标综合服务","消费生活","天使轮","CNY 5,000 万","天津市","2024-05-27"],["迈纳士","智能采血机器人研发","新一代信息技术","A轮","CNY 1.2 亿","北京市","2014-11-25"],["东方语者","面向外国人的 AI 中华文化沉浸式体验平台","企业服务","种子轮","CNY 200 万","上海市","2026-01-01"],["云纵科技","复杂空间自主无人机巡检解决方案","新一代信息技术","Pre-A轮","CNY 2,000 万","广州市","2023-12-28"],["众音科技","音乐评分项目","文体行业","天使轮","CNY 500 万","珠海市","2026-03-09"],["曜木YAOMU","DNA 纪念钻石及珠宝品牌","消费生活","种子轮","CNY 800 万","杭州市","2025-11-06"],["Hercuddle","成人用品品牌","消费生活","天使轮","CNY 1,500 万","","2020-01-01"],["灵至科技","服务型机器人研发","新一代信息技术","A轮","CNY 3,000 万","上海市","2016-07-11"],["遨希生物","人源腔室型心脏类器官平台","医疗健康","天使轮","CNY 3,000 万","杭州市","2026-01-01"],["纳里健康","在线问诊医疗云平台","医疗健康","A+轮","CNY 1 亿","杭州市","2016-04-19"],["素问九州","全科具身智能诊断机器人研发","医疗健康","Pre-A轮","CNY 5,000 万","常州市","2022-01-19"],["升圆生物","高纯度天然植物提取物制造","医疗健康","A轮","CNY 8,400 万","长春市","2022-12-28"],["数字鹰","工业无人机研发","新一代信息技术","A+轮","CNY 1 亿","无锡市","2013-10-23"],["机械来客","工程机械短租供需服务","电子商务","天使轮","CNY 800 万","海口市","2024-01-01"],["安存科技","大数据存储解决方案","企业服务","A+轮","CNY 1,000 万","长沙市","2014-09-23"],["Licon Studio","语言及视频模型后训练与 AI 技术服务","新一代信息技术","天使轮","CNY 1,000 万","上海市","2026-01-01"],["槟榔人群口腔护理第一品牌","槟榔人群口腔护理产品","消费生活","未知轮次","CNY 100 万","广州市","2022-01-01"],["钰辰微电子","RFID 与 AIoT 技术研发及解决方案","电子信息产业","Pre-B轮","CNY 2,000 万","龙岩市","2015-06-26"],["步甲科技","汽车服务消费数智化平台","汽车交通","A轮","CNY 3,000 万","北京市","2018-11-07"],["广州市正佳科技服务集团有限公司","综合购物中心","消费生活","未知轮次","CNY 1,000 万","","2016-01-01"],["华龄和平","蔬菜智能工厂化种植系统","新一代信息技术","未知轮次","","南京市","2017-07-11"],["托摩根","合成生物学装备制造","生产制造","A轮","CNY 3,000 万","北京市","2005-06-01"],["诺尔医疗","精准医疗服务","医疗健康","A+轮","CNY 8,000 万","深圳市","2017-08-24"],["麒欣农业","肉牛数字化供应链平台","农业","天使轮","CNY 3,000 万","","2021-01-01"],["宝玉生物","玉米深加工循环产业链项目","农业","天使轮","CNY 2,000 万","中卫市","2026-01-01"],["AG电竞","电竞产业服务","文体行业","C轮","CNY 1.5 亿","成都市","2019-08-02"],["smartwell technology","AI 农业种植服务","新一代信息技术","定增","CNY 300 万","北京市","2015-05-25"],["康景生物","干细胞技术研发及服务","医疗健康","未知轮次","CNY 5,000 万","成都市","2013-05-31"],["六分科技","高精度定位解决方案","新一代信息技术","C轮","CNY 2 亿","北京市","2018-03-23"],["亿猫科技","智能零售服务","新一代信息技术","A轮","CNY 3,000 万","南京市","2015-06-17"],["乐客VR","VR 娱乐解决方案","新一代信息技术","B轮","CNY 1 亿","北京市","2015-03-12"],["三思德科技","人工智能与物联网融合应用解决方案","企业服务","未知轮次","CNY 5,000 万","成都市","2013-05-28"],["成都明途科技","具身智能体数智人平台","新一代信息技术","未知轮次","CNY 2 亿","成都市","2014-07-11"],["芯信安电子","芯片测试运营服务","电子信息产业","未知轮次","CNY 1 亿","苏州市","2017-12-28"],["华川电装","电机制造","生产制造","未知轮次","CNY 5 亿","成都市","2001-08-08"],["闪行高能","面向南部非洲的电动两轮三轮车及换电网络运营","生产制造","天使轮","CNY 1,000 万","上饶市","2025-07-18"],["胡萝卜AI","AI 用工及服务机器人平台","新一代信息技术","Pre-B轮","CNY 4,000 万","北京市","2018-09-27"],["AI光互联综合制造研发产业园","光互联制造研发","新一代信息技术","B轮","CNY 2,000 万","成都市","2014-01-01"],["逻辑科技","智能家居产品研发","消费生活","未知轮次","","杭州市","2015-12-29"],["芒果TV","网络视频平台","文体行业","未知轮次","","长沙市","2006-05-26"],["易动娱乐","电影工业化量产平台","文体行业","C+轮","CNY 5,000 万","广州市","2013-01-01"],["吉锐生物","重症肺炎药物研发","医疗健康","B+轮","CNY 1 亿","南京市","2011-01-01"],["呼叫飞手","无人机职业飞手服务","电子信息产业","天使轮","CNY 150 万","上海市","2023-01-01"],["中科奥德","智慧应急与韧性安全解决方案","企业服务","A轮","CNY 5,000 万","北京市","2015-08-07"],["实力熊猫","社区零售供应链平台","消费生活","天使轮","CNY 500 万","赣州市","2025-05-09"],["行影不离智能","城市停车空间智慧服务","汽车交通","B轮","CNY 3,000 万","上海市","2021-05-17"],["芯启达半导体","电子专用材料研发","材料","A轮","CNY 2 亿","青岛市","2026-03-18"],["链养鸡（项目停）","互联网农业养鸡项目","农业","天使轮","CNY 350 万","北京市","2018-01-01"],["原创猫","3D 潮玩平台","文体行业","天使轮","CNY 300 万","杭州市","2026-01-01"],["科澜世界","空间地理信息技术与服务","企业服务","未知轮次","CNY 1,000 万","杭州市","2004-10-21"],["艾瑞森","涂层技术及产品研发","材料","未知轮次","CNY 3,000 万","苏州市","2012-03-09"],["天方达","医院管理软件","企业服务","未知轮次","CNY 1 亿","深圳市","2010-11-02"],["兰科环境","水处理设备制造","节能环保","未知轮次","","深圳市","2008-01-08"],["信和新材料","装备制造业涂料研发","化工","未知轮次","CNY 5,000 万","泉州市","1995-08-20"],["惠当家","企业信息化管理服务","企业服务","未知轮次","CNY 500 万","南昌市","2011-05-23"],["铭防安全","消防技术服务并购整合平台","企业服务","天使轮","CNY 1,000 万","绍兴市","2019-01-09"],["能析智能","AI 电力量化交易软件开发","新一代信息技术","天使轮","CNY 500 万","深圳市","2026-04-27"],["装修上云-云上装修平台","线上装修平台","电子商务","种子轮","CNY 600 万","杭州市","2025-01-01"],["大翼航空","无人机及应用管理平台研发","新一代信息技术","未知轮次","","南京市","2015-01-07"],["Ownlog","一人创业服务线上线下基地","企业服务","种子轮","CNY 10 万","成都市","2026-01-01"],["大经中医","智慧中医技术研发及服务","医疗健康","B轮","CNY 5,000 万","南京市","2016-08-10"],["经达科技","智能交通系统研发","汽车交通","未知轮次","CNY 3,000 万","上海市","1993-03-01"],["开元旅游","海外目的地在线旅游服务平台","消费生活","未知轮次","CNY 1 亿","北京市","2002-10-01"],["景曜智能","智能机器视觉及移动机器人研发","新一代信息技术","未知轮次","","南京市","2013-04-16"],["燚空间","家装与材料供应链服务","消费生活","Pre-A轮","CNY 6,666 万","郑州市","2018-01-01"],["江夏血液","血液治疗技术研发","医疗健康","未知轮次","CNY 3,000 万","上海市","2001-06-01"],["宏锐星通","北斗卫星空间信息服务","企业服务","未知轮次","CNY 5,000 万","北京市","2012-11-15"],["逗号科技","物流信息化服务","物流仓储","未知轮次","CNY 500 万","深圳市","2015-12-31"],["诺得物流","第三方物流服务","物流仓储","未知轮次","","镇江市","2004-08-16"],["中科米点","六维力核心部件供应","电子信息产业","A轮","CNY 5,000 万","蚌埠市","2019-06-26"],["德联易控","车险理赔服务","金融","未知轮次","","北京市","2012-01-01"],["置辰海信","智能交通系统","企业服务","未知轮次","CNY 500 万","深圳市","2010-05-11"],["鼎晶生物","单分子测序仪及精准医学试剂盒制造","医疗健康","D轮","CNY 1 亿","上海市","2013-01-01"],["涌丰嘉泽","半导体废液资源化解决方案","企业服务","天使轮","CNY 500 万","湖州市","2024-02-01"],["Fluxchic瞬时潮流","AI 穿搭适配平台","新一代信息技术","天使轮","CNY 1,825 万","大连市","2017-02-20"],["太空链","面向全球大学生及弱势群体的超级平台","企业服务","天使轮","CNY 3,000 万","海口市","2023-10-24"],["时记AR","AR文创大数据情感互动与定制平台","新一代信息技术","未知轮次","CNY 500 万","上海市","2016-01-01"],["博观智能科技","人工智能科技服务商","新一代信息技术","未知轮次","CNY 1,000 万","济南市","2019-11-01"],["尧舜牡丹","牡丹系列产品生产加工商","农业","未知轮次","CNY 3,000 万","菏泽市","2011-11-17"],["成功通航","通用航空服务提供商","消费生活","未知轮次","CNY 100 万","长治市","2010-12-30"],["南大电子机器人","智能服务型机器人开发商","新一代信息技术","未知轮次","CNY 5,000 万","南京市","2013-01-24"],["伴客","保险行业的AI客户经营引擎","新一代信息技术","种子轮","CNY 300 万","北京市","2026-01-01"],["国讯芯微","自主工业实时操作系统服务智能制造，软件定义工业设备倡导者","企业服务","未知轮次","CNY 3,000 万","合肥市","2017-01-01"],["HiChina Travel神州旅程","入境互联网旅游服务平台","消费生活","Pre-A轮","CNY 1,200 万","北京市","2015-09-02"],["领业医药","药物研发技术服务机构","医疗健康","未知轮次","CNY 5,000 万","杭州市","2010-08-25"],["Sauce非理性","以「Playful」驱动全球年轻世代的亲密生活方式品牌","消费生活","Pre-A轮","CNY 1,000 万","上海市","2020-01-01"],["耐德佳XR光学与AI智能护眼显示终端引领者","聚焦眼视光及XR显示光学技术的新一代显示光学企业","电子信息产业","D轮","CNY 2 亿","北京市","2015-11-12"],["摩西智能工业","工业机器人研产商","生产制造","未知轮次","","重庆市","2014-06-12"],["爱邀","习惯养成游戏社交APP","消费生活","种子轮","CNY 500 万","","2014-01-01"],["天眼智云","检测系统及产品研发商","企业服务","未知轮次","CNY 1,000 万","沈阳市","2007-09-29"],["U辞：解码中文之美，提升AI人味，汇聚有趣灵魂","【美辞分享×辞格研究×AI训练×修辞熏陶×同频社交】生态平台","社交社区","天使轮","CNY 600 万","","2025-01-01"],["东领智能","智能生产管理软件研发商","企业服务","未知轮次","CNY 1,000 万","无锡市","2009-07-02"],["数位","室内定位导航技术提供商","汽车交通","未知轮次","CNY 5,000 万","深圳市","2015-03-26"],["花里inflora","高端天然护肤品品牌","消费生活","未知轮次","CNY 500 万","南京市","2014-05-16"],["归墟机器人","人形机器人研发商","新一代信息技术","未知轮次","","上海市","2014-12-22"],["尚维高科","分子诊断技术及产品研发商","医疗健康","未知轮次","","深圳市","2016-09-01"],["山河科技","载人轻型飞机和无人机研发商","新一代信息技术","未知轮次","","株洲市","2008-03-04"],["谱临晟","分析仪器研发商","生产制造","未知轮次","","广州市","2015-11-30"],["优葆优保","ctDNA高通量测序技术研发商","医疗健康","未知轮次","","杭州市","2017-02-13"],["开悦生命","靶向肿瘤治疗药物研发商","医疗健康","未知轮次","","深圳市","2016-03-23"],["ScaleBook仿人型企业流程生态平台","企业全价值链精细化系统平台","电子信息产业","天使轮","CNY 2,500 万","北京市","2020-01-01"],["熊兒浴——情绪精油贴「产品+IP+社交」潮玩品牌","情绪精油贴及IP潮玩品牌","消费生活","种子轮","CNY 100 万","北京市","2018-12-14"],["H Pro Club","宠物冻干食品及线下农场","消费生活","天使轮","CNY 200 万","西安市","2018-10-29"],["连氏国医药灸健康科技有限公司","中医药灸健康科技项目","医疗健康","天使轮","CNY 1,000 万","北京市","2025-01-01"],["面向Physical AI的实时内核","低延时芯片架构及相关产品","新一代信息技术","Pre-A轮","CNY 1 亿","深圳市","2021-01-01"],["兰州百源基因","生物芯片开发及分子诊断研发商","医疗健康","未知轮次","","兰州市","2004-12-06"],["珞安科技","工业网络空间安全产品与解决方案提供商","企业服务","未知轮次","","北京市","2016-10-13"],["云歌信息","中文语音语义识别技术提供商","新一代信息技术","未知轮次","","杭州市","2011-07-05"],["裕隆气体","工业废气回收及工业气体生产商","化工","未知轮次","","兰州市","2001-10-11"],["中和储能","电化学储能技术服务商","能源矿产","未知轮次","","深圳市","2021-01-07"],["千盟智能","智慧工厂解决方案提供商","企业服务","未知轮次","","岳阳市","2002-08-09"],["斯派克科技","精细化工产品研发商","化工","未知轮次","","长沙市","2004-07-19"],["东软威特曼生物","高端医疗设备提供商","医疗健康","未知轮次","CNY 3,000 万","南京市","2001-09-05"],["燧光科技","MR解决方案提供商","新一代信息技术","未知轮次","CNY 1,000 万","广州市","2015-03-04"],["帝测科技","无人机测绘勘察研发商","新一代信息技术","未知轮次","","北京市","2004-06-18"],["毅博生物","食品配料研发商","生产制造","未知轮次","","常州市","2012-12-11"],["ufly优飞","无人机智能行业解决方案供应商","企业服务","未知轮次","","广州市","2016-03-29"],["戎星科技","军民融合技术提供商","企业服务","未知轮次","","成都市","2015-07-10"],["天海世界","卫星通信解决方案提供商","企业服务","未知轮次","","深圳市","2006-12-21"],["阿拉丁无人机","工农业无人机研发商","新一代信息技术","未知轮次","","深圳市","2015-04-09"],["蜂巢航空","无人机系统研发商","新一代信息技术","未知轮次","","北京市","2015-07-21"],["龙航无人机","多旋翼无人机研发商","新一代信息技术","未知轮次","CNY 1,000 万","长春市","2016-02-23"],["尔湾海洋","水下机器人研发商","新一代信息技术","未知轮次","CNY 1,000 万","烟台市","2017-08-09"],["万斌赛尔生物","智能问诊系统研发商","医疗健康","未知轮次","","北京市","2013-08-01"],["信维科技","光网络测试仪器研发商","电子信息产业","未知轮次","CNY 3,000 万","北京市","2002-06-05"],["杂志铺","杂志折扣订阅网站","文体行业","未知轮次","CNY 1,000 万","成都市","2009-11-09"],["宇安电子","电子战装备及电磁试验训练装备研制生产商","生产制造","未知轮次","","扬州市","2014-12-15"],["深蓝肽科技","海洋功能性健康品研发商","消费生活","未知轮次","CNY 1,000 万","大连市","2015-06-09"],["天茂新材","环氧树脂生产商","材料","未知轮次","CNY 1,000 万","济南市","2007-02-27"],["思迈特软件","商业智能BI与大数据分析软件平台","企业服务","未知轮次","","广州市","2011-11-14"],["活动+","“活动+”是一款基于地理位置（LBS）的移动端社区群聊应用。","社交社区","种子轮","CNY 500 万","衢州市","2015-01-01"],["中玮科技","无线测控技术与智慧物联系统提供商","生产制造","未知轮次","CNY 5,000 万","北京市","2014-04-30"],["娜其尔","化妆品OEM运营商","消费生活","未知轮次","CNY 1,000 万","厦门市","2003-08-21"],["天和环保","选煤设备制造商","能源矿产","未知轮次","CNY 1,000 万","唐山市","2001-06-18"],["易态科技","金属间化合物膜及膜分离技术研发商","化工","未知轮次","CNY 1,000 万","成都市","2007-08-09"],["海尔思药业","中成药研发生产商","医疗健康","未知轮次","CNY 5,000 万","宜春市","1999-05-04"],["为信股份","电力系统自动化设备研发商","电子信息产业","未知轮次","CNY 1,000 万","石家庄市","2005-07-04"],["法拉第能源","固体电解质材料生产商","材料","未知轮次","CNY 3,000 万","泰安市","2015-06-16"],["珞米生命科技","精准医疗服务商","医疗健康","未知轮次","","杭州市","2021-04-22"],["奕谱生物","癌症肿瘤分子诊断服务商","医疗健康","未知轮次","","上海市","2018-01-16"],["山高制药","中成药生产商","医疗健康","未知轮次","CNY 3,000 万","抚州市","2002-12-01"],["汉可","光伏设备研发制造商","生产制造","未知轮次","","九江市","2021-02-26"],["鑫宙竹基","竹缠绕复合材料研发商","材料","未知轮次","","湖州市","2014-01-22"],["正清制药","中成药生产商","医疗健康","未知轮次","CNY 500 万","怀化市","1994-06-22"],["镭目科技","冶金生产过程自动检测及控制技术服务提供商","生产制造","未知轮次","CNY 100 万","长沙市","2008-09-02"],["ai 自闭症康复应用星谷","自闭症康复应用","医疗健康","天使轮","CNY 200 万","上海市","2025-01-01"],["嘉年乐适老化改造/居家康养产业平台","适老化改造及居家康养产业平台","消费生活","天使轮","CNY 500 万","上海市","2011-08-05"],["合源生物","细胞治疗药物研发商","医疗健康","未知轮次","CNY 1 亿","天津市","2018-06-29"],["康尔信电力","应急电源设备生产商","生产制造","未知轮次","CNY 5,000 万","合肥市","2009-11-30"],["厚发新材料","无机非金属材料研发商","材料","未知轮次","CNY 3,000 万","济南市","2019-06-12"],["科来软件","网络安全分析技术服务提供商","企业服务","未知轮次","CNY 3,000 万","成都市","2003-04-07"],["新良田","高拍仪研发商","消费生活","未知轮次","CNY 1,000 万","深圳市","2005-04-28"],["仁东医学","基因大数据及基因检测服务提供商","医疗健康","未知轮次","","苏州市","2018-05-07"],["自知","体验电商项目","电子商务","未知轮次","CNY 100 万","北京市","2023-01-01"],["遂真生物","生命科学和临床诊断产品研发商","医疗健康","未知轮次","","杭州市","2011-09-07"],["V微柜","基于微信的智能存包柜","物流仓储","未知轮次","","深圳市","2014-11-18"],["易启科技","计算机视觉应用解决方案提供商","新一代信息技术","未知轮次","","长春市","2017-04-01"],["轻喜到家","上门清洁及家电清洗服务平台","消费生活","未知轮次","","深圳市","2016-10-17"],["子母扣","中老年人服装品牌","电子商务","Pre-A轮","CNY 1,000 万","嘉兴市","2015-05-29"],["苏州文睿","线控转向及底盘动力域控产品开发","汽车交通","天使轮","CNY 300 万","苏州市","2018-01-01"],["Wisetech","智能生活生态服务","电子商务","A+轮","USD 500 万","","2014-01-01"],["深轻科技","保险行业数字基础设施服务商","企业服务","B轮","CNY 6,000 万","上海市","2020-07-10"],["易通环能","节能环保系统技术集成商","节能环保","未知轮次","CNY 100 万","长治市","2005-12-05"],["恺恩泰科技","医疗大数据服务商","医疗健康","未知轮次","","南京市","2021-04-19"],["舜通智能科技","跨平台自动化软件提供商","企业服务","未知轮次","CNY 1,000 万","武汉市","2011-06-13"],["瑞谷科技","轴承部件保持架生产商","生产制造","未知轮次","","大连市","2006-04-26"],["UPDF","智能PDF文档效率工具","新一代信息技术","A轮","CNY 1 亿","上海市","2021-08-12"],["安普泽","生物医药研发商","医疗健康","未知轮次","","佛山市","2010-11-24"],["中联创新","门禁系统接口转换器研发商","消费生活","未知轮次","","深圳市","2006-09-01"],["企商在线","企业级云服务运营商","企业服务","未知轮次","CNY 1 亿","北京市","2003-12-23"],["新成新材","特种石墨生产商","材料","未知轮次","CNY 5,000 万","大同市","2007-08-03"],["福州物联网科技","物联网技术服务提供商","企业服务","未知轮次","CNY 5,000 万","福州市","2021-07-23"],["澳中电子","胶粘制品供应商","化工","未知轮次","CNY 3,000 万","东莞市","2011-06-15"],["freela免费啦","AR实景互动型广告平台","新一代信息技术","未知轮次","CNY 1,000 万","北京市","2014-08-20"],["奥格智能","智慧城市基础设施建设服务提供商","企业服务","未知轮次","","广州市","2002-07-15"],["中盛医学","临床诊断配套试剂研发商","医疗健康","未知轮次","CNY 1,000 万","泰州市","2006-11-17"],["沈信股份","通信网络规划设计服务提供商","企业服务","未知轮次","CNY 500 万","沈阳市","1996-01-30"],["晋百慧生物","诊断试剂研发商","医疗健康","未知轮次","","深圳市","2013-08-05"],["生物图腾","医学影像智能诊断服务提供商","医疗健康","未知轮次","","佛山市","2015-11-04"],["速应安全","互联网+安全/安防解决方案提供商","企业服务","天使轮","CNY 400 万","上海市","2023-01-01"],["天元航材","化工综合材料供应商","化工","未知轮次","","营口市","1995-03-30"],["维顶机器人","工业机器人及自动化系统研发商","新一代信息技术","未知轮次","","沈阳市","2011-05-01"],["汉特云","智能机器人研发商","新一代信息技术","未知轮次","","福州市","2019-06-27"],["中普达","智能移动通讯终端设备开发商","消费生活","未知轮次","","北京市","2008-03-11"],["辽宁思凯科技","燃气表、水表、热量表生产商","生产制造","未知轮次","","丹东市","2009-12-29"],["元梦（unibase）XR+AIGC","基于AR技术以AI助手驱动的元宇宙平台","新一代信息技术","种子轮","USD 70 万","深圳市","2013-03-01"],["方正电子","中文印刷与传媒行业技术服务提供商","企业服务","未知轮次","","北京市","1995-11-06"],["探境科技","嵌入式人工智能技术研发商","新一代信息技术","未知轮次","","北京市","2017-03-28"],["数安信","法律科技服务平台","企业服务","未知轮次","","北京市","2021-08-25"],["令才科技","面向大中型企业提供AI财务审核智能体","企业服务","A+轮","CNY 1,000 万","北京市","2017-01-01"],["招商门户","产业落地服务","政府及公用事业","B轮","CNY 1,500 万","上海市","2021-01-01"],["四脚吞金兽宠物俱乐部","会员制连锁宠物社交综合体","消费生活","天使轮","CNY 1,000 万","北京市","2023-01-01"],["紫钧科技 掌脉圈","文创科创非遗协同平台","消费生活","天使轮","CNY 300 万","北京市","2023-11-08"],["国科金能","锂离子电池材料生产商","生产制造","未知轮次","","沈阳市","2016-01-08"],["仟目激光","半导体激光器芯片制造商","电子信息产业","B+轮","CNY 1 亿","武汉市","2017-11-09"]]</script>
+  <script>
+    const projects = JSON.parse(document.querySelector('#fundraising-data').textContent);
+    const projectSearch = document.querySelector('#project-search');
+    const projectIndustry = document.querySelector('#project-industry');
+    const projectList = document.querySelector('#project-list');
+    const projectCount = document.querySelector('#project-count');
+    const projectPage = document.querySelector('#project-page');
+    const projectPrevious = document.querySelector('#project-previous');
+    const projectNext = document.querySelector('#project-next');
+    const projectDialog = document.querySelector('#project-dialog');
+    const projectFields = ['name', 'description', 'industry', 'round', 'amount', 'location', 'founded'];
+    let projectPageIndex = 0;
+    const projectPageSize = 5;
+
+    [...new Set(projects.map(project => project[2]))].sort((a, b) => a.localeCompare(b, 'zh-CN'))
+      .forEach(industry => {
+        const option = document.createElement('option');
+        option.value = industry;
+        option.textContent = industry;
+        projectIndustry.append(option);
+      });
+
+    function showProject(project) {
+      projectFields.forEach((field, index) => {
+        document.querySelector(`#project-dialog-${field}`).textContent = project[index] || '未披露';
+      });
+      projectDialog.showModal();
+    }
+
+    function renderProjects() {
+      const query = projectSearch.value.trim().toLocaleLowerCase();
+      const filtered = projects.filter(project =>
+        (!projectIndustry.value || project[2] === projectIndustry.value) &&
+        (!query || [project[0], project[1], project[5]].some(value => value.toLocaleLowerCase().includes(query)))
+      );
+      const pageCount = Math.ceil(filtered.length / projectPageSize);
+      projectPageIndex = Math.min(projectPageIndex, Math.max(0, pageCount - 1));
+      const rows = filtered.slice(projectPageIndex * projectPageSize, (projectPageIndex + 1) * projectPageSize)
+        .map(project => {
+          const row = document.createElement('li');
+          row.className = 'project-entry';
+          row.innerHTML = '<div><button type="button" class="project-name"></button><span class="project-description"></span></div><div class="project-meta"><div class="project-financing"></div><div class="project-basics"></div></div>';
+          const name = row.querySelector('.project-name');
+          name.textContent = project[0];
+          name.addEventListener('click', () => showProject(project));
+          row.querySelector('.project-description').textContent = project[1] || '暂无简介';
+          row.querySelector('.project-financing').textContent = `行业：${project[2] || '未披露'} · 在融轮次：${project[3] || '未披露'} · 在融金额：${project[4] || '未披露'}`;
+          row.querySelector('.project-basics').textContent = `地区：${project[5] || '未披露'} · 成立时间：${project[6] || '未披露'}`;
+          return row;
+        });
+      if (!rows.length) {
+        const empty = document.createElement('li');
+        empty.className = 'empty';
+        empty.textContent = '没有找到符合条件的项目。';
+        rows.push(empty);
+      }
+      projectList.replaceChildren(...rows);
+      projectCount.textContent = `共 ${filtered.length} 个项目`;
+      projectPage.textContent = pageCount ? `第 ${projectPageIndex + 1} / ${pageCount} 页` : '暂无结果';
+      projectPrevious.disabled = projectPageIndex === 0;
+      projectNext.disabled = projectPageIndex >= pageCount - 1;
+    }
+
+    function resetProjectPage() {
+      projectPageIndex = 0;
+      renderProjects();
+    }
+    projectSearch.addEventListener('input', resetProjectPage);
+    projectIndustry.addEventListener('change', resetProjectPage);
+    projectPrevious.addEventListener('click', () => { projectPageIndex--; renderProjects(); });
+    projectNext.addEventListener('click', () => { projectPageIndex++; renderProjects(); });
+    document.querySelector('#project-dialog-close').addEventListener('click', () => projectDialog.close());
+    renderProjects();
+  </script>
+  <script>
+    const boardSwitches = [...document.querySelectorAll('[data-board]')];
+    function selectBoard(id) {
+      for (const button of boardSwitches) {
+        const selected = button.dataset.board === id;
+        document.querySelector(`#${button.dataset.board}`).hidden = !selected;
+        button.setAttribute('aria-pressed', String(selected));
+      }
+    }
+    boardSwitches.forEach(button => button.addEventListener('click', () => selectBoard(button.dataset.board)));
+    document.querySelectorAll('a[href="#fundraising"], a[href="#watchlist"]').forEach(link => {
+      link.addEventListener('click', () => selectBoard(link.hash.slice(1)));
+    });
+    function showBoardFromHash() {
+      const id = window.location.hash.slice(1);
+      if (id !== 'fundraising' && id !== 'watchlist') return;
+      selectBoard(id);
+      window.requestAnimationFrame(() => document.querySelector(`#${id}`).scrollIntoView());
+    }
+    window.addEventListener('hashchange', showBoardFromHash);
+    showBoardFromHash();
   </script>
   <script src="experience.js"></script>
   <script src="globe/globe.bundle.js" onerror="console.error('地球程序加载失败'); document.getElementById('earth').classList.add('earth-fallback'); document.getElementById('earthStatus').textContent = '地球程序加载失败。';"></script>
