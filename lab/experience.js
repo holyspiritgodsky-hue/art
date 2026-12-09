@@ -23,6 +23,7 @@
   const form = $('#investment-form');
   const terms = $('#investment-terms');
   const investButton = $('#invest-button');
+  const storyDecisionFeedback = $('#story-decision-feedback');
   const result = $('#experiment-result');
   const projectionSteps = [...document.querySelectorAll('.projection-steps li')];
   const projectionStatus = $('#projection-status');
@@ -100,7 +101,7 @@
     $('#quick-initial-value').textContent = `${initialShare}%`;
     $('#quick-dilution-value').textContent = `${rate}%`;
     $('#quick-share').textContent = `${format(initialShare * (1 - rate / 100))}%`;
-    $('#quick-formula').textContent = `${initialShare}% ×（1 − ${rate}%），假设老股东按比例稀释。`;
+    $('#quick-formula').textContent = `按比例稀释：${initialShare}% ×（1 − ${rate}%）`;
   }
 
   function updateLabels() {
@@ -278,6 +279,12 @@
       terms.open = true;
       (investment.validity.valid ? preMoney : investment).reportValidity();
     }
+  });
+  $('#story-invest-button').addEventListener('click', () => {
+    storyDecisionFeedback.textContent = '你选择投资，但晶华光学不接受你的投资。';
+  });
+  $('#story-decline-button').addEventListener('click', () => {
+    storyDecisionFeedback.textContent = '你选择暂时不投，和当时的我们做了相同决定。';
   });
   window.addEventListener('wheel', () => { followProjection = false; }, { passive: true });
   window.addEventListener('touchstart', () => { followProjection = false; }, { passive: true });
