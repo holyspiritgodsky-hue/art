@@ -1406,6 +1406,35 @@
         }
       ],
       "outcome": null
+    },
+    {
+      "prediction_at": "2026-12-10T09:00:13+08:00",
+      "trading_date": "2026-12-10",
+      "market_date": "2026-12-09",
+      "mode": "live_forecast",
+      "ranked_sectors": [
+        "公用事业",
+        "农林牧渔",
+        "汽车"
+      ],
+      "ranked_sector_details": [
+        {
+          "name": "公用事业",
+          "score": 73.4,
+          "up_probability": null
+        },
+        {
+          "name": "农林牧渔",
+          "score": 71.2,
+          "up_probability": null
+        },
+        {
+          "name": "汽车",
+          "score": 68.6,
+          "up_probability": null
+        }
+      ],
+      "outcome": null
     }
   ],
   "backtests": [
