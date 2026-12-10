@@ -3,34 +3,35 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="theme-color" content="#111815">
+  <meta name="theme-color" content="#176b78">
+  <meta name="description" content="像投资人一样认识企业、做判断：亲手完成一次模拟投资，浏览在融项目和企业融资榜。">
+  <meta property="og:title" content="创投实验室 — 换个角度，观测未来">
+  <meta property="og:description" content="像投资人一样认识企业、做判断：亲手完成一次模拟投资，浏览在融项目和企业融资榜。">
+  <meta property="og:type" content="website">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Ccircle cx='12' cy='12' r='11' fill='%23176b78'/%3E%3Cg fill='none' stroke='%23fff' stroke-width='1.7'%3E%3Ccircle cx='12' cy='12' r='7'/%3E%3Cpath d='M12 2v7m0 6v7M2 12h7m6 0h7'/%3E%3Ccircle cx='12' cy='12' r='1.8' fill='%23fff'/%3E%3C/g%3E%3C/svg%3E">
   <title>创投实验室 — 换个角度，观测未来</title>
   <style>
-    :root{--ink:#15201b;--night:#111815;--paper:#f3f1e8;--panel:#faf8f0;--muted:#58665d;--line:#d1d6c9;--lime:#d9ff73;--mono:Consolas,"SFMono-Regular",monospace}
+    :root{--ink:#203749;--paper:#f4f8fa;--panel:#fff;--muted:#526a79;--line:#d5e1e6;--lime:#176b78;--mono:Consolas,"SFMono-Regular",monospace}
     *{box-sizing:border-box}
     html{scroll-behavior:smooth}
     body{margin:0;background:var(--paper);color:var(--ink);font-family:"PingFang SC","Microsoft YaHei",system-ui,sans-serif}
-    a{color:inherit;text-decoration:none}button,select{font:inherit;color:inherit}button{cursor:pointer}button:focus-visible,a:focus-visible,select:focus-visible{outline:3px solid #648300;outline-offset:4px}
+    a{color:inherit;text-decoration:none}button,select{font:inherit;color:inherit}button{cursor:pointer}button:focus-visible,a:focus-visible,select:focus-visible,input:focus-visible,textarea:focus-visible,summary:focus-visible{outline:3px solid var(--lime);outline-offset:3px}
     h1,h2,h3,p{margin:0}svg{display:block;max-width:100%}.wrap{width:min(1260px,calc(100% - 96px));margin-inline:auto}
-    .mono{font:600 11px/1.45 var(--mono);letter-spacing:.13em}.top{background:var(--night);color:var(--paper)}.nav{display:flex;align-items:center;justify-content:space-between;gap:24px;min-height:75px;border-bottom:1px solid #344038}
-    .brand{display:flex;align-items:center;gap:12px;font-size:17px;font-weight:750;white-space:nowrap}.brand small{display:block;color:#a1afa3;font:600 9px var(--mono);letter-spacing:.14em;margin-top:4px}.mark{display:grid;place-items:center;width:34px;height:34px;border-radius:50%;background:var(--lime);color:var(--night);flex:none}
-    nav{display:flex;align-items:center;gap:30px;font-size:13px;color:#d7ded3}nav a:hover{color:var(--lime)}
-    .hero{display:grid;grid-template-columns:1.08fr 1fr;align-items:center;min-height:490px;gap:26px;padding-block:37px 44px}.hero-copy{position:relative;z-index:1}.kicker{display:flex;align-items:center;gap:10px;color:var(--lime);margin-bottom:21px}.light{width:7px;height:7px;border-radius:50%;background:var(--lime);box-shadow:0 0 13px #d9ff7380}
-    h1{font-size:clamp(52px,7.15vw,105px);letter-spacing:-.085em;line-height:1.08;font-weight:900;margin-left:-.065em;white-space:nowrap}.hero h1 span{display:block;color:var(--lime)}.intro{font-size:15px;color:#c0cbbf;line-height:1.85;max-width:460px;margin:24px 0}.cta{display:inline-flex;align-items:center;gap:34px;padding:11px 15px;background:var(--lime);color:var(--ink);font-size:13px;font-weight:800}.cta:hover{background:white}
-    .scope{margin:0;position:relative;border:1px solid #3b4a40;background:#17231c;overflow:hidden}.scope svg{width:100%;height:auto}.scope figcaption,.scope-label{position:absolute;z-index:1;color:#b7c6b7}.scope-label{top:14px;left:15px;color:var(--lime)}.scope figcaption{bottom:13px;right:15px}
-    .strip{background:var(--lime);border-bottom:1px solid var(--ink)}.strip .wrap{display:flex;align-items:center;gap:15px;min-height:39px;font-size:12px}.strip .mono{border-right:1px solid #8ca54f;padding-right:15px;white-space:nowrap}
-    .content{padding-block:49px 65px;display:grid;grid-template-columns:minmax(0,1.75fr) minmax(0,1fr);gap:32px;align-items:start}.section{min-width:0;scroll-margin-top:18px}.section .mono{color:var(--muted)}.section h2{font-size:clamp(27px,3.35vw,46px);letter-spacing:-.07em;line-height:1.12;margin:6px 0 10px}.sub{font-size:13px;color:var(--muted);line-height:1.65;margin-bottom:16px}
-    .book{border:1px solid var(--ink);background:var(--panel);box-shadow:4px 4px 0 #d9ddd0}.controls{display:flex;gap:12px;align-items:center;justify-content:space-between;padding:10px 12px;border-bottom:1px solid var(--line)}.filters{display:flex;gap:5px;flex-wrap:wrap}.filters button{background:transparent;border:1px solid transparent;padding:6px 9px;font-size:12px;border-radius:3px}.filters button:hover{border-color:var(--line)}.filters button[aria-pressed=true]{background:var(--ink);color:var(--lime)}.controls select{background:var(--paper);border:1px solid var(--line);border-radius:3px;padding:6px;font-size:12px;max-width:100%}
-    .board{list-style:none;padding:0;margin:0}.entry{display:grid;grid-template-columns:32px 34px minmax(0,1fr) auto 15px;gap:10px;align-items:center;padding:13px 13px;border-bottom:1px solid var(--line);min-height:64px}.entry:hover{background:#eaf0dd}.rank{font:600 13px var(--mono);color:var(--muted)}.entry:first-child .rank{color:#406007}.avatar{display:grid;place-items:center;width:34px;height:34px;background:#e5e8dc;border:1px solid #d0d8c5;border-radius:50%;font:700 13px var(--mono)}.company{display:block;font-size:14px;font-weight:800}.desc{display:block;font-size:11px;color:var(--muted);margin-top:4px;line-height:1.4}.market{font-size:11px;color:var(--muted);white-space:nowrap}.entry a{font-size:14px}.entry a:hover{text-decoration:underline}
+    .mono{font:600 11px/1.45 var(--mono);letter-spacing:.13em}.top{background:linear-gradient(135deg,#f0f7f9,#f7fafb)}.nav{display:flex;align-items:center;justify-content:space-between;gap:24px;min-height:75px;border-bottom:1px solid #dbe7eb}
+    .brand{display:flex;align-items:center;gap:12px;font-size:17px;font-weight:750;white-space:nowrap}.brand small{display:block;color:#607987;font:600 9px var(--mono);letter-spacing:.14em;margin-top:4px}.mark{display:grid;place-items:center;width:34px;height:34px;border-radius:50%;background:#dceef0;color:var(--lime);flex:none}
+    nav{display:flex;align-items:center;gap:30px;font-size:13px;color:#455f6d}nav a:hover{color:var(--lime)}
+    .hero{display:grid;grid-template-columns:1fr .9fr;align-items:center;gap:7%;padding-block:36px 42px}.hero-copy{position:relative;z-index:1}
+    h1{font-size:clamp(45px,5.2vw,68px);letter-spacing:-.065em;line-height:1.13;font-weight:900;margin-left:-.06em}.hero h1 span{display:block;color:var(--lime)}.intro{font-size:15px;color:#4d6574;line-height:1.85;max-width:430px;margin:18px 0}.cta{display:inline-flex;align-items:center;gap:34px;padding:11px 15px;background:var(--lime);color:#fff;font-size:13px;font-weight:800}.cta:hover{background:#105461}
+    .content{display:grid;grid-template-columns:minmax(0,1fr);row-gap:14px;align-items:start;border-top:1px solid #d2e0e5;padding-block:55px 65px}.section{min-width:0;scroll-margin-top:18px}.section h2{font-size:clamp(27px,3.35vw,46px);letter-spacing:-.07em;line-height:1.12;margin:6px 0 10px}.sub{font-size:13px;color:var(--muted);line-height:1.65;margin-bottom:16px}
+    .book{border:1px solid var(--line);background:var(--panel);box-shadow:4px 4px 0 #e4edef}.controls{display:flex;gap:12px;align-items:center;justify-content:space-between;padding:10px 12px;border-bottom:1px solid var(--line)}.filters{display:flex;gap:5px;flex-wrap:wrap}.filters button{background:transparent;border:1px solid transparent;padding:6px 9px;font-size:12px;border-radius:3px}.filters button:hover{border-color:var(--line)}.filters button[aria-pressed=true]{background:var(--lime);color:#fff}.controls select{background:var(--paper);border:1px solid var(--line);border-radius:3px;padding:6px;font-size:12px;max-width:100%}
+    .board{list-style:none;padding:0;margin:0}.entry{border-bottom:1px solid var(--line)}.entry:hover{background:#eff7f8}.rank{font:600 13px var(--mono);color:var(--muted)}.entry:first-child .rank{color:var(--lime)}.company{display:block;font-size:14px;font-weight:800}.desc{display:block;font-size:11px;color:var(--muted);margin-top:4px;line-height:1.4}.market{font-size:11px;color:var(--muted);white-space:nowrap}
     .empty{padding:23px 13px;color:var(--muted);font-size:13px}.method{padding:9px 12px;color:var(--muted);font-size:11px;line-height:1.6}.method summary{cursor:pointer;width:fit-content;color:var(--ink)}.method p{margin-top:5px}
-    .board-label{padding:10px 13px;background:#eef0e6;border-bottom:1px solid var(--line);font-size:12px;font-weight:700;color:var(--muted)}.revenue{display:block;font-size:12px;font-weight:700;margin-top:5px}.entry{grid-template-columns:32px 34px minmax(0,1fr) auto}
-    .feature{background:var(--ink);color:var(--paper);padding:17px 18px 15px;position:relative;border:1px solid var(--ink);overflow:hidden}.feature .mono{color:var(--lime)}.feature h3{font-size:clamp(22px,2.15vw,30px);line-height:1.15;letter-spacing:-.045em;margin:9px 0 6px}.feature p{color:#ced7ca;font-size:12px;line-height:1.6;max-width:24em}.feature-number{font:800 clamp(39px,5.5vw,75px)/1 var(--mono);letter-spacing:-.09em;color:var(--lime);margin:12px 0 8px}.feature-number small{font:700 12px sans-serif;letter-spacing:.02em;margin-left:8px}.case-btn{display:flex;width:100%;justify-content:space-between;align-items:center;text-align:left;border:0;border-top:1px solid #526257;background:none;color:inherit;padding:9px 0 0;margin-top:13px;font-size:12px;font-weight:750}.case-btn:hover{color:var(--lime)}.secondary{border:1px solid var(--line);border-top:0;background:#e9eade;padding:10px 13px;color:var(--ink);margin:0}.secondary:hover{background:var(--lime);color:var(--ink)}
-    .portfolio{grid-column:1/-1;border-top:1px solid var(--ink);padding-top:27px;margin-top:5px}.holdings{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,270px),1fr));gap:1px;background:var(--line);border:1px solid var(--line);list-style:none;margin:0;padding:0}.holdings li{display:flex;flex-direction:column;align-items:flex-start;background:var(--panel);padding:16px;gap:7px}.holdings h3{font-size:17px;line-height:1.45}.holdings .mono{color:#426020}.holdings p,.pending p,.pending li{color:var(--muted);font-size:12px;line-height:1.65}.holdings a,.pending a{font-size:12px;font-weight:750;text-decoration:underline;text-underline-offset:3px}.holdings a{margin-top:auto;padding-top:4px}.pending{margin-top:13px;padding:11px 13px;background:#e9eade;border:1px solid var(--line)}.pending summary{cursor:pointer;font-size:13px;font-weight:750}.pending p{margin-top:8px}.pending ul{padding-left:19px;margin:6px 0 0}.pending li+li{margin-top:5px}
+    .board-label{background:#eef0e6;border-bottom:1px solid var(--line);font-size:12px;font-weight:700;color:var(--muted)}.revenue{display:block;font-weight:700}
     footer{border-top:1px solid var(--line);color:var(--muted);font-size:12px}footer .wrap{display:flex;justify-content:space-between;gap:15px;padding-block:19px}
-    dialog{border:1px solid var(--ink);padding:0;background:var(--panel);color:var(--ink);width:min(620px,calc(100% - 32px));max-height:85vh;box-shadow:8px 8px 0 #395146}dialog::backdrop{background:#111815b8}.dialog-inner{padding:25px}.dialog-top{display:flex;justify-content:space-between;align-items:center;gap:15px;margin-bottom:12px}.close{border:1px solid var(--line);background:none;padding:4px 10px;font-size:13px}.close:hover{background:var(--lime)}.dialog-inner h2{font-size:clamp(23px,5vw,34px);line-height:1.25;margin-bottom:14px}.dialog-inner p,.dialog-inner li{font-size:14px;line-height:1.75}.dialog-inner ul{padding-left:20px}.dialog-inner li+li{margin-top:8px}.source{display:inline-block;text-decoration:underline;text-underline-offset:3px;margin-top:12px;font-size:14px;font-weight:750}
-    @media(max-width:930px){.wrap{width:calc(100% - 48px)}.hero{min-height:0}.content{gap:22px}.entry{gap:7px;padding-inline:9px}.controls{padding-inline:8px}}
-    @media(max-width:740px){.wrap{width:calc(100% - 32px)}.nav{min-height:64px;gap:12px}nav{gap:13px;font-size:12px}.brand{font-size:15px;gap:7px}.mark{width:29px;height:29px}.hero{grid-template-columns:1fr;gap:26px;padding-block:33px 26px}h1{font-size:clamp(48px,12vw,80px)}.intro{margin-block:17px}.scope{max-width:590px}.content{grid-template-columns:1fr;gap:35px;padding-block:33px 40px}}
-    @media(max-width:360px){.brand small{display:none}nav{gap:8px;font-size:11px}h1{font-size:44px}.entry{grid-template-columns:25px 27px minmax(0,1fr) auto;gap:5px}.avatar{width:27px;height:27px}.controls{flex-wrap:wrap}}
+    dialog{border:1px solid var(--ink);padding:0;background:var(--panel);color:var(--ink);width:min(620px,calc(100% - 32px));max-height:85vh;box-shadow:8px 8px 0 #395146}dialog::backdrop{background:#111815b8}.dialog-inner{padding:25px}.dialog-top{display:flex;justify-content:space-between;align-items:center;gap:15px;margin-bottom:12px}.close{border:1px solid var(--line);background:none;padding:4px 10px;font-size:13px}.close:hover{background:var(--lime);color:#fff}.dialog-inner h2{font-size:clamp(23px,5vw,34px);line-height:1.25;margin-bottom:14px}.dialog-inner p,.dialog-inner li{font-size:14px;line-height:1.75}.dialog-inner ul{padding-left:20px}.dialog-inner li+li{margin-top:8px}
+    @media(max-width:930px){.wrap{width:calc(100% - 48px)}.controls{padding-inline:8px}}
+    @media(max-width:740px){.wrap{width:calc(100% - 32px)}.nav{min-height:64px;gap:12px}nav{gap:13px;font-size:12px}.brand{font-size:15px;gap:7px}.mark{width:29px;height:29px}.content{padding-block:40px}}
+    @media(max-width:360px){.brand small{display:none}nav{gap:8px;font-size:11px}}
     @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
   </style>
   <link rel="stylesheet" href="experience.css">
@@ -43,7 +44,7 @@
     </div>
     <div class="wrap hero">
       <div class="hero-copy">
-        <h1 class="lab-title">换个角度，<span>观测未来。</span></h1>
+        <h1>换个角度，<span>观测未来。</span></h1>
         <p class="intro">像投资人一样，认识企业、做判断。</p>
         <a class="cta" href="#meeting">开始投资实验 <span aria-hidden="true">↘</span></a>
       </div>
@@ -57,6 +58,7 @@
         <div class="quick-scale"><span>0%</span><span>50%</span></div>
         <div class="quick-result"><span>稀释后持股</span><strong id="quick-share">63%</strong></div>
         <p class="quick-foot" id="quick-formula">按比例稀释：70% ×（1 − 10%）</p>
+        <a class="quick-foot quick-more" href="#meeting">投资人怎么用它？开始实验 ↘</a>
         <noscript><p class="quick-foot">启用 JavaScript 后可调整比例。</p></noscript>
       </div>
     </div>
@@ -159,7 +161,7 @@
           <div class="next-actions-grid">
             <button type="button" class="next-action" id="own-valuation-button" aria-expanded="false" aria-controls="own-valuation">试试我的企业未来估值</button>
             <a class="next-action" href="#watchlist">看看其他企业</a>
-            <div class="next-action"><strong>电话沟通</strong><span>15221056162</span></div>
+            <a class="next-action" href="tel:15221056162"><strong>电话沟通</strong><span>15221056162</span></a>
           </div>
           <section class="valuation-editor" id="own-valuation" aria-labelledby="own-valuation-title" hidden>
             <h3 id="own-valuation-title">看看你的企业，十年后可能的价值</h3>
@@ -240,10 +242,8 @@
         </div>
         <p class="project-count" id="project-count" role="status"></p>
         <ul class="project-list" id="project-list"></ul>
-        <div class="project-pagination" aria-label="项目分页">
-          <button type="button" id="project-previous">上一页</button>
-          <span id="project-page"></span>
-          <button type="button" id="project-next">下一页</button>
+        <div class="project-pagination">
+          <button type="button" id="project-more">加载更多</button>
         </div>
         <noscript><p class="empty">启用 JavaScript 后即可浏览在融项目。</p></noscript>
       </div>
@@ -279,7 +279,7 @@
           <button type="button" id="board-next">下一页</button>
         </div>
         <noscript><p class="empty">启用 JavaScript 后即可查看和筛选观察名单。</p></noscript>
-        <details class="method"><summary>数据说明</summary><p>按当前筛选范围内已收录企业的融资总额排序，金额相同并列；融资额不代表企业优劣。金额和业务简介参考 IT 桔子列表，可能不准确，上市状态未逐一核实。数据采集于 2026 年 12 月 9 日，不自动更新。</p></details>
+        <details class="method"><summary>数据说明</summary><p>按当前筛选范围内已收录企业的融资总额排序，金额相同并列；金额未披露或仅为约数的显示为「未透露」，不参与排名。融资额不代表企业优劣。金额和业务简介参考 IT 桔子列表，可能不准确，上市状态未逐一核实。数据采集于 2026 年 12 月 9 日，不自动更新。</p></details>
       </div>
       <div class="globe-panel">
         <div class="earth" id="earth"></div>
@@ -330,7 +330,7 @@
       <summary>用户协议</summary>
       <p>我们希望让更多好企业被看见。网站公开展示企业信息，欢迎浏览和分享。</p>
       <p>原创源码采用 <a href="LICENSE">MIT 许可证</a>；第三方组件、素材和数据的权利另行适用。</p>
-      <p>企业信息可能有误或发生变化，不构成投资建议。如需纠错，请联系 15221056162。</p>
+      <p>企业信息可能有误或发生变化，不构成投资建议。如需纠错，请联系 <a href="tel:15221056162">15221056162</a>。</p>
       <p>请尊重他人权益，不得利用网站冒用身份、传播虚假信息或从事违法活动。</p>
     </details>
   </footer>
@@ -473,8 +473,11 @@
     let active = 'ai';
     let boardPageIndex = 0;
     const boardPageSize = 5;
+    function isDisclosed(funding) {
+      return Number.isFinite(funding) && funding !== 100;
+    }
     function formatFunding(funding) {
-      if (!Number.isFinite(funding)) return '未透露';
+      if (!isDisclosed(funding)) return '未透露';
       return funding >= 10000
         ? `${(funding / 10000).toLocaleString('zh-CN', {maximumFractionDigits: 4})} 亿元`
         : `${funding.toLocaleString('zh-CN')} 万元`;
@@ -526,10 +529,10 @@
     }
     function render() {
       const companies = sectors[active].filter(company => market.value === 'all' || company.region === market.value);
-      const ranked = companies.filter(company => Number.isFinite(company.funding))
+      const ranked = companies.filter(company => isDisclosed(company.funding))
         .sort((a, b) => b.funding - a.funding)
         .map((company, index, list) => ({company, rank:list.findIndex(item => item.funding === company.funding) + 1}));
-      const unranked = companies.filter(company => !Number.isFinite(company.funding))
+      const unranked = companies.filter(company => !isDisclosed(company.funding))
         .map(company => ({company, rank:null}));
       const all = [...ranked, ...unranked];
       const pageCount = Math.ceil(all.length / boardPageSize);
@@ -559,13 +562,11 @@
     const projectIndustry = document.querySelector('#project-industry');
     const projectList = document.querySelector('#project-list');
     const projectCount = document.querySelector('#project-count');
-    const projectPage = document.querySelector('#project-page');
-    const projectPrevious = document.querySelector('#project-previous');
-    const projectNext = document.querySelector('#project-next');
+    const projectMore = document.querySelector('#project-more');
     const projectDialog = document.querySelector('#project-dialog');
     const projectFields = ['name', 'description', 'industry', 'round', 'amount', 'location', 'founded'];
-    let projectPageIndex = 0;
-    const projectPageSize = 5;
+    const projectStep = 8;
+    let projectVisible = projectStep;
 
     [...new Set(projects.map(project => project[2]))].sort((a, b) => a.localeCompare(b, 'zh-CN'))
       .forEach(industry => {
@@ -588,9 +589,7 @@
         (!projectIndustry.value || project[2] === projectIndustry.value) &&
         (!query || [project[0], project[1], project[5]].some(value => value.toLocaleLowerCase().includes(query)))
       );
-      const pageCount = Math.ceil(filtered.length / projectPageSize);
-      projectPageIndex = Math.min(projectPageIndex, Math.max(0, pageCount - 1));
-      const rows = filtered.slice(projectPageIndex * projectPageSize, (projectPageIndex + 1) * projectPageSize)
+      const rows = filtered.slice(0, projectVisible)
         .map(project => {
           const row = document.createElement('li');
           row.className = 'project-entry';
@@ -611,30 +610,41 @@
       }
       projectList.replaceChildren(...rows);
       projectCount.textContent = `共 ${filtered.length} 个项目`;
-      projectPage.textContent = pageCount ? `第 ${projectPageIndex + 1} / ${pageCount} 页` : '暂无结果';
-      projectPrevious.disabled = projectPageIndex === 0;
-      projectNext.disabled = projectPageIndex >= pageCount - 1;
+      projectMore.closest('.project-pagination').hidden = filtered.length <= projectVisible;
     }
 
     function resetProjectPage() {
-      projectPageIndex = 0;
+      projectVisible = projectStep;
       renderProjects();
     }
     projectSearch.addEventListener('input', resetProjectPage);
     projectIndustry.addEventListener('change', resetProjectPage);
-    projectPrevious.addEventListener('click', () => { projectPageIndex--; renderProjects(); });
-    projectNext.addEventListener('click', () => { projectPageIndex++; renderProjects(); });
+    projectMore.addEventListener('click', () => { projectVisible += projectStep; renderProjects(); });
     document.querySelector('#project-dialog-close').addEventListener('click', () => projectDialog.close());
     renderProjects();
   </script>
   <script>
     const boardSwitches = [...document.querySelectorAll('[data-board]')];
+    let globeRequested = false;
+    function loadGlobe() {
+      if (globeRequested) return;
+      globeRequested = true;
+      const script = document.createElement('script');
+      script.src = 'globe/globe.bundle.js';
+      script.onerror = () => {
+        console.error('地球程序加载失败');
+        document.getElementById('earth').classList.add('earth-fallback');
+        document.getElementById('earthStatus').textContent = '地球程序加载失败。';
+      };
+      document.body.append(script);
+    }
     function selectBoard(id) {
       for (const button of boardSwitches) {
         const selected = button.dataset.board === id;
         document.querySelector(`#${button.dataset.board}`).hidden = !selected;
         button.setAttribute('aria-pressed', String(selected));
       }
+      if (id === 'watchlist') loadGlobe();
     }
     boardSwitches.forEach(button => button.addEventListener('click', () => selectBoard(button.dataset.board)));
     document.querySelectorAll('a[href="#fundraising"], a[href="#watchlist"]').forEach(link => {
@@ -650,6 +660,5 @@
     showBoardFromHash();
   </script>
   <script src="experience.js"></script>
-  <script src="globe/globe.bundle.js" onerror="console.error('地球程序加载失败'); document.getElementById('earth').classList.add('earth-fallback'); document.getElementById('earthStatus').textContent = '地球程序加载失败。';"></script>
 </body>
 </html>
