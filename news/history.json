@@ -1459,6 +1459,35 @@
         }
       ],
       "outcome": null
+    },
+    {
+      "prediction_at": "2026-12-11T08:59:08+08:00",
+      "trading_date": "2026-12-11",
+      "market_date": "2026-12-10",
+      "mode": "live_forecast",
+      "ranked_sectors": [
+        "社会服务",
+        "计算机",
+        "非银金融"
+      ],
+      "ranked_sector_details": [
+        {
+          "name": "社会服务",
+          "score": 92.7,
+          "up_probability": null
+        },
+        {
+          "name": "计算机",
+          "score": 83.5,
+          "up_probability": null
+        },
+        {
+          "name": "非银金融",
+          "score": 72.3,
+          "up_probability": null
+        }
+      ],
+      "outcome": null
     }
   ],
   "backtests": [
