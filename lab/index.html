@@ -242,8 +242,10 @@
         </div>
         <p class="project-count" id="project-count" role="status"></p>
         <ul class="project-list" id="project-list"></ul>
-        <div class="project-pagination">
-          <button type="button" id="project-more">加载更多</button>
+        <div class="project-pagination" aria-label="在融项目分页">
+          <button type="button" id="project-previous">上一页</button>
+          <span id="project-page" aria-live="polite"></span>
+          <button type="button" id="project-next">下一页</button>
         </div>
         <noscript><p class="empty">启用 JavaScript 后即可浏览在融项目。</p></noscript>
       </div>
@@ -315,12 +317,17 @@
       </div>
       <h2 id="project-dialog-name"></h2>
       <dl class="company-facts">
+        <div><dt>公司全称</dt><dd id="project-dialog-company"></dd></div>
+        <div><dt>联系方式</dt><dd id="project-dialog-contact"></dd></div>
         <div><dt>简介</dt><dd id="project-dialog-description"></dd></div>
         <div><dt>行业</dt><dd id="project-dialog-industry"></dd></div>
         <div><dt>本轮在融轮次</dt><dd id="project-dialog-round"></dd></div>
         <div><dt>本轮在融金额</dt><dd id="project-dialog-amount"></dd></div>
         <div><dt>所在地区</dt><dd id="project-dialog-location"></dd></div>
         <div><dt>成立时间</dt><dd id="project-dialog-founded"></dd></div>
+        <div><dt>注册地址</dt><dd id="project-dialog-address"></dd></div>
+        <div><dt>官网</dt><dd id="project-dialog-website"></dd></div>
+        <div><dt>历史融资</dt><dd id="project-dialog-history"></dd></div>
       </dl>
     </div>
   </dialog>
@@ -562,11 +569,64 @@
     const projectIndustry = document.querySelector('#project-industry');
     const projectList = document.querySelector('#project-list');
     const projectCount = document.querySelector('#project-count');
-    const projectMore = document.querySelector('#project-more');
+    const projectPrevious = document.querySelector('#project-previous');
+    const projectNext = document.querySelector('#project-next');
+    const projectPage = document.querySelector('#project-page');
     const projectDialog = document.querySelector('#project-dialog');
     const projectFields = ['name', 'description', 'industry', 'round', 'amount', 'location', 'founded'];
-    const projectStep = 8;
-    let projectVisible = projectStep;
+    const projectCompanies = {
+      '井智高科|2015-03-19': ['深圳市井智高科机器人有限公司','2002546322677894','深圳市龙华区观澜街道库坑社区大富工业区2号D栋202','',[]],
+      '凯复生物|2020-05-19': ['凯复（苏州）生物医药有限公司','1817519356708744','中国（江苏）自由贸易试验区苏州片区苏州工业园区星湖街218号生物医药产业园一期项目B2楼508单元','http://keytherapharma.com/',['2021-03 · A+轮 · 1亿人民币','2020-09 · A轮 · 8500万人民币','2020-05 · 天使轮 · 100万美元']],
+      '迈纳士|2014-11-25': ['北京迈纳士手术机器人技术有限公司','1679775751918344','北京市北京经济技术开发区科创十三街12号院1号楼1层102单元','http://www.magicnurse.net/',['2016-01 · A轮 · 数千万人民币']],
+      '灵至科技|2016-07-11': ['上海灵至科技有限公司','1678558334137351','上海市浦东新区上丰路977号1幢一层','www.lingzhitech.com',['2018-12 · Pre-A轮 · 千万级人民币']],
+      '钰辰微电子|2015-06-26': ['福建钰辰微电子有限公司','2001557346115464','福建省龙岩经济技术开发区曲潭路15号龙岩市科技创业园孵化大楼一层南边靠西部分','http://www.fj-yuchen.com/',['2021-07 · A轮 · 未透露','2016-09 · 天使轮 · 1800万人民币','2015-06 · 种子轮 · 500万人民币']],
+      '诺尔医疗|2017-08-24': ['诺尔医疗（深圳）有限公司','1679752655672065','深圳市宝安区福海街道新和社区富桥第三区工业区华大B栋A401（一照多址企业）','',['2022-02 · A轮 · 亿元级人民币','2020-12 · Pre-A轮 · 3000万人民币','2019-05 · 天使轮 · 未透露','2018-08 · 种子轮 · 未透露']],
+      '康景生物|2013-05-31': ['成都康景生物科技有限公司','1678419843806209','成都市温江区芙蓉大道二段733号三医创新中心（三期）9栋第1、2层','http://www.konjin.com.cn/',['2021-09 · A轮 · 未透露','2018-09 · 天使轮 · 未透露']],
+      '六分科技|2018-03-23': ['北京六分科技有限公司','1678299716580358','北京市海淀区上地三街9号C座3层C402D','https://www.sixents.com/',['2022-03 · B轮 · 6.2亿人民币','2021-09 · Pre-B轮 · 未透露','2020-09 · A++轮 · 未透露','2020-04 · A+轮 · 1.2亿人民币','2019-12 · A轮 · 未透露']],
+      '亿猫科技|2015-06-17': ['南京亿猫信息技术有限公司','2012742618466055','南京市江宁区天元东路1009号创业大厦3层L3608（江宁高新园）','www.ieemoo.com',['2023-03 · B轮 · 未透露','2019-07 · A+轮 · 未透露','2018-01 · A轮 · 数千万人民币']],
+      '乐客VR|2015-03-12': ['北京乐客灵境科技有限公司','1678257001067521','北京市海淀区西三旗昌临813号12号楼101室','www.lekevr.com',['2023-02 · B轮 · 近亿人民币','2016-03 · A+轮 · 2500万人民币','2016-01 · A轮 · 数千万人民币','2015-07 · 天使轮 · 数百万人民币']],
+      '三思德科技|2013-05-28': ['四川三思德科技有限公司','2091920136522627','中国（四川）自由贸易试验区成都市高新区世纪城路1129号5栋3层302号','http://www.sanside.net',['2021-12 · A轮 · 未透露']],
+      '华川电装|2001-08-08': ['成都华川电装有限责任公司','2205066408948353','四川省成都经济技术开发区（柏合镇）合灵路7号','http://www.chcd.com.cn/',['2017-03 · 战略融资 · 未透露']],
+      '逻辑科技|2015-12-29': ['杭州逻辑科技有限公司','2180603172441480','浙江省杭州市西湖区文一西路830号蒋村商务中心B楼2-4010室','http://www.lgeek.cn',[]],
+      '芒果TV|2006-05-26': ['湖南快乐阳光互动娱乐传媒有限公司','2144789082096900','长沙市开福区湖南国际会展中心北四楼','http://www.mgtv.com/',['2020-11 · 股权融资 · 62亿人民币','2017-11 · 并购/合并 · 未透露','2016-06 · B轮 · 15亿人民币','2015-08 · 战略融资 · 未透露','2015-06 · A轮 · 超5亿人民币']],
+      '中科奥德|2015-08-07': ['北京中科奥德科技有限公司','2205135613981063','北京市丰台区新发地潘家庙56号17幢B-2-1277','',[]],
+      '信和新材料|1995-08-20': ['信和新材料股份有限公司','1818745706254464','泉州市洛江区万虹公路塘西工业区','thnm.com',[]],
+      '惠当家|2011-05-23': ['江西惠当家信息技术股份有限公司','2077516396533761','江西省南昌市南昌高新技术产业开发区高新大道589号南昌大学科技园一号楼三楼A304-307','www.ydtjx.cn',['2015-06 · 定向增发 · 未透露']],
+      '大翼航空|2015-01-07': ['南京大翼航空科技有限公司','2180617344126339','南京江北新区研创园团结路99号孵鹰大厦A303室、A305室','http://www.dwingtech.com',[]],
+      '大经中医|2016-08-10': ['南京大经中医药信息技术有限公司','1678370481943554','中国（江苏）自由贸易试验区南京片区定山大街126号国际健康城1A栋2层201室（信息申报）','https://dajingtcm.com',['2022-06 · A+轮 · 数千万人民币','2019-02 · A轮 · 未透露','2018-08 · Pre-A轮 · 1500万人民币','2017-05 · 天使轮 · 500万人民币']],
+      '经达科技|1993-03-01': ['上海经达信息科技股份有限公司','2144710469453065','上海市长宁区仙霞路350号10幢265室','http://www.sssjd.com/',['2015-08 · 股权融资 · 未透露']]
+    };
+    const projectContacts = {
+      '井智高科|2015-03-19': '19926654282；sales@wellwit.com.cn',
+      '凯复生物|2020-05-19': '051263020039；info@keytherapharma.com',
+      '迈纳士|2014-11-25': '13162069653；liuxiaoyu@magicnurse.net',
+      '灵至科技|2016-07-11': '13905261353；lingzhitech@yeah.net',
+      '钰辰微电子|2015-06-26': '0597-5012787',
+      '诺尔医疗|2017-08-24': '13544198275；huan.yang@neurox.cn',
+      '康景生物|2013-05-31': '13388183422；274100683@qq.com',
+      '六分科技|2018-03-23': '010-82306399；wangcaimei@sixents.com',
+      '亿猫科技|2015-06-17': '025-66044128；yujuntang@ieemoo.com',
+      '三思德科技|2013-05-28': '028-60107766；415424497@qq.com',
+      '华川电装|2001-08-08': '028-84612000；gsbgs@chcd.com.cn',
+      '逻辑科技|2015-12-29': '18667939961；2056781375@qq.com',
+      '芒果TV|2006-05-26': '0731-89662202；lizhenyan@mgtv.com',
+      '中科奥德|2015-08-07': '13581993103；771728055@qq.com',
+      '信和新材料|1995-08-20': '0595-22631777',
+      '惠当家|2011-05-23': '13870831234；13870831234@qq.com',
+      '大翼航空|2015-01-07': '025-69973885；xujing@airdwing.com',
+      '大经中医|2016-08-10': '025-58738369；dajing@dajingtcm.com',
+      '经达科技|1993-03-01': '021-64452140；jd_secretary@sssjd.com'
+    };
+    function projectCompany(project) {
+      const data = projectCompanies[`${project[0]}|${project[6]}`];
+      return data && {name:data[0], url:`https://pitchhub.36kr.com/project/${data[1]}`, address:data[2], website:data[3], history:data[4]};
+    }
+    const orderedProjects = [
+      ...projects.filter(project => projectCompany(project)),
+      ...projects.filter(project => !projectCompany(project))
+    ];
+    const projectPageSize = 10;
+    let projectPageIndex = 0;
 
     [...new Set(projects.map(project => project[2]))].sort((a, b) => a.localeCompare(b, 'zh-CN'))
       .forEach(industry => {
@@ -580,23 +640,46 @@
       projectFields.forEach((field, index) => {
         document.querySelector(`#project-dialog-${field}`).textContent = project[index] || '未披露';
       });
+      const companyField = document.querySelector('#project-dialog-company');
+      const company = projectCompany(project);
+      companyField.replaceChildren();
+      if (company) {
+        const source = document.createElement('a');
+        source.href = company.url;
+        source.target = '_blank';
+        source.rel = 'noopener noreferrer';
+        source.textContent = company.name;
+        companyField.append(source);
+      } else {
+        companyField.textContent = '未核实';
+      }
+      document.querySelector('#project-dialog-contact').textContent = projectContacts[`${project[0]}|${project[6]}`] || '未核实';
+      document.querySelector('#project-dialog-address').textContent = company ? company.address || '未披露' : '未核实';
+      document.querySelector('#project-dialog-website').textContent = company ? company.website || '未披露' : '未核实';
+      document.querySelector('#project-dialog-history').textContent = company ? company.history.join('；') || '未披露' : '未核实';
       projectDialog.showModal();
     }
 
     function renderProjects() {
       const query = projectSearch.value.trim().toLocaleLowerCase();
-      const filtered = projects.filter(project =>
+      const filtered = orderedProjects.filter(project =>
         (!projectIndustry.value || project[2] === projectIndustry.value) &&
-        (!query || [project[0], project[1], project[5]].some(value => value.toLocaleLowerCase().includes(query)))
+        (!query || [project[0], project[1], project[5], projectCompany(project)?.name || ''].some(value => value.toLocaleLowerCase().includes(query)))
       );
-      const rows = filtered.slice(0, projectVisible)
+      const pageCount = Math.ceil(filtered.length / projectPageSize);
+      projectPageIndex = Math.min(projectPageIndex, Math.max(0, pageCount - 1));
+      const rows = filtered.slice(projectPageIndex * projectPageSize, (projectPageIndex + 1) * projectPageSize)
         .map(project => {
           const row = document.createElement('li');
           row.className = 'project-entry';
-          row.innerHTML = '<div><button type="button" class="project-name"></button><span class="project-description"></span></div><div class="project-meta"><div class="project-financing"></div><div class="project-basics"></div></div>';
+          row.innerHTML = '<div><button type="button" class="project-name"></button><span class="project-company"></span><span class="project-description"></span></div><div class="project-meta"><div class="project-financing"></div><div class="project-basics"></div></div>';
           const name = row.querySelector('.project-name');
           name.textContent = project[0];
           name.addEventListener('click', () => showProject(project));
+          const company = projectCompany(project);
+          const companyLabel = row.querySelector('.project-company');
+          companyLabel.textContent = company ? `公司全称：${company.name}` : '';
+          companyLabel.hidden = !company;
           row.querySelector('.project-description').textContent = project[1] || '暂无简介';
           row.querySelector('.project-financing').textContent = `行业：${project[2] || '未披露'} · 在融轮次：${project[3] || '未披露'} · 在融金额：${project[4] || '未披露'}`;
           row.querySelector('.project-basics').textContent = `地区：${project[5] || '未披露'} · 成立时间：${project[6] || '未披露'}`;
@@ -610,16 +693,19 @@
       }
       projectList.replaceChildren(...rows);
       projectCount.textContent = `共 ${filtered.length} 个项目`;
-      projectMore.closest('.project-pagination').hidden = filtered.length <= projectVisible;
+      projectPage.textContent = pageCount ? `第 ${projectPageIndex + 1} / ${pageCount} 页` : '暂无结果';
+      projectPrevious.disabled = projectPageIndex === 0;
+      projectNext.disabled = projectPageIndex >= pageCount - 1;
     }
 
     function resetProjectPage() {
-      projectVisible = projectStep;
+      projectPageIndex = 0;
       renderProjects();
     }
     projectSearch.addEventListener('input', resetProjectPage);
     projectIndustry.addEventListener('change', resetProjectPage);
-    projectMore.addEventListener('click', () => { projectVisible += projectStep; renderProjects(); });
+    projectPrevious.addEventListener('click', () => { projectPageIndex--; renderProjects(); });
+    projectNext.addEventListener('click', () => { projectPageIndex++; renderProjects(); });
     document.querySelector('#project-dialog-close').addEventListener('click', () => projectDialog.close());
     renderProjects();
   </script>
