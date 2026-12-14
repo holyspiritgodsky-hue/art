@@ -1511,7 +1511,31 @@
           "up_probability": null
         }
       ],
-      "outcome": null
+      "outcome": {
+        "reviewed_at": "2026-12-14T15:54:27+08:00",
+        "top1_sector": "社会服务",
+        "top1_close_change_pct": 1.3022,
+        "top1_correct": true,
+        "top3_up_count": 1,
+        "ranked_sector_results": [
+          {
+            "name": "社会服务",
+            "close_change_pct": 1.3022,
+            "up": true
+          },
+          {
+            "name": "计算机",
+            "close_change_pct": -2.302,
+            "up": false
+          },
+          {
+            "name": "非银金融",
+            "close_change_pct": -0.494,
+            "up": false
+          }
+        ],
+        "basis": "按预测行业指数预测日收盘价是否高于前一交易日收盘价判定；不代表个股或实际交易收益。"
+      }
     }
   ],
   "backtests": [
