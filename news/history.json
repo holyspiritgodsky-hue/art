@@ -1536,6 +1536,35 @@
         ],
         "basis": "按预测行业指数预测日收盘价是否高于前一交易日收盘价判定；不代表个股或实际交易收益。"
       }
+    },
+    {
+      "prediction_at": "2026-12-15T08:58:25+08:00",
+      "trading_date": "2026-12-15",
+      "market_date": "2026-12-14",
+      "mode": "live_forecast",
+      "ranked_sectors": [
+        "美容护理",
+        "传媒",
+        "汽车"
+      ],
+      "ranked_sector_details": [
+        {
+          "name": "美容护理",
+          "score": 84.4,
+          "up_probability": null
+        },
+        {
+          "name": "传媒",
+          "score": 78.5,
+          "up_probability": null
+        },
+        {
+          "name": "汽车",
+          "score": 70.7,
+          "up_probability": null
+        }
+      ],
+      "outcome": null
     }
   ],
   "backtests": [
