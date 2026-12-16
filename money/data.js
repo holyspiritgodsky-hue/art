@@ -1,12 +1,12 @@
 window.__QUANT_DATA__ = {
-  "generated_at": "2026-12-15T17:42:48+08:00",
+  "generated_at": "2026-12-16T17:38:47+08:00",
   "data_freshness": {
-    "warning_target_date": "2026-12-16",
-    "spot_snapshot_at": "2026-12-15T17:42:48+08:00",
-    "margin_data_as_of": "20261214",
+    "warning_target_date": "2026-12-17",
+    "spot_snapshot_at": "2026-12-16T17:38:47+08:00",
+    "margin_data_as_of": "20261215",
     "margin_data_dates_by_market": {
-      "szse": "20261214",
-      "sse": "20261214"
+      "szse": "20261215",
+      "sse": "20261215"
     },
     "market_phase": "post_close"
   },
@@ -292,19 +292,19 @@ window.__QUANT_DATA__ = {
     "float_market_cap_missing_ratio": 1.0
   },
   "daily_warning": {
-    "date": "2026-12-16",
+    "date": "2026-12-17",
     "title": "量化分歧区，先看换手再定方向。",
     "gauge_score": 52,
     "summary": {
       "sample_size": 125,
-      "avg_trap_score": 45.81,
-      "high_risk_count": 4,
-      "high_risk_ratio": 0.032,
-      "watch_count": 13,
-      "watch_ratio": 0.104,
+      "avg_trap_score": 44.48,
+      "high_risk_count": 5,
+      "high_risk_ratio": 0.04,
+      "watch_count": 17,
+      "watch_ratio": 0.136,
       "top_cohort_size": 12,
-      "top_cohort_avg_trap_score": 66.76,
-      "concentration_spread": 20.96,
+      "top_cohort_avg_trap_score": 68.55,
+      "concentration_spread": 24.08,
       "gauge_score": 52,
       "window_risk": "high",
       "window_value": "10:05 - 10:40 是明天最容易冲高回落的时段",
@@ -313,25 +313,25 @@ window.__QUANT_DATA__ = {
       "top_stock_name": "太辰光",
       "top_financing_pressure_score": 80.0,
       "breakout_environment": {
-        "state": "neutral",
-        "score_multiplier": 1.0,
-        "min_return_3d_pct": 0.0,
-        "max_ma5_gap_pct": -2.0,
-        "note": "当前环境中性，优先看趋势确认更完整的票。",
-        "positive_ratio": 0.083,
+        "state": "open",
+        "score_multiplier": 1.04,
+        "min_return_3d_pct": -0.5,
+        "max_ma5_gap_pct": -2.5,
+        "note": "当前环境偏强，趋势修复票更容易走成。",
+        "positive_ratio": 0.583,
         "weak_ratio": 0.167
       }
     },
-    "prompt": "当前高风险样本集中在 太辰光 等标的，前排样本平均陷阱分约 66.8，高风险票 4 只，优先防范一致性追高后的回撤兑现。",
+    "prompt": "当前高风险样本集中在 太辰光 等标的，前排样本平均陷阱分约 68.5，高风险票 5 只，优先防范一致性追高后的回撤兑现。",
     "signals": [
       {
         "label": "高风险个股数量",
-        "value": "4",
+        "value": "5",
         "note": "陷阱分大于等于 70 的样本数"
       },
       {
         "label": "整体追高热度",
-        "value": "67%",
+        "value": "69%",
         "note": "前 12 只高分样本的平均陷阱分"
       },
       {
@@ -362,7 +362,7 @@ window.__QUANT_DATA__ = {
     "rankings": {
       "logic_version": "breakout-aware-v3",
       "trend_candidate_count": 12,
-      "environment_state": "neutral",
+      "environment_state": "open",
       "avoid_list": [
         {
           "code": "300570",
@@ -385,33 +385,153 @@ window.__QUANT_DATA__ = {
       ],
       "watch_list": [
         {
-          "code": "603075",
-          "name": "热威股份",
-          "score": 85,
-          "trap_score": 53,
+          "code": "002192",
+          "name": "融捷股份",
+          "score": 89,
+          "trap_score": 44,
           "reason": "短线修复最完整，优先等回踩不破再跟",
           "trend_label": "趋势中性"
         },
         {
-          "code": "300476",
-          "name": "胜宏科技",
-          "score": 60,
-          "trap_score": 50,
-          "reason": "趋势未坏，优先盯分歧后的承接",
+          "code": "300394",
+          "name": "天孚通信",
+          "score": 82,
+          "trap_score": 64,
+          "reason": "短线修复最完整，优先等回踩不破再跟",
           "trend_label": "趋势中性"
         },
         {
-          "code": "300458",
-          "name": "全志科技",
-          "score": 56,
-          "trap_score": 46,
-          "reason": "趋势未坏，优先盯分歧后的承接",
+          "code": "600105",
+          "name": "永鼎股份",
+          "score": 82,
+          "trap_score": 59,
+          "reason": "短线修复最完整，优先等回踩不破再跟",
           "trend_label": "趋势中性"
         }
       ]
     }
   },
   "warning_history": [
+    {
+      "date": "2026-12-17",
+      "title": "量化分歧区，先看换手再定方向。",
+      "gauge_score": 52,
+      "summary": {
+        "sample_size": 125,
+        "avg_trap_score": 44.48,
+        "high_risk_count": 5,
+        "high_risk_ratio": 0.04,
+        "watch_count": 17,
+        "watch_ratio": 0.136,
+        "top_cohort_size": 12,
+        "top_cohort_avg_trap_score": 68.55,
+        "concentration_spread": 24.08,
+        "gauge_score": 52,
+        "window_risk": "high",
+        "window_value": "10:05 - 10:40 是明天最容易冲高回落的时段",
+        "window_basis": "高风险票数量多，前排平均分也偏高。",
+        "top_stock_code": "300570",
+        "top_stock_name": "太辰光",
+        "top_financing_pressure_score": 80.0,
+        "breakout_environment": {
+          "state": "open",
+          "score_multiplier": 1.04,
+          "min_return_3d_pct": -0.5,
+          "max_ma5_gap_pct": -2.5,
+          "note": "当前环境偏强，趋势修复票更容易走成。",
+          "positive_ratio": 0.583,
+          "weak_ratio": 0.167
+        }
+      },
+      "prompt": "当前高风险样本集中在 太辰光 等标的，前排样本平均陷阱分约 68.5，高风险票 5 只，优先防范一致性追高后的回撤兑现。",
+      "signals": [
+        {
+          "label": "高风险个股数量",
+          "value": "5",
+          "note": "陷阱分大于等于 70 的样本数"
+        },
+        {
+          "label": "整体追高热度",
+          "value": "69%",
+          "note": "前 12 只高分样本的平均陷阱分"
+        },
+        {
+          "label": "杠杆资金压力",
+          "value": "80%",
+          "note": "太辰光 的融资压力得分"
+        }
+      ],
+      "warnings": [
+        {
+          "label": "风格漂移预警",
+          "value": "前排龙头与跟风标的分化增大，追高容错率下降。"
+        },
+        {
+          "label": "量化踩踏窗口",
+          "value": "10:05 - 10:40 是明天最容易冲高回落的时段"
+        },
+        {
+          "label": "执行纪律",
+          "value": "轻仓试错，优先保留强趋势与成交结构更干净的样本。"
+        }
+      ],
+      "strategy": "当板块一致性预期过满时，陷阱往往不是来自逻辑错误，而是来自交易位置错误。先审视筹码，再决定出手。",
+      "review": {
+        "status": "待复盘",
+        "note": ""
+      },
+      "rankings": {
+        "logic_version": "breakout-aware-v3",
+        "trend_candidate_count": 12,
+        "environment_state": "open",
+        "avoid_list": [
+          {
+            "code": "300570",
+            "name": "太辰光",
+            "score": 74,
+            "reason": "换手过热，容易一致性兑现"
+          },
+          {
+            "code": "002261",
+            "name": "拓维信息",
+            "score": 74,
+            "reason": "换手过热，容易一致性兑现"
+          },
+          {
+            "code": "000034",
+            "name": "神州数码",
+            "score": 74,
+            "reason": "换手过热，容易一致性兑现"
+          }
+        ],
+        "watch_list": [
+          {
+            "code": "002192",
+            "name": "融捷股份",
+            "score": 89,
+            "trap_score": 44,
+            "reason": "短线修复最完整，优先等回踩不破再跟",
+            "trend_label": "趋势中性"
+          },
+          {
+            "code": "300394",
+            "name": "天孚通信",
+            "score": 82,
+            "trap_score": 64,
+            "reason": "短线修复最完整，优先等回踩不破再跟",
+            "trend_label": "趋势中性"
+          },
+          {
+            "code": "600105",
+            "name": "永鼎股份",
+            "score": 82,
+            "trap_score": 59,
+            "reason": "短线修复最完整，优先等回踩不破再跟",
+            "trend_label": "趋势中性"
+          }
+        ]
+      }
+    },
     {
       "date": "2026-12-16",
       "title": "量化分歧区，先看换手再定方向。",
@@ -477,8 +597,14 @@ window.__QUANT_DATA__ = {
       ],
       "strategy": "当板块一致性预期过满时，陷阱往往不是来自逻辑错误，而是来自交易位置错误。先审视筹码，再决定出手。",
       "review": {
-        "status": "待复盘",
-        "note": ""
+        "status": "方向对了",
+        "note": "方向判断对了。次日前排样本平均陷阱分 68.5，高风险样本 5 只，风险没有明显失控。",
+        "window_review": {
+          "status": "时段待补",
+          "note": "分钟级市场代理数据暂时不可用，先保留主方向复盘，时段结果后补。",
+          "proxies": [],
+          "source_state": "unavailable"
+        }
       },
       "rankings": {
         "logic_version": "breakout-aware-v3",
@@ -13775,30 +13901,30 @@ window.__QUANT_DATA__ = {
     {
       "code": "300476",
       "name": "胜宏科技",
-      "margin_date": "20261214",
+      "margin_date": "20261215",
       "metrics": {
         "business_purity_score": 82,
-        "margin_balance": 9189695862.0,
-        "margin_buy": 318511986.0,
+        "margin_balance": 9204949922.0,
+        "margin_buy": 274187853.0,
         "float_market_cap": null,
         "margin_balance_ratio": null,
-        "turnover_rate": 2.22,
-        "financing_pressure_score": 39.73,
-        "incremental_financing_pressure_score": 49.66,
+        "turnover_rate": 3.64,
+        "financing_pressure_score": 35.83,
+        "incremental_financing_pressure_score": 44.79,
         "margin_burden_score": 0.0,
-        "turnover_heat_score": 17.76,
-        "turnover_z_score": -1.35
+        "turnover_heat_score": 29.12,
+        "turnover_z_score": -0.58
       },
-      "trap_score": 50.13,
+      "trap_score": 50.65,
       "trend": {
         "available": true,
         "down_streak": 0,
-        "return_3d_pct": -1.39,
-        "return_5d_pct": 2.45,
-        "return_8d_pct": -8.32,
-        "ma5_gap_pct": 0.53,
-        "ma10_gap_pct": -1.3,
-        "drawdown_8d_pct": -2.41,
+        "return_3d_pct": 1.44,
+        "return_5d_pct": 3.84,
+        "return_8d_pct": -1.81,
+        "ma5_gap_pct": 0.4,
+        "ma10_gap_pct": 0.29,
+        "drawdown_8d_pct": -0.78,
         "trend_penalty": 0.0,
         "trend_label": "趋势中性"
       }
@@ -13806,794 +13932,807 @@ window.__QUANT_DATA__ = {
     {
       "code": "002384",
       "name": "东山精密",
-      "margin_date": "20261214",
+      "margin_date": "20261215",
       "metrics": {
         "business_purity_score": 68,
-        "margin_balance": 6506487731.0,
-        "margin_buy": 405458205.0,
+        "margin_balance": 6419925970.0,
+        "margin_buy": 459131342.0,
         "float_market_cap": null,
         "margin_balance_ratio": null,
-        "turnover_rate": 5.61,
-        "financing_pressure_score": 58.57,
-        "incremental_financing_pressure_score": 73.21,
+        "turnover_rate": 8.6,
+        "financing_pressure_score": 63.48,
+        "incremental_financing_pressure_score": 79.34,
         "margin_burden_score": 0.0,
-        "turnover_heat_score": 44.88,
-        "turnover_z_score": -1.42
+        "turnover_heat_score": 68.8
       },
-      "trap_score": 59.13,
-      "trend": {
-        "available": true,
-        "down_streak": 0,
-        "return_3d_pct": -0.43,
-        "return_5d_pct": -1.16,
-        "return_8d_pct": -16.81,
-        "ma5_gap_pct": 0.7,
-        "ma10_gap_pct": -4.32,
-        "drawdown_8d_pct": -8.03,
-        "trend_penalty": 0.0,
-        "trend_label": "趋势中性"
-      }
+      "trap_score": 66.13
     },
     {
       "code": "300308",
       "name": "中际旭创",
-      "margin_date": "20261214",
+      "margin_date": "20261215",
       "metrics": {
         "business_purity_score": 88,
-        "margin_balance": 17096799025.0,
-        "margin_buy": 1489748223.0,
+        "margin_balance": 17415505486.0,
+        "margin_buy": 1576198958.0,
         "float_market_cap": null,
         "margin_balance_ratio": null,
-        "turnover_rate": 2.48,
-        "financing_pressure_score": 70.14,
-        "incremental_financing_pressure_score": 87.68,
+        "turnover_rate": 4.3,
+        "financing_pressure_score": 71.15,
+        "incremental_financing_pressure_score": 88.94,
         "margin_burden_score": 0.0,
-        "turnover_heat_score": 19.84
+        "turnover_heat_score": 34.4,
+        "turnover_z_score": 0.25
       },
-      "trap_score": 66.33
-    },
-    {
-      "code": "002230",
-      "name": "科大讯飞",
-      "margin_date": "20261214",
-      "metrics": {
-        "business_purity_score": 50,
-        "margin_balance": 4707864220.0,
-        "margin_buy": 71740072.0,
-        "float_market_cap": null,
-        "margin_balance_ratio": null,
-        "turnover_rate": 0.6,
-        "financing_pressure_score": 21.33,
-        "incremental_financing_pressure_score": 26.67,
-        "margin_burden_score": 0.0,
-        "turnover_heat_score": 4.8
-      },
-      "trap_score": 28.06
-    },
-    {
-      "code": "688256",
-      "name": "寒武纪",
-      "margin_date": "20261214",
-      "metrics": {
-        "business_purity_score": 50,
-        "margin_balance": 13406777085.0,
-        "margin_buy": 575222836.0,
-        "float_market_cap": null,
-        "margin_balance_ratio": null,
-        "turnover_rate": 0.88,
-        "financing_pressure_score": 46.32,
-        "incremental_financing_pressure_score": 57.91,
-        "margin_burden_score": 0.0,
-        "turnover_heat_score": 7.04
-      },
-      "trap_score": 39.75
-    },
-    {
-      "code": "603019",
-      "name": "中科曙光",
-      "margin_date": "20261214",
-      "metrics": {
-        "business_purity_score": 50,
-        "margin_balance": 6824722581.0,
-        "margin_buy": 252150660.0,
-        "float_market_cap": null,
-        "margin_balance_ratio": null,
-        "turnover_rate": 1.27,
-        "financing_pressure_score": 41.56,
-        "incremental_financing_pressure_score": 51.95,
-        "margin_burden_score": 0.0,
-        "turnover_heat_score": 10.16
-      },
-      "trap_score": 38.23
-    },
-    {
-      "code": "603160",
-      "name": "汇顶科技",
-      "margin_date": "20261214",
-      "metrics": {
-        "business_purity_score": 50,
-        "margin_balance": 771052564.0,
-        "margin_buy": 37730478.0,
-        "float_market_cap": null,
-        "margin_balance_ratio": null,
-        "turnover_rate": 2.19,
-        "financing_pressure_score": 51.15,
-        "incremental_financing_pressure_score": 63.93,
-        "margin_burden_score": 0.0,
-        "turnover_heat_score": 17.52
-      },
-      "trap_score": 44.02
-    },
-    {
-      "code": "603986",
-      "name": "兆易创新",
-      "margin_date": "20261214",
-      "metrics": {
-        "business_purity_score": 50,
-        "margin_balance": 12268248426.0,
-        "margin_buy": 459600917.0,
-        "float_market_cap": null,
-        "margin_balance_ratio": null,
-        "turnover_rate": 3.42,
-        "financing_pressure_score": 41.97,
-        "incremental_financing_pressure_score": 52.46,
-        "margin_burden_score": 0.0,
-        "turnover_heat_score": 27.36
-      },
-      "trap_score": 41.86
-    },
-    {
-      "code": "603501",
-      "name": "豪威集团",
-      "margin_date": "20261214",
-      "metrics": {
-        "business_purity_score": 50,
-        "margin_balance": 4032583995.0,
-        "margin_buy": 67304597.0,
-        "float_market_cap": null,
-        "margin_balance_ratio": null,
-        "turnover_rate": 0.71,
-        "financing_pressure_score": 23.37,
-        "incremental_financing_pressure_score": 29.21,
-        "margin_burden_score": 0.0,
-        "turnover_heat_score": 5.68
-      },
-      "trap_score": 29.15
-    },
-    {
-      "code": "603893",
-      "name": "瑞芯微",
-      "margin_date": "20261214",
-      "metrics": {
-        "business_purity_score": 50,
-        "margin_balance": 2107151269.0,
-        "margin_buy": 303284890.0,
-        "float_market_cap": null,
-        "margin_balance_ratio": null,
-        "turnover_rate": 4.52,
-        "financing_pressure_score": 80.0,
-        "incremental_financing_pressure_score": 100.0,
-        "margin_burden_score": 0.0,
-        "turnover_heat_score": 36.16
-      },
-      "trap_score": 60.73
-    },
-    {
-      "code": "688111",
-      "name": "金山办公",
-      "margin_date": "20261214",
-      "metrics": {
-        "business_purity_score": 50,
-        "margin_balance": 4192809423.0,
-        "margin_buy": 73116850.0,
-        "float_market_cap": null,
-        "margin_balance_ratio": null,
-        "turnover_rate": 0.84,
-        "financing_pressure_score": 24.41,
-        "incremental_financing_pressure_score": 30.52,
-        "margin_burden_score": 0.0,
-        "turnover_heat_score": 6.72
-      },
-      "trap_score": 29.83
-    },
-    {
-      "code": "688041",
-      "name": "海光信息",
-      "margin_date": "20261214",
-      "metrics": {
-        "business_purity_score": 50,
-        "margin_balance": 8067130092.0,
-        "margin_buy": 467177340.0,
-        "float_market_cap": null,
-        "margin_balance_ratio": null,
-        "turnover_rate": 1.02,
-        "financing_pressure_score": 56.22,
-        "incremental_financing_pressure_score": 70.27,
-        "margin_burden_score": 0.0,
-        "turnover_heat_score": 8.16
-      },
-      "trap_score": 44.43
-    },
-    {
-      "code": "688012",
-      "name": "中微公司",
-      "margin_date": "20261214",
-      "metrics": {
-        "business_purity_score": 50,
-        "margin_balance": 4246173477.0,
-        "margin_buy": 293259808.0,
-        "float_market_cap": null,
-        "margin_balance_ratio": null,
-        "turnover_rate": 2.13,
-        "financing_pressure_score": 62.17,
-        "incremental_financing_pressure_score": 77.71,
-        "margin_burden_score": 0.0,
-        "turnover_heat_score": 17.04
-      },
-      "trap_score": 48.88
-    },
-    {
-      "code": "688008",
-      "name": "澜起科技",
-      "margin_date": "20261214",
-      "metrics": {
-        "business_purity_score": 50,
-        "margin_balance": 8011102311.0,
-        "margin_buy": 312950758.0,
-        "float_market_cap": null,
-        "margin_balance_ratio": null,
-        "turnover_rate": 1.7,
-        "financing_pressure_score": 43.25,
-        "incremental_financing_pressure_score": 54.06,
-        "margin_burden_score": 0.0,
-        "turnover_heat_score": 13.6
-      },
-      "trap_score": 39.68
-    },
-    {
-      "code": "688169",
-      "name": "石头科技",
-      "margin_date": "20261214",
-      "metrics": {
-        "business_purity_score": 50,
-        "margin_balance": 630882036.0,
-        "margin_buy": 97118767.0,
-        "float_market_cap": null,
-        "margin_balance_ratio": null,
-        "turnover_rate": 2.99,
-        "financing_pressure_score": 80.0,
-        "incremental_financing_pressure_score": 100.0,
-        "margin_burden_score": 0.0,
-        "turnover_heat_score": 23.92
-      },
-      "trap_score": 58.28
-    },
-    {
-      "code": "688072",
-      "name": "拓荆科技",
-      "margin_date": "20261214",
-      "metrics": {
-        "business_purity_score": 50,
-        "margin_balance": 1643037939.0,
-        "margin_buy": 369230374.0,
-        "float_market_cap": null,
-        "margin_balance_ratio": null,
-        "turnover_rate": 2.29,
-        "financing_pressure_score": 80.0,
-        "incremental_financing_pressure_score": 100.0,
-        "margin_burden_score": 0.0,
-        "turnover_heat_score": 18.32
-      },
-      "trap_score": 57.16
-    },
-    {
-      "code": "688099",
-      "name": "晶晨股份",
-      "margin_date": "20261214",
-      "metrics": {
-        "business_purity_score": 50,
-        "margin_balance": 886392270.0,
-        "margin_buy": 120236965.0,
-        "float_market_cap": null,
-        "margin_balance_ratio": null,
-        "turnover_rate": 2.43,
-        "financing_pressure_score": 80.0,
-        "incremental_financing_pressure_score": 100.0,
-        "margin_burden_score": 0.0,
-        "turnover_heat_score": 19.44
-      },
-      "trap_score": 57.39
-    },
-    {
-      "code": "688027",
-      "name": "国盾量子",
-      "margin_date": "20261214",
-      "metrics": {
-        "business_purity_score": 50,
-        "margin_balance": 1104268295.0,
-        "margin_buy": 101637832.0,
-        "float_market_cap": null,
-        "margin_balance_ratio": null,
-        "turnover_rate": 2.27,
-        "financing_pressure_score": 71.61,
-        "incremental_financing_pressure_score": 89.52,
-        "margin_burden_score": 0.0,
-        "turnover_heat_score": 18.16
-      },
-      "trap_score": 53.36
-    },
-    {
-      "code": "688608",
-      "name": "恒玄科技",
-      "margin_date": "20261214",
-      "metrics": {
-        "business_purity_score": 50,
-        "margin_balance": 845353837.0,
-        "margin_buy": 79076586.0,
-        "float_market_cap": null,
-        "margin_balance_ratio": null,
-        "turnover_rate": 4.69,
-        "financing_pressure_score": 72.06,
-        "incremental_financing_pressure_score": 90.08,
-        "margin_burden_score": 0.0,
-        "turnover_heat_score": 37.52
-      },
-      "trap_score": 57.43
-    },
-    {
-      "code": "688018",
-      "name": "乐鑫科技",
-      "margin_date": "20261214",
-      "metrics": {
-        "business_purity_score": 50,
-        "margin_balance": 782687564.0,
-        "margin_buy": 102029552.0,
-        "float_market_cap": null,
-        "margin_balance_ratio": null,
-        "turnover_rate": 3.94,
-        "financing_pressure_score": 80.0,
-        "incremental_financing_pressure_score": 100.0,
-        "margin_burden_score": 0.0,
-        "turnover_heat_score": 31.52
-      },
-      "trap_score": 59.8
-    },
-    {
-      "code": "688036",
-      "name": "传音控股",
-      "margin_date": "20261214",
-      "metrics": {
-        "business_purity_score": 50,
-        "margin_balance": 713008964.0,
-        "margin_buy": 64004339.0,
-        "float_market_cap": null,
-        "margin_balance_ratio": null,
-        "turnover_rate": 1.01,
-        "financing_pressure_score": 70.93,
-        "incremental_financing_pressure_score": 88.66,
-        "margin_burden_score": 0.0,
-        "turnover_heat_score": 8.08
-      },
-      "trap_score": 51.03
-    },
-    {
-      "code": "688047",
-      "name": "龙芯中科",
-      "margin_date": "20261214",
-      "metrics": {
-        "business_purity_score": 50,
-        "margin_balance": 1052810107.0,
-        "margin_buy": 60221057.0,
-        "float_market_cap": null,
-        "margin_balance_ratio": null,
-        "turnover_rate": 0.95,
-        "financing_pressure_score": 55.84,
-        "incremental_financing_pressure_score": 69.8,
-        "margin_burden_score": 0.0,
-        "turnover_heat_score": 7.6
-      },
-      "trap_score": 44.15
-    },
-    {
-      "code": "688126",
-      "name": "沪硅产业",
-      "margin_date": "20261214",
-      "metrics": {
-        "business_purity_score": 50,
-        "margin_balance": 1685385108.0,
-        "margin_buy": 76268747.0,
-        "float_market_cap": null,
-        "margin_balance_ratio": null,
-        "turnover_rate": 2.69,
-        "financing_pressure_score": 48.2,
-        "incremental_financing_pressure_score": 60.25,
-        "margin_burden_score": 0.0,
-        "turnover_heat_score": 21.52
-      },
-      "trap_score": 43.49
-    },
-    {
-      "code": "688037",
-      "name": "芯源微",
-      "margin_date": "20261214",
-      "metrics": {
-        "business_purity_score": 50,
-        "margin_balance": 498785766.0,
-        "margin_buy": 85007829.0,
-        "float_market_cap": null,
-        "margin_balance_ratio": null,
-        "turnover_rate": 2.87,
-        "financing_pressure_score": 80.0,
-        "incremental_financing_pressure_score": 100.0,
-        "margin_burden_score": 0.0,
-        "turnover_heat_score": 22.96
-      },
-      "trap_score": 58.09
-    },
-    {
-      "code": "688213",
-      "name": "思特威-W",
-      "margin_date": "20261214",
-      "metrics": {
-        "business_purity_score": 50,
-        "margin_balance": 961919716.0,
-        "margin_buy": 187419162.0,
-        "float_market_cap": null,
-        "margin_balance_ratio": null,
-        "turnover_rate": 2.3,
-        "financing_pressure_score": 80.0,
-        "incremental_financing_pressure_score": 100.0,
-        "margin_burden_score": 0.0,
-        "turnover_heat_score": 18.4
-      },
-      "trap_score": 57.18
-    },
-    {
-      "code": "688120",
-      "name": "华海清科",
-      "margin_date": "20261214",
-      "metrics": {
-        "business_purity_score": 50,
-        "margin_balance": 1381515944.0,
-        "margin_buy": 253204564.0,
-        "float_market_cap": null,
-        "margin_balance_ratio": null,
-        "turnover_rate": 1.89,
-        "financing_pressure_score": 80.0,
-        "incremental_financing_pressure_score": 100.0,
-        "margin_burden_score": 0.0,
-        "turnover_heat_score": 15.12
-      },
-      "trap_score": 56.52
-    },
-    {
-      "code": "688981",
-      "name": "中芯国际",
-      "margin_date": "20261214",
-      "metrics": {
-        "business_purity_score": 50,
-        "margin_balance": null,
-        "margin_buy": null,
-        "float_market_cap": null,
-        "margin_balance_ratio": null,
-        "turnover_rate": 1.42,
-        "financing_pressure_score": 0.0,
-        "incremental_financing_pressure_score": 0.0,
-        "margin_burden_score": 0.0,
-        "turnover_heat_score": 11.36
-      },
-      "trap_score": 19.77
-    },
-    {
-      "code": "603296",
-      "name": "华勤技术",
-      "margin_date": "20261214",
-      "metrics": {
-        "business_purity_score": 50,
-        "margin_balance": 767710729.0,
-        "margin_buy": 33166223.0,
-        "float_market_cap": null,
-        "margin_balance_ratio": null,
-        "turnover_rate": 0.79,
-        "financing_pressure_score": 46.56,
-        "incremental_financing_pressure_score": 58.2,
-        "margin_burden_score": 0.0,
-        "turnover_heat_score": 6.32
-      },
-      "trap_score": 39.72
-    },
-    {
-      "code": "300033",
-      "name": "同花顺",
-      "margin_date": "20261214",
-      "metrics": {
-        "business_purity_score": 50,
-        "margin_balance": 4892646135.0,
-        "margin_buy": 105968580.0,
-        "float_market_cap": null,
-        "margin_balance_ratio": null,
-        "turnover_rate": 0.81,
-        "financing_pressure_score": 29.33,
-        "incremental_financing_pressure_score": 36.66,
-        "margin_burden_score": 0.0,
-        "turnover_heat_score": 6.48
-      },
-      "trap_score": 31.99
-    },
-    {
-      "code": "300496",
-      "name": "中科创达",
-      "margin_date": "20261214",
-      "metrics": {
-        "business_purity_score": 50,
-        "margin_balance": 1441976576.0,
-        "margin_buy": 34036462.0,
-        "float_market_cap": null,
-        "margin_balance_ratio": null,
-        "turnover_rate": 1.86,
-        "financing_pressure_score": 30.88,
-        "incremental_financing_pressure_score": 38.6,
-        "margin_burden_score": 0.0,
-        "turnover_heat_score": 14.88
-      },
-      "trap_score": 34.37
-    },
-    {
-      "code": "300502",
-      "name": "新易盛",
-      "margin_date": "20261214",
-      "metrics": {
-        "business_purity_score": 50,
-        "margin_balance": 11623938318.0,
-        "margin_buy": 1244117332.0,
-        "float_market_cap": null,
-        "margin_balance_ratio": null,
-        "turnover_rate": 5.26,
-        "financing_pressure_score": 76.11,
-        "incremental_financing_pressure_score": 95.14,
-        "margin_burden_score": 0.0,
-        "turnover_heat_score": 42.08
-      },
-      "trap_score": 60.17
-    },
-    {
-      "code": "300223",
-      "name": "君正股份",
-      "margin_date": "20261214",
-      "metrics": {
-        "business_purity_score": 50,
-        "margin_balance": 2707927339.0,
-        "margin_buy": 213864048.0,
-        "float_market_cap": null,
-        "margin_balance_ratio": null,
-        "turnover_rate": 4.57,
-        "financing_pressure_score": 67.45,
-        "incremental_financing_pressure_score": 84.32,
-        "margin_burden_score": 0.0,
-        "turnover_heat_score": 36.56
-      },
-      "trap_score": 55.16
-    },
-    {
-      "code": "300383",
-      "name": "光环新网",
-      "margin_date": "20261214",
-      "metrics": {
-        "business_purity_score": 50,
-        "margin_balance": 1073108799.0,
-        "margin_buy": 24754976.0,
-        "float_market_cap": null,
-        "margin_balance_ratio": null,
-        "turnover_rate": 1.48,
-        "financing_pressure_score": 30.45,
-        "incremental_financing_pressure_score": 38.07,
-        "margin_burden_score": 0.0,
-        "turnover_heat_score": 11.84
-      },
-      "trap_score": 33.57
-    },
-    {
-      "code": "300458",
-      "name": "全志科技",
-      "margin_date": "20261214",
-      "metrics": {
-        "business_purity_score": 50,
-        "margin_balance": 1279002074.0,
-        "margin_buy": 59352177.0,
-        "float_market_cap": null,
-        "margin_balance_ratio": null,
-        "turnover_rate": 4.17,
-        "financing_pressure_score": 49.12,
-        "incremental_financing_pressure_score": 61.41,
-        "margin_burden_score": 0.0,
-        "turnover_heat_score": 33.36,
-        "turnover_z_score": -0.42
-      },
-      "trap_score": 46.28,
+      "trap_score": 69.7,
       "trend": {
         "available": true,
         "down_streak": 0,
-        "return_3d_pct": -0.07,
-        "return_5d_pct": -1.33,
-        "return_8d_pct": -2.02,
-        "ma5_gap_pct": 1.27,
-        "ma10_gap_pct": 0.35,
-        "drawdown_8d_pct": -1.33,
+        "return_3d_pct": 6.78,
+        "return_5d_pct": 10.01,
+        "return_8d_pct": 1.14,
+        "ma5_gap_pct": 5.34,
+        "ma10_gap_pct": 4.28,
+        "drawdown_8d_pct": 0.0,
         "trend_penalty": 0.0,
         "trend_label": "趋势中性"
       }
     },
     {
-      "code": "300474",
-      "name": "景嘉微",
-      "margin_date": "20261214",
+      "code": "002230",
+      "name": "科大讯飞",
+      "margin_date": "20261215",
       "metrics": {
         "business_purity_score": 50,
-        "margin_balance": 1213106567.0,
-        "margin_buy": 31492969.0,
+        "margin_balance": 4708053233.0,
+        "margin_buy": 59695629.0,
         "float_market_cap": null,
         "margin_balance_ratio": null,
-        "turnover_rate": 1.94,
-        "financing_pressure_score": 32.77,
-        "incremental_financing_pressure_score": 40.96,
+        "turnover_rate": 0.82,
+        "financing_pressure_score": 17.75,
+        "incremental_financing_pressure_score": 22.19,
         "margin_burden_score": 0.0,
-        "turnover_heat_score": 15.52
+        "turnover_heat_score": 6.56
       },
-      "trap_score": 35.35
+      "trap_score": 26.8
     },
     {
-      "code": "300454",
-      "name": "深信服",
-      "margin_date": "20261214",
+      "code": "688256",
+      "name": "寒武纪",
+      "margin_date": "20261215",
       "metrics": {
         "business_purity_score": 50,
-        "margin_balance": 777428506.0,
-        "margin_buy": 86600535.0,
+        "margin_balance": 13295441825.0,
+        "margin_buy": 465175907.0,
+        "float_market_cap": null,
+        "margin_balance_ratio": null,
+        "turnover_rate": 1.84,
+        "financing_pressure_score": 39.99,
+        "incremental_financing_pressure_score": 49.99,
+        "margin_burden_score": 0.0,
+        "turnover_heat_score": 14.72
+      },
+      "trap_score": 38.44
+    },
+    {
+      "code": "603019",
+      "name": "中科曙光",
+      "margin_date": "20261215",
+      "metrics": {
+        "business_purity_score": 50,
+        "margin_balance": 6761567997.0,
+        "margin_buy": 185803317.0,
+        "float_market_cap": null,
+        "margin_balance_ratio": null,
+        "turnover_rate": 1.29,
+        "financing_pressure_score": 33.98,
+        "incremental_financing_pressure_score": 42.48,
+        "margin_burden_score": 0.0,
+        "turnover_heat_score": 10.32
+      },
+      "trap_score": 34.85
+    },
+    {
+      "code": "603160",
+      "name": "汇顶科技",
+      "margin_date": "20261215",
+      "metrics": {
+        "business_purity_score": 50,
+        "margin_balance": 780431077.0,
+        "margin_buy": 34277071.0,
+        "float_market_cap": null,
+        "margin_balance_ratio": null,
+        "turnover_rate": 5.04,
+        "financing_pressure_score": 47.14,
+        "incremental_financing_pressure_score": 58.92,
+        "margin_burden_score": 0.0,
+        "turnover_heat_score": 40.32,
+        "turnover_z_score": 3.62
+      },
+      "trap_score": 46.78,
+      "trend": {
+        "available": true,
+        "down_streak": 0,
+        "return_3d_pct": 6.44,
+        "return_5d_pct": 2.5,
+        "return_8d_pct": 5.4,
+        "ma5_gap_pct": 4.44,
+        "ma10_gap_pct": 4.72,
+        "drawdown_8d_pct": 0.0,
+        "trend_penalty": 0.0,
+        "trend_label": "趋势中性"
+      }
+    },
+    {
+      "code": "603986",
+      "name": "兆易创新",
+      "margin_date": "20261215",
+      "metrics": {
+        "business_purity_score": 50,
+        "margin_balance": 12290231517.0,
+        "margin_buy": 575394673.0,
+        "float_market_cap": null,
+        "margin_balance_ratio": null,
+        "turnover_rate": 3.43,
+        "financing_pressure_score": 49.45,
+        "incremental_financing_pressure_score": 61.82,
+        "margin_burden_score": 0.0,
+        "turnover_heat_score": 27.44
+      },
+      "trap_score": 45.24
+    },
+    {
+      "code": "603501",
+      "name": "豪威集团",
+      "margin_date": "20261215",
+      "metrics": {
+        "business_purity_score": 50,
+        "margin_balance": 4037041329.0,
+        "margin_buy": 56007058.0,
+        "float_market_cap": null,
+        "margin_balance_ratio": null,
+        "turnover_rate": 2.49,
+        "financing_pressure_score": 19.42,
+        "incremental_financing_pressure_score": 24.28,
+        "margin_burden_score": 0.0,
+        "turnover_heat_score": 19.92
+      },
+      "trap_score": 30.22
+    },
+    {
+      "code": "603893",
+      "name": "瑞芯微",
+      "margin_date": "20261215",
+      "metrics": {
+        "business_purity_score": 50,
+        "margin_balance": 2118976606.0,
+        "margin_buy": 456708770.0,
+        "float_market_cap": null,
+        "margin_balance_ratio": null,
+        "turnover_rate": 4.54,
+        "financing_pressure_score": 80.0,
+        "incremental_financing_pressure_score": 100.0,
+        "margin_burden_score": 0.0,
+        "turnover_heat_score": 36.32
+      },
+      "trap_score": 60.76
+    },
+    {
+      "code": "688111",
+      "name": "金山办公",
+      "margin_date": "20261215",
+      "metrics": {
+        "business_purity_score": 50,
+        "margin_balance": 4202387620.0,
+        "margin_buy": 72903395.0,
+        "float_market_cap": null,
+        "margin_balance_ratio": null,
+        "turnover_rate": 0.74,
+        "financing_pressure_score": 24.29,
+        "incremental_financing_pressure_score": 30.36,
+        "margin_burden_score": 0.0,
+        "turnover_heat_score": 5.92
+      },
+      "trap_score": 29.61
+    },
+    {
+      "code": "688041",
+      "name": "海光信息",
+      "margin_date": "20261215",
+      "metrics": {
+        "business_purity_score": 50,
+        "margin_balance": 7993411300.0,
+        "margin_buy": 463834994.0,
+        "float_market_cap": null,
+        "margin_balance_ratio": null,
+        "turnover_rate": 1.02,
+        "financing_pressure_score": 56.28,
+        "incremental_financing_pressure_score": 70.35,
+        "margin_burden_score": 0.0,
+        "turnover_heat_score": 8.16
+      },
+      "trap_score": 44.46
+    },
+    {
+      "code": "688012",
+      "name": "中微公司",
+      "margin_date": "20261215",
+      "metrics": {
+        "business_purity_score": 50,
+        "margin_balance": 4193696660.0,
+        "margin_buy": 393529588.0,
+        "float_market_cap": null,
+        "margin_balance_ratio": null,
+        "turnover_rate": 1.9,
+        "financing_pressure_score": 72.15,
+        "incremental_financing_pressure_score": 90.19,
+        "margin_burden_score": 0.0,
+        "turnover_heat_score": 15.2
+      },
+      "trap_score": 53.01
+    },
+    {
+      "code": "688008",
+      "name": "澜起科技",
+      "margin_date": "20261215",
+      "metrics": {
+        "business_purity_score": 50,
+        "margin_balance": 7972262010.0,
+        "margin_buy": 156700188.0,
         "float_market_cap": null,
         "margin_balance_ratio": null,
         "turnover_rate": 2.87,
-        "financing_pressure_score": 77.42,
-        "incremental_financing_pressure_score": 96.77,
+        "financing_pressure_score": 27.52,
+        "incremental_financing_pressure_score": 34.4,
         "margin_burden_score": 0.0,
         "turnover_heat_score": 22.96
       },
-      "trap_score": 56.93
+      "trap_score": 34.48
     },
     {
-      "code": "300212",
-      "name": "*ST易录",
-      "margin_date": "20261214",
+      "code": "688169",
+      "name": "石头科技",
+      "margin_date": "20261215",
+      "metrics": {
+        "business_purity_score": 50,
+        "margin_balance": 641410087.0,
+        "margin_buy": 141811340.0,
+        "float_market_cap": null,
+        "margin_balance_ratio": null,
+        "turnover_rate": 3.37,
+        "financing_pressure_score": 80.0,
+        "incremental_financing_pressure_score": 100.0,
+        "margin_burden_score": 0.0,
+        "turnover_heat_score": 26.96
+      },
+      "trap_score": 58.89
+    },
+    {
+      "code": "688072",
+      "name": "拓荆科技",
+      "margin_date": "20261215",
+      "metrics": {
+        "business_purity_score": 50,
+        "margin_balance": 1664367957.0,
+        "margin_buy": 338309094.0,
+        "float_market_cap": null,
+        "margin_balance_ratio": null,
+        "turnover_rate": 2.25,
+        "financing_pressure_score": 80.0,
+        "incremental_financing_pressure_score": 100.0,
+        "margin_burden_score": 0.0,
+        "turnover_heat_score": 18.0
+      },
+      "trap_score": 57.1
+    },
+    {
+      "code": "688099",
+      "name": "晶晨股份",
+      "margin_date": "20261215",
+      "metrics": {
+        "business_purity_score": 50,
+        "margin_balance": 873579240.0,
+        "margin_buy": 81408370.0,
+        "float_market_cap": null,
+        "margin_balance_ratio": null,
+        "turnover_rate": 2.68,
+        "financing_pressure_score": 71.96,
+        "incremental_financing_pressure_score": 89.95,
+        "margin_burden_score": 0.0,
+        "turnover_heat_score": 21.44
+      },
+      "trap_score": 54.17
+    },
+    {
+      "code": "688027",
+      "name": "国盾量子",
+      "margin_date": "20261215",
+      "metrics": {
+        "business_purity_score": 50,
+        "margin_balance": 1087196339.0,
+        "margin_buy": 53814267.0,
+        "float_market_cap": null,
+        "margin_balance_ratio": null,
+        "turnover_rate": 2.59,
+        "financing_pressure_score": 51.6,
+        "incremental_financing_pressure_score": 64.5,
+        "margin_burden_score": 0.0,
+        "turnover_heat_score": 20.72
+      },
+      "trap_score": 44.86
+    },
+    {
+      "code": "688608",
+      "name": "恒玄科技",
+      "margin_date": "20261215",
+      "metrics": {
+        "business_purity_score": 50,
+        "margin_balance": 801264952.0,
+        "margin_buy": 111916585.0,
+        "float_market_cap": null,
+        "margin_balance_ratio": null,
+        "turnover_rate": 5.7,
+        "financing_pressure_score": 80.0,
+        "incremental_financing_pressure_score": 100.0,
+        "margin_burden_score": 0.0,
+        "turnover_heat_score": 45.6
+      },
+      "trap_score": 62.62
+    },
+    {
+      "code": "688018",
+      "name": "乐鑫科技",
+      "margin_date": "20261215",
+      "metrics": {
+        "business_purity_score": 50,
+        "margin_balance": 790811700.0,
+        "margin_buy": 172034717.0,
+        "float_market_cap": null,
+        "margin_balance_ratio": null,
+        "turnover_rate": 4.44,
+        "financing_pressure_score": 80.0,
+        "incremental_financing_pressure_score": 100.0,
+        "margin_burden_score": 0.0,
+        "turnover_heat_score": 35.52
+      },
+      "trap_score": 60.6
+    },
+    {
+      "code": "688036",
+      "name": "传音控股",
+      "margin_date": "20261215",
+      "metrics": {
+        "business_purity_score": 50,
+        "margin_balance": 673444139.0,
+        "margin_buy": 21009128.0,
+        "float_market_cap": null,
+        "margin_balance_ratio": null,
+        "turnover_rate": 0.93,
+        "financing_pressure_score": 36.96,
+        "incremental_financing_pressure_score": 46.2,
+        "margin_burden_score": 0.0,
+        "turnover_heat_score": 7.44
+      },
+      "trap_score": 35.62
+    },
+    {
+      "code": "688047",
+      "name": "龙芯中科",
+      "margin_date": "20261215",
+      "metrics": {
+        "business_purity_score": 50,
+        "margin_balance": 1053863202.0,
+        "margin_buy": 24666463.0,
+        "float_market_cap": null,
+        "margin_balance_ratio": null,
+        "turnover_rate": 0.97,
+        "financing_pressure_score": 30.72,
+        "incremental_financing_pressure_score": 38.41,
+        "margin_burden_score": 0.0,
+        "turnover_heat_score": 7.76
+      },
+      "trap_score": 32.88
+    },
+    {
+      "code": "688126",
+      "name": "沪硅产业",
+      "margin_date": "20261215",
+      "metrics": {
+        "business_purity_score": 50,
+        "margin_balance": 1659249971.0,
+        "margin_buy": 111504926.0,
+        "float_market_cap": null,
+        "margin_balance_ratio": null,
+        "turnover_rate": 2.0,
+        "financing_pressure_score": 61.17,
+        "incremental_financing_pressure_score": 76.47,
+        "margin_burden_score": 0.0,
+        "turnover_heat_score": 16.0
+      },
+      "trap_score": 48.23
+    },
+    {
+      "code": "688037",
+      "name": "芯源微",
+      "margin_date": "20261215",
+      "metrics": {
+        "business_purity_score": 50,
+        "margin_balance": 548058996.0,
+        "margin_buy": 135102246.0,
+        "float_market_cap": null,
+        "margin_balance_ratio": null,
+        "turnover_rate": 3.28,
+        "financing_pressure_score": 80.0,
+        "incremental_financing_pressure_score": 100.0,
+        "margin_burden_score": 0.0,
+        "turnover_heat_score": 26.24
+      },
+      "trap_score": 58.75
+    },
+    {
+      "code": "688213",
+      "name": "思特威-W",
+      "margin_date": "20261215",
+      "metrics": {
+        "business_purity_score": 50,
+        "margin_balance": 945872238.0,
+        "margin_buy": 35000923.0,
+        "float_market_cap": null,
+        "margin_balance_ratio": null,
+        "turnover_rate": 3.21,
+        "financing_pressure_score": 41.6,
+        "incremental_financing_pressure_score": 52.0,
+        "margin_burden_score": 0.0,
+        "turnover_heat_score": 25.68
+      },
+      "trap_score": 41.36
+    },
+    {
+      "code": "688120",
+      "name": "华海清科",
+      "margin_date": "20261215",
+      "metrics": {
+        "business_purity_score": 50,
+        "margin_balance": 1403312381.0,
+        "margin_buy": 140811524.0,
+        "float_market_cap": null,
+        "margin_balance_ratio": null,
+        "turnover_rate": 2.51,
+        "financing_pressure_score": 74.1,
+        "incremental_financing_pressure_score": 92.63,
+        "margin_burden_score": 0.0,
+        "turnover_heat_score": 20.08
+      },
+      "trap_score": 54.86
+    },
+    {
+      "code": "688981",
+      "name": "中芯国际",
+      "margin_date": "20261215",
       "metrics": {
         "business_purity_score": 50,
         "margin_balance": null,
         "margin_buy": null,
         "float_market_cap": null,
         "margin_balance_ratio": null,
-        "turnover_rate": 0.83,
+        "turnover_rate": 1.85,
         "financing_pressure_score": 0.0,
         "incremental_financing_pressure_score": 0.0,
         "margin_burden_score": 0.0,
-        "turnover_heat_score": 6.64
+        "turnover_heat_score": 14.8
       },
-      "trap_score": 18.83
+      "trap_score": 20.46
+    },
+    {
+      "code": "603296",
+      "name": "华勤技术",
+      "margin_date": "20261215",
+      "metrics": {
+        "business_purity_score": 50,
+        "margin_balance": 757008440.0,
+        "margin_buy": 24078108.0,
+        "float_market_cap": null,
+        "margin_balance_ratio": null,
+        "turnover_rate": 0.68,
+        "financing_pressure_score": 37.45,
+        "incremental_financing_pressure_score": 46.81,
+        "margin_burden_score": 0.0,
+        "turnover_heat_score": 5.44
+      },
+      "trap_score": 35.44
+    },
+    {
+      "code": "300033",
+      "name": "同花顺",
+      "margin_date": "20261215",
+      "metrics": {
+        "business_purity_score": 50,
+        "margin_balance": 4889156412.0,
+        "margin_buy": 76011505.0,
+        "float_market_cap": null,
+        "margin_balance_ratio": null,
+        "turnover_rate": 1.49,
+        "financing_pressure_score": 21.77,
+        "incremental_financing_pressure_score": 27.21,
+        "margin_burden_score": 0.0,
+        "turnover_heat_score": 11.92
+      },
+      "trap_score": 29.68
+    },
+    {
+      "code": "300496",
+      "name": "中科创达",
+      "margin_date": "20261215",
+      "metrics": {
+        "business_purity_score": 50,
+        "margin_balance": 1414597806.0,
+        "margin_buy": 25928638.0,
+        "float_market_cap": null,
+        "margin_balance_ratio": null,
+        "turnover_rate": 2.55,
+        "financing_pressure_score": 25.66,
+        "incremental_financing_pressure_score": 32.08,
+        "margin_burden_score": 0.0,
+        "turnover_heat_score": 20.4
+      },
+      "trap_score": 33.13
+    },
+    {
+      "code": "300502",
+      "name": "新易盛",
+      "margin_date": "20261215",
+      "metrics": {
+        "business_purity_score": 50,
+        "margin_balance": 11781325042.0,
+        "margin_buy": 1597999194.0,
+        "float_market_cap": null,
+        "margin_balance_ratio": null,
+        "turnover_rate": 7.41,
+        "financing_pressure_score": 80.0,
+        "incremental_financing_pressure_score": 100.0,
+        "margin_burden_score": 0.0,
+        "turnover_heat_score": 59.28
+      },
+      "trap_score": 65.36
+    },
+    {
+      "code": "300223",
+      "name": "君正股份",
+      "margin_date": "20261215",
+      "metrics": {
+        "business_purity_score": 50,
+        "margin_balance": 2699827243.0,
+        "margin_buy": 161319465.0,
+        "float_market_cap": null,
+        "margin_balance_ratio": null,
+        "turnover_rate": 4.76,
+        "financing_pressure_score": 57.2,
+        "incremental_financing_pressure_score": 71.5,
+        "margin_burden_score": 0.0,
+        "turnover_heat_score": 38.08,
+        "turnover_z_score": -1.16
+      },
+      "trap_score": 50.86,
+      "trend": {
+        "available": true,
+        "down_streak": 0,
+        "return_3d_pct": 0.45,
+        "return_5d_pct": -1.86,
+        "return_8d_pct": -4.53,
+        "ma5_gap_pct": -0.09,
+        "ma10_gap_pct": -1.99,
+        "drawdown_8d_pct": -3.83,
+        "trend_penalty": 0.0,
+        "trend_label": "趋势中性"
+      }
+    },
+    {
+      "code": "300383",
+      "name": "光环新网",
+      "margin_date": "20261215",
+      "metrics": {
+        "business_purity_score": 50,
+        "margin_balance": 1075205982.0,
+        "margin_buy": 16314207.0,
+        "float_market_cap": null,
+        "margin_balance_ratio": null,
+        "turnover_rate": 1.81,
+        "financing_pressure_score": 21.24,
+        "incremental_financing_pressure_score": 26.55,
+        "margin_burden_score": 0.0,
+        "turnover_heat_score": 14.48
+      },
+      "trap_score": 29.95
+    },
+    {
+      "code": "300458",
+      "name": "全志科技",
+      "margin_date": "20261215",
+      "metrics": {
+        "business_purity_score": 50,
+        "margin_balance": 1315862404.0,
+        "margin_buy": 121340512.0,
+        "float_market_cap": null,
+        "margin_balance_ratio": null,
+        "turnover_rate": 4.94,
+        "financing_pressure_score": 71.66,
+        "incremental_financing_pressure_score": 89.58,
+        "margin_burden_score": 0.0,
+        "turnover_heat_score": 39.52
+      },
+      "trap_score": 57.65
+    },
+    {
+      "code": "300474",
+      "name": "景嘉微",
+      "margin_date": "20261215",
+      "metrics": {
+        "business_purity_score": 50,
+        "margin_balance": 1203821580.0,
+        "margin_buy": 13679745.0,
+        "float_market_cap": null,
+        "margin_balance_ratio": null,
+        "turnover_rate": 2.05,
+        "financing_pressure_score": 15.91,
+        "incremental_financing_pressure_score": 19.89,
+        "margin_burden_score": 0.0,
+        "turnover_heat_score": 16.4
+      },
+      "trap_score": 27.94
+    },
+    {
+      "code": "300454",
+      "name": "深信服",
+      "margin_date": "20261215",
+      "metrics": {
+        "business_purity_score": 50,
+        "margin_balance": 779033529.0,
+        "margin_buy": 93412510.0,
+        "float_market_cap": null,
+        "margin_balance_ratio": null,
+        "turnover_rate": 3.5,
+        "financing_pressure_score": 79.97,
+        "incremental_financing_pressure_score": 99.97,
+        "margin_burden_score": 0.0,
+        "turnover_heat_score": 28.0
+      },
+      "trap_score": 59.09
+    },
+    {
+      "code": "300212",
+      "name": "*ST易录",
+      "margin_date": "20261215",
+      "metrics": {
+        "business_purity_score": 50,
+        "margin_balance": null,
+        "margin_buy": null,
+        "float_market_cap": null,
+        "margin_balance_ratio": null,
+        "turnover_rate": 0.55,
+        "financing_pressure_score": 0.0,
+        "incremental_financing_pressure_score": 0.0,
+        "margin_burden_score": 0.0,
+        "turnover_heat_score": 4.4
+      },
+      "trap_score": 18.38
     },
     {
       "code": "300251",
       "name": "光线传媒",
-      "margin_date": "20261214",
+      "margin_date": "20261215",
       "metrics": {
         "business_purity_score": 50,
-        "margin_balance": 1057323004.0,
-        "margin_buy": 91535463.0,
+        "margin_balance": 1076985116.0,
+        "margin_buy": 76570816.0,
         "float_market_cap": null,
         "margin_balance_ratio": null,
-        "turnover_rate": 1.87,
-        "financing_pressure_score": 69.97,
-        "incremental_financing_pressure_score": 87.46,
+        "turnover_rate": 2.3,
+        "financing_pressure_score": 63.25,
+        "incremental_financing_pressure_score": 79.06,
         "margin_burden_score": 0.0,
-        "turnover_heat_score": 14.96
+        "turnover_heat_score": 18.4
       },
-      "trap_score": 51.98
+      "trap_score": 49.64
     },
     {
       "code": "300229",
       "name": "拓尔思",
-      "margin_date": "20261214",
+      "margin_date": "20261215",
       "metrics": {
         "business_purity_score": 50,
-        "margin_balance": 777548522.0,
-        "margin_buy": 24332427.0,
+        "margin_balance": 773417355.0,
+        "margin_buy": 9314929.0,
         "float_market_cap": null,
         "margin_balance_ratio": null,
-        "turnover_rate": 1.65,
-        "financing_pressure_score": 37.04,
-        "incremental_financing_pressure_score": 46.29,
+        "turnover_rate": 2.36,
+        "financing_pressure_score": 16.86,
+        "incremental_financing_pressure_score": 21.08,
         "margin_burden_score": 0.0,
-        "turnover_heat_score": 13.2
+        "turnover_heat_score": 18.88
       },
-      "trap_score": 36.81
+      "trap_score": 28.86
     },
     {
       "code": "300624",
       "name": "万兴科技",
-      "margin_date": "20261214",
+      "margin_date": "20261215",
       "metrics": {
         "business_purity_score": 50,
-        "margin_balance": 481863305.0,
-        "margin_buy": 28979978.0,
+        "margin_balance": 478748967.0,
+        "margin_buy": 14762130.0,
         "float_market_cap": null,
         "margin_balance_ratio": null,
-        "turnover_rate": 3.01,
-        "financing_pressure_score": 57.41,
-        "incremental_financing_pressure_score": 71.76,
+        "turnover_rate": 3.21,
+        "financing_pressure_score": 36.67,
+        "incremental_financing_pressure_score": 45.83,
         "margin_burden_score": 0.0,
-        "turnover_heat_score": 24.08
+        "turnover_heat_score": 25.68
       },
-      "trap_score": 48.15
+      "trap_score": 39.14
     },
     {
       "code": "300442",
       "name": "润泽科技",
-      "margin_date": "20261214",
+      "margin_date": "20261215",
       "metrics": {
         "business_purity_score": 50,
-        "margin_balance": 2442076244.0,
-        "margin_buy": 92795379.0,
+        "margin_balance": 2412750252.0,
+        "margin_buy": 49455192.0,
         "float_market_cap": null,
         "margin_balance_ratio": null,
-        "turnover_rate": 0.74,
-        "financing_pressure_score": 42.4,
-        "incremental_financing_pressure_score": 53.0,
+        "turnover_rate": 0.8,
+        "financing_pressure_score": 28.4,
+        "incremental_financing_pressure_score": 35.5,
         "margin_burden_score": 0.0,
-        "turnover_heat_score": 5.92
+        "turnover_heat_score": 6.4
       },
-      "trap_score": 37.76
+      "trap_score": 31.56
     },
     {
       "code": "300803",
       "name": "指南针",
-      "margin_date": "20261214",
+      "margin_date": "20261215",
       "metrics": {
         "business_purity_score": 50,
-        "margin_balance": 2540292377.0,
-        "margin_buy": 98673196.0,
+        "margin_balance": 2541634239.0,
+        "margin_buy": 62283197.0,
         "float_market_cap": null,
         "margin_balance_ratio": null,
-        "turnover_rate": 1.32,
-        "financing_pressure_score": 43.07,
-        "incremental_financing_pressure_score": 53.84,
+        "turnover_rate": 1.56,
+        "financing_pressure_score": 31.6,
+        "incremental_financing_pressure_score": 39.51,
         "margin_burden_score": 0.0,
-        "turnover_heat_score": 10.56
+        "turnover_heat_score": 12.48
       },
-      "trap_score": 38.99
+      "trap_score": 34.22
     },
     {
       "code": "300364",
       "name": "中文在线",
-      "margin_date": "20261214",
+      "margin_date": "20261215",
       "metrics": {
         "business_purity_score": 50,
-        "margin_balance": 1065917315.0,
-        "margin_buy": 94371004.0,
+        "margin_balance": 1087321846.0,
+        "margin_buy": 83737426.0,
         "float_market_cap": null,
         "margin_balance_ratio": null,
-        "turnover_rate": 5.02,
-        "financing_pressure_score": 70.56,
-        "incremental_financing_pressure_score": 88.2,
+        "turnover_rate": 5.39,
+        "financing_pressure_score": 66.41,
+        "incremental_financing_pressure_score": 83.01,
         "margin_burden_score": 0.0,
-        "turnover_heat_score": 40.16,
-        "turnover_z_score": -1.26
+        "turnover_heat_score": 43.12,
+        "turnover_z_score": -1.07
       },
-      "trap_score": 57.28,
+      "trap_score": 56.01,
       "trend": {
         "available": true,
-        "down_streak": 1,
-        "return_3d_pct": -0.56,
-        "return_5d_pct": -0.39,
-        "return_8d_pct": -0.82,
-        "ma5_gap_pct": 0.16,
-        "ma10_gap_pct": 0.09,
-        "drawdown_8d_pct": -0.56,
+        "down_streak": 2,
+        "return_3d_pct": 0.22,
+        "return_5d_pct": 0.88,
+        "return_8d_pct": 2.66,
+        "ma5_gap_pct": -0.41,
+        "ma10_gap_pct": 0.17,
+        "drawdown_8d_pct": -0.96,
         "trend_penalty": 0.0,
         "trend_label": "趋势中性"
       }
@@ -14601,32 +14740,45 @@ window.__QUANT_DATA__ = {
     {
       "code": "300394",
       "name": "天孚通信",
-      "margin_date": "20261214",
+      "margin_date": "20261215",
       "metrics": {
         "business_purity_score": 50,
-        "margin_balance": 4781202714.0,
-        "margin_buy": 712985946.0,
+        "margin_balance": 4889026151.0,
+        "margin_buy": 665030844.0,
         "float_market_cap": null,
         "margin_balance_ratio": null,
-        "turnover_rate": 3.96,
+        "turnover_rate": 6.57,
         "financing_pressure_score": 80.0,
         "incremental_financing_pressure_score": 100.0,
         "margin_burden_score": 0.0,
-        "turnover_heat_score": 31.68
+        "turnover_heat_score": 52.56,
+        "turnover_z_score": 0.49
       },
-      "trap_score": 59.84
+      "trap_score": 64.01,
+      "trend": {
+        "available": true,
+        "down_streak": 0,
+        "return_3d_pct": 13.5,
+        "return_5d_pct": 11.41,
+        "return_8d_pct": 9.02,
+        "ma5_gap_pct": 7.49,
+        "ma10_gap_pct": 7.72,
+        "drawdown_8d_pct": 0.0,
+        "trend_penalty": 0.0,
+        "trend_label": "趋势中性"
+      }
     },
     {
       "code": "300570",
       "name": "太辰光",
-      "margin_date": "20261214",
+      "margin_date": "20261215",
       "metrics": {
         "business_purity_score": 50,
-        "margin_balance": 1319932921.0,
-        "margin_buy": 414321632.0,
+        "margin_balance": 1343283147.0,
+        "margin_buy": 456303486.0,
         "float_market_cap": null,
         "margin_balance_ratio": null,
-        "turnover_rate": 18.91,
+        "turnover_rate": 14.83,
         "financing_pressure_score": 80.0,
         "incremental_financing_pressure_score": 100.0,
         "margin_burden_score": 0.0,
@@ -14637,48 +14789,48 @@ window.__QUANT_DATA__ = {
     {
       "code": "300782",
       "name": "卓胜微",
-      "margin_date": "20261214",
+      "margin_date": "20261215",
       "metrics": {
         "business_purity_score": 50,
-        "margin_balance": 1255712342.0,
-        "margin_buy": 24803164.0,
+        "margin_balance": 1249882505.0,
+        "margin_buy": 22247486.0,
         "float_market_cap": null,
         "margin_balance_ratio": null,
-        "turnover_rate": 1.07,
-        "financing_pressure_score": 27.65,
-        "incremental_financing_pressure_score": 34.57,
+        "turnover_rate": 1.21,
+        "financing_pressure_score": 24.92,
+        "incremental_financing_pressure_score": 31.15,
         "margin_burden_score": 0.0,
-        "turnover_heat_score": 8.56
+        "turnover_heat_score": 9.68
       },
-      "trap_score": 31.65
+      "trap_score": 30.65
     },
     {
       "code": "300548",
       "name": "长芯博创",
-      "margin_date": "20261214",
+      "margin_date": "20261215",
       "metrics": {
         "business_purity_score": 50,
-        "margin_balance": 1603252954.0,
-        "margin_buy": 121233893.0,
+        "margin_balance": 1600085861.0,
+        "margin_buy": 128916196.0,
         "float_market_cap": null,
         "margin_balance_ratio": null,
-        "turnover_rate": 5.54,
-        "financing_pressure_score": 65.66,
-        "incremental_financing_pressure_score": 82.08,
+        "turnover_rate": 6.69,
+        "financing_pressure_score": 68.17,
+        "incremental_financing_pressure_score": 85.21,
         "margin_burden_score": 0.0,
-        "turnover_heat_score": 44.32,
-        "turnover_z_score": -1.03
+        "turnover_heat_score": 53.52,
+        "turnover_z_score": -0.37
       },
-      "trap_score": 55.91,
+      "trap_score": 58.88,
       "trend": {
         "available": true,
-        "down_streak": 1,
-        "return_3d_pct": -3.78,
-        "return_5d_pct": -2.08,
-        "return_8d_pct": -14.05,
-        "ma5_gap_pct": -0.67,
-        "ma10_gap_pct": -4.19,
-        "drawdown_8d_pct": -5.14,
+        "down_streak": 0,
+        "return_3d_pct": 4.97,
+        "return_5d_pct": 3.74,
+        "return_8d_pct": -1.52,
+        "ma5_gap_pct": 2.36,
+        "ma10_gap_pct": 0.66,
+        "drawdown_8d_pct": -0.11,
         "trend_penalty": 0.0,
         "trend_label": "趋势中性"
       }
@@ -14686,436 +14838,423 @@ window.__QUANT_DATA__ = {
     {
       "code": "300604",
       "name": "长川科技",
-      "margin_date": "20261214",
+      "margin_date": "20261215",
       "metrics": {
         "business_purity_score": 50,
-        "margin_balance": 2530403532.0,
-        "margin_buy": 385294133.0,
+        "margin_balance": 2619009245.0,
+        "margin_buy": 303523749.0,
         "float_market_cap": null,
         "margin_balance_ratio": null,
-        "turnover_rate": 3.44,
-        "financing_pressure_score": 80.0,
-        "incremental_financing_pressure_score": 100.0,
+        "turnover_rate": 3.46,
+        "financing_pressure_score": 78.77,
+        "incremental_financing_pressure_score": 98.46,
         "margin_burden_score": 0.0,
-        "turnover_heat_score": 27.52
+        "turnover_heat_score": 27.68
       },
-      "trap_score": 59.0
+      "trap_score": 58.48
     },
     {
       "code": "300118",
       "name": "东方日升",
-      "margin_date": "20261214",
+      "margin_date": "20261215",
       "metrics": {
         "business_purity_score": 50,
-        "margin_balance": 488984168.0,
-        "margin_buy": 15395912.0,
+        "margin_balance": 486833377.0,
+        "margin_buy": 13068796.0,
         "float_market_cap": null,
         "margin_balance_ratio": null,
-        "turnover_rate": 2.81,
-        "financing_pressure_score": 37.19,
-        "incremental_financing_pressure_score": 46.49,
+        "turnover_rate": 3.76,
+        "financing_pressure_score": 33.48,
+        "incremental_financing_pressure_score": 41.84,
         "margin_burden_score": 0.0,
-        "turnover_heat_score": 22.48
+        "turnover_heat_score": 30.08
       },
-      "trap_score": 38.73
+      "trap_score": 38.58
     },
     {
       "code": "300373",
       "name": "扬杰科技",
-      "margin_date": "20261214",
+      "margin_date": "20261215",
       "metrics": {
         "business_purity_score": 50,
-        "margin_balance": 1104439878.0,
-        "margin_buy": 42409139.0,
+        "margin_balance": 1094035136.0,
+        "margin_buy": 41305600.0,
         "float_market_cap": null,
         "margin_balance_ratio": null,
-        "turnover_rate": 1.02,
-        "financing_pressure_score": 42.72,
-        "incremental_financing_pressure_score": 53.4,
+        "turnover_rate": 1.15,
+        "financing_pressure_score": 42.2,
+        "incremental_financing_pressure_score": 52.76,
         "margin_burden_score": 0.0,
-        "turnover_heat_score": 8.16
+        "turnover_heat_score": 9.2
       },
-      "trap_score": 38.36
+      "trap_score": 38.33
     },
     {
       "code": "301236",
       "name": "软通动力",
-      "margin_date": "20261214",
+      "margin_date": "20261215",
       "metrics": {
         "business_purity_score": 50,
-        "margin_balance": 1878845055.0,
-        "margin_buy": 180775378.0,
+        "margin_balance": 1866732732.0,
+        "margin_buy": 127433374.0,
         "float_market_cap": null,
         "margin_balance_ratio": null,
-        "turnover_rate": 3.41,
-        "financing_pressure_score": 72.86,
-        "incremental_financing_pressure_score": 91.08,
+        "turnover_rate": 2.68,
+        "financing_pressure_score": 61.74,
+        "incremental_financing_pressure_score": 77.18,
         "margin_burden_score": 0.0,
-        "turnover_heat_score": 27.28
+        "turnover_heat_score": 21.44
       },
-      "trap_score": 55.74
+      "trap_score": 49.57
     },
     {
       "code": "301269",
       "name": "华大九天",
-      "margin_date": "20261214",
+      "margin_date": "20261215",
       "metrics": {
         "business_purity_score": 50,
-        "margin_balance": 781512348.0,
-        "margin_buy": 49697962.0,
+        "margin_balance": 781643228.0,
+        "margin_buy": 31420984.0,
         "float_market_cap": null,
         "margin_balance_ratio": null,
-        "turnover_rate": 0.94,
-        "financing_pressure_score": 59.25,
-        "incremental_financing_pressure_score": 74.06,
+        "turnover_rate": 0.89,
+        "financing_pressure_score": 44.16,
+        "incremental_financing_pressure_score": 55.2,
         "margin_burden_score": 0.0,
-        "turnover_heat_score": 7.52
+        "turnover_heat_score": 7.12
       },
-      "trap_score": 45.67
+      "trap_score": 38.8
     },
     {
       "code": "301312",
       "name": "智立方",
-      "margin_date": "20261214",
+      "margin_date": "20261215",
       "metrics": {
         "business_purity_score": 50,
-        "margin_balance": 189673898.0,
-        "margin_buy": 12154639.0,
+        "margin_balance": 183483931.0,
+        "margin_buy": 12948710.0,
         "float_market_cap": null,
         "margin_balance_ratio": null,
-        "turnover_rate": 4.11,
-        "financing_pressure_score": 59.51,
-        "incremental_financing_pressure_score": 74.39,
+        "turnover_rate": 8.89,
+        "financing_pressure_score": 62.97,
+        "incremental_financing_pressure_score": 78.71,
         "margin_burden_score": 0.0,
-        "turnover_heat_score": 32.88,
-        "turnover_z_score": -1.22
+        "turnover_heat_score": 71.12
       },
-      "trap_score": 50.86,
-      "trend": {
-        "available": true,
-        "down_streak": 0,
-        "return_3d_pct": -3.42,
-        "return_5d_pct": -3.26,
-        "return_8d_pct": -11.36,
-        "ma5_gap_pct": -1.08,
-        "ma10_gap_pct": -3.89,
-        "drawdown_8d_pct": -7.48,
-        "trend_penalty": 0.0,
-        "trend_label": "趋势中性"
-      }
+      "trap_score": 60.06
     },
     {
       "code": "301308",
       "name": "江波龙",
-      "margin_date": "20261214",
+      "margin_date": "20261215",
       "metrics": {
         "business_purity_score": 50,
-        "margin_balance": 4455562487.0,
-        "margin_buy": 196391560.0,
+        "margin_balance": 4410174857.0,
+        "margin_buy": 115542525.0,
         "float_market_cap": null,
         "margin_balance_ratio": null,
-        "turnover_rate": 2.29,
-        "financing_pressure_score": 47.26,
-        "incremental_financing_pressure_score": 59.08,
+        "turnover_rate": 2.65,
+        "financing_pressure_score": 32.96,
+        "incremental_financing_pressure_score": 41.2,
         "margin_burden_score": 0.0,
-        "turnover_heat_score": 18.32
+        "turnover_heat_score": 21.2
       },
-      "trap_score": 42.43
+      "trap_score": 36.57
     },
     {
       "code": "301095",
       "name": "广立微",
-      "margin_date": "20261214",
+      "margin_date": "20261215",
       "metrics": {
         "business_purity_score": 50,
-        "margin_balance": 598536731.0,
-        "margin_buy": 30055555.0,
+        "margin_balance": 599841675.0,
+        "margin_buy": 37789801.0,
         "float_market_cap": null,
         "margin_balance_ratio": null,
-        "turnover_rate": 3.07,
-        "financing_pressure_score": 52.11,
-        "incremental_financing_pressure_score": 65.14,
+        "turnover_rate": 2.86,
+        "financing_pressure_score": 58.93,
+        "incremental_financing_pressure_score": 73.67,
         "margin_burden_score": 0.0,
-        "turnover_heat_score": 24.56
+        "turnover_heat_score": 22.88
       },
-      "trap_score": 45.86
+      "trap_score": 48.59
     },
     {
       "code": "301171",
       "name": "易点天下",
-      "margin_date": "20261214",
+      "margin_date": "20261215",
       "metrics": {
         "business_purity_score": 50,
-        "margin_balance": 1133889204.0,
-        "margin_buy": 106811472.0,
+        "margin_balance": 1135189760.0,
+        "margin_buy": 86317705.0,
         "float_market_cap": null,
         "margin_balance_ratio": null,
-        "turnover_rate": 6.27,
-        "financing_pressure_score": 72.26,
-        "incremental_financing_pressure_score": 90.32,
+        "turnover_rate": 8.23,
+        "financing_pressure_score": 65.89,
+        "incremental_financing_pressure_score": 82.36,
         "margin_burden_score": 0.0,
-        "turnover_heat_score": 50.16,
-        "turnover_z_score": -0.77
+        "turnover_heat_score": 65.84
       },
-      "trap_score": 60.05,
-      "trend": {
-        "available": true,
-        "down_streak": 0,
-        "return_3d_pct": -0.24,
-        "return_5d_pct": -2.55,
-        "return_8d_pct": -3.94,
-        "ma5_gap_pct": 0.24,
-        "ma10_gap_pct": -0.28,
-        "drawdown_8d_pct": -2.55,
-        "trend_penalty": 0.0,
-        "trend_label": "趋势中性"
-      }
+      "trap_score": 60.32
     },
     {
       "code": "301165",
       "name": "锐捷网络",
-      "margin_date": "20261214",
+      "margin_date": "20261215",
       "metrics": {
         "business_purity_score": 50,
-        "margin_balance": 517948415.0,
-        "margin_buy": 60506614.0,
+        "margin_balance": 527214428.0,
+        "margin_buy": 58233340.0,
         "float_market_cap": null,
         "margin_balance_ratio": null,
-        "turnover_rate": 0.77,
-        "financing_pressure_score": 79.05,
-        "incremental_financing_pressure_score": 98.81,
+        "turnover_rate": 0.8,
+        "financing_pressure_score": 77.14,
+        "incremental_financing_pressure_score": 96.42,
         "margin_burden_score": 0.0,
-        "turnover_heat_score": 6.16
+        "turnover_heat_score": 6.4
       },
-      "trap_score": 54.3
+      "trap_score": 53.49
     },
     {
       "code": "300059",
       "name": "东方财富",
-      "margin_date": "20261214",
+      "margin_date": "20261215",
       "metrics": {
         "business_purity_score": 50,
-        "margin_balance": 20037927757.0,
-        "margin_buy": 244832668.0,
+        "margin_balance": 19995720527.0,
+        "margin_buy": 210946868.0,
         "float_market_cap": null,
         "margin_balance_ratio": null,
-        "turnover_rate": 0.71,
-        "financing_pressure_score": 17.11,
-        "incremental_financing_pressure_score": 21.38,
+        "turnover_rate": 0.73,
+        "financing_pressure_score": 14.77,
+        "incremental_financing_pressure_score": 18.46,
         "margin_burden_score": 0.0,
-        "turnover_heat_score": 5.68
+        "turnover_heat_score": 5.84
       },
-      "trap_score": 26.34
+      "trap_score": 25.31
     },
     {
       "code": "002371",
       "name": "北方华创",
-      "margin_date": "20261214",
+      "margin_date": "20261215",
       "metrics": {
         "business_purity_score": 50,
-        "margin_balance": 2536069833.0,
-        "margin_buy": 199681754.0,
+        "margin_balance": 2615847006.0,
+        "margin_buy": 574505987.0,
         "float_market_cap": null,
         "margin_balance_ratio": null,
-        "turnover_rate": 2.01,
-        "financing_pressure_score": 67.33,
-        "incremental_financing_pressure_score": 84.16,
+        "turnover_rate": 1.74,
+        "financing_pressure_score": 80.0,
+        "incremental_financing_pressure_score": 100.0,
         "margin_burden_score": 0.0,
-        "turnover_heat_score": 16.08
+        "turnover_heat_score": 13.92
       },
-      "trap_score": 51.01
+      "trap_score": 56.28
     },
     {
       "code": "002475",
       "name": "立讯精密",
-      "margin_date": "20261214",
+      "margin_date": "20261215",
       "metrics": {
         "business_purity_score": 50,
-        "margin_balance": 4449472816.0,
-        "margin_buy": 178445480.0,
+        "margin_balance": 4412628846.0,
+        "margin_buy": 128223135.0,
         "float_market_cap": null,
         "margin_balance_ratio": null,
-        "turnover_rate": 0.79,
-        "financing_pressure_score": 44.08,
-        "incremental_financing_pressure_score": 55.1,
+        "turnover_rate": 1.4,
+        "financing_pressure_score": 35.25,
+        "incremental_financing_pressure_score": 44.06,
         "margin_burden_score": 0.0,
-        "turnover_heat_score": 6.32
+        "turnover_heat_score": 11.2
       },
-      "trap_score": 38.6
+      "trap_score": 35.6
     },
     {
       "code": "002463",
       "name": "沪电股份",
-      "margin_date": "20261214",
+      "margin_date": "20261215",
       "metrics": {
         "business_purity_score": 50,
-        "margin_balance": 3908253035.0,
-        "margin_buy": 185309183.0,
+        "margin_balance": 3925516776.0,
+        "margin_buy": 224112199.0,
         "float_market_cap": null,
         "margin_balance_ratio": null,
-        "turnover_rate": 1.94,
-        "financing_pressure_score": 49.93,
-        "incremental_financing_pressure_score": 62.41,
+        "turnover_rate": 2.97,
+        "financing_pressure_score": 55.78,
+        "incremental_financing_pressure_score": 69.73,
         "margin_burden_score": 0.0,
-        "turnover_heat_score": 15.52
+        "turnover_heat_score": 23.76
       },
-      "trap_score": 43.07
+      "trap_score": 47.35
     },
     {
       "code": "002555",
       "name": "三七互娱",
-      "margin_date": "20261214",
+      "margin_date": "20261215",
       "metrics": {
         "business_purity_score": 50,
-        "margin_balance": 1334528638.0,
-        "margin_buy": 57781172.0,
+        "margin_balance": 1368797914.0,
+        "margin_buy": 62054781.0,
         "float_market_cap": null,
         "margin_balance_ratio": null,
-        "turnover_rate": 2.17,
-        "financing_pressure_score": 46.64,
-        "incremental_financing_pressure_score": 58.3,
+        "turnover_rate": 1.39,
+        "financing_pressure_score": 48.27,
+        "incremental_financing_pressure_score": 60.34,
         "margin_burden_score": 0.0,
-        "turnover_heat_score": 17.36
+        "turnover_heat_score": 11.12
       },
-      "trap_score": 41.96
+      "trap_score": 41.45
     },
     {
       "code": "002236",
       "name": "大华股份",
-      "margin_date": "20261214",
+      "margin_date": "20261215",
       "metrics": {
         "business_purity_score": 50,
-        "margin_balance": 1172585489.0,
-        "margin_buy": 36670514.0,
+        "margin_balance": 1173929900.0,
+        "margin_buy": 31291337.0,
         "float_market_cap": null,
         "margin_balance_ratio": null,
-        "turnover_rate": 0.72,
-        "financing_pressure_score": 37.02,
-        "incremental_financing_pressure_score": 46.27,
+        "turnover_rate": 0.98,
+        "financing_pressure_score": 33.32,
+        "incremental_financing_pressure_score": 41.66,
         "margin_burden_score": 0.0,
-        "turnover_heat_score": 5.76
+        "turnover_heat_score": 7.84
       },
-      "trap_score": 35.31
+      "trap_score": 34.06
     },
     {
       "code": "002241",
       "name": "歌尔股份",
-      "margin_date": "20261214",
+      "margin_date": "20261215",
       "metrics": {
         "business_purity_score": 50,
-        "margin_balance": 3649819875.0,
-        "margin_buy": 84340193.0,
+        "margin_balance": 3652350682.0,
+        "margin_buy": 110103951.0,
         "float_market_cap": null,
         "margin_balance_ratio": null,
-        "turnover_rate": 2.38,
-        "financing_pressure_score": 30.49,
-        "incremental_financing_pressure_score": 38.11,
+        "turnover_rate": 3.86,
+        "financing_pressure_score": 36.12,
+        "incremental_financing_pressure_score": 45.15,
         "margin_burden_score": 0.0,
-        "turnover_heat_score": 19.04
+        "turnover_heat_score": 30.88
       },
-      "trap_score": 35.03
+      "trap_score": 39.93
     },
     {
       "code": "600050",
       "name": "中国联通",
-      "margin_date": "20261214",
+      "margin_date": "20261215",
       "metrics": {
         "business_purity_score": 50,
-        "margin_balance": 2659898541.0,
-        "margin_buy": 141189113.0,
+        "margin_balance": 2636849862.0,
+        "margin_buy": 71230217.0,
         "float_market_cap": null,
         "margin_balance_ratio": null,
-        "turnover_rate": 0.49,
-        "financing_pressure_score": 53.64,
-        "incremental_financing_pressure_score": 67.05,
+        "turnover_rate": 0.43,
+        "financing_pressure_score": 33.61,
+        "incremental_financing_pressure_score": 42.01,
         "margin_burden_score": 0.0,
-        "turnover_heat_score": 3.92
+        "turnover_heat_score": 3.44
       },
-      "trap_score": 42.42
+      "trap_score": 33.31
     },
     {
       "code": "002859",
       "name": "洁美科技",
-      "margin_date": "20261214",
+      "margin_date": "20261215",
       "metrics": {
         "business_purity_score": 50,
-        "margin_balance": 531029844.0,
-        "margin_buy": 18328874.0,
+        "margin_balance": 534721467.0,
+        "margin_buy": 23805518.0,
         "float_market_cap": null,
         "margin_balance_ratio": null,
-        "turnover_rate": 1.99,
-        "financing_pressure_score": 39.61,
-        "incremental_financing_pressure_score": 49.52,
+        "turnover_rate": 1.47,
+        "financing_pressure_score": 47.62,
+        "incremental_financing_pressure_score": 59.52,
         "margin_burden_score": 0.0,
-        "turnover_heat_score": 15.92
+        "turnover_heat_score": 11.76
       },
-      "trap_score": 38.51
+      "trap_score": 41.28
     },
     {
       "code": "002920",
       "name": "德赛西威",
-      "margin_date": "20261214",
+      "margin_date": "20261215",
       "metrics": {
         "business_purity_score": 50,
-        "margin_balance": 1183521515.0,
-        "margin_buy": 88106543.0,
+        "margin_balance": 1199873332.0,
+        "margin_buy": 67323053.0,
         "float_market_cap": null,
         "margin_balance_ratio": null,
-        "turnover_rate": 1.81,
-        "financing_pressure_score": 65.04,
-        "incremental_financing_pressure_score": 81.3,
+        "turnover_rate": 2.22,
+        "financing_pressure_score": 55.26,
+        "incremental_financing_pressure_score": 69.07,
         "margin_burden_score": 0.0,
-        "turnover_heat_score": 14.48
+        "turnover_heat_score": 17.76
       },
-      "trap_score": 49.66
+      "trap_score": 45.92
     },
     {
       "code": "002456",
       "name": "欧菲光",
-      "margin_date": "20261214",
+      "margin_date": "20261215",
       "metrics": {
         "business_purity_score": 50,
-        "margin_balance": 1258702410.0,
-        "margin_buy": 152242085.0,
+        "margin_balance": 1271514940.0,
+        "margin_buy": 124952526.0,
         "float_market_cap": null,
         "margin_balance_ratio": null,
-        "turnover_rate": 7.37,
-        "financing_pressure_score": 80.0,
-        "incremental_financing_pressure_score": 100.0,
+        "turnover_rate": 6.8,
+        "financing_pressure_score": 73.48,
+        "incremental_financing_pressure_score": 91.85,
         "margin_burden_score": 0.0,
-        "turnover_heat_score": 58.96
+        "turnover_heat_score": 54.4,
+        "turnover_z_score": 0.5
       },
-      "trap_score": 65.29
+      "trap_score": 61.45,
+      "trend": {
+        "available": true,
+        "down_streak": 0,
+        "return_3d_pct": -11.23,
+        "return_5d_pct": -8.02,
+        "return_8d_pct": 12.93,
+        "ma5_gap_pct": -4.79,
+        "ma10_gap_pct": -0.26,
+        "drawdown_8d_pct": -11.23,
+        "trend_penalty": 42.0,
+        "trend_label": "短线趋势走弱"
+      }
     },
     {
       "code": "002156",
       "name": "通富微电",
-      "margin_date": "20261214",
+      "margin_date": "20261215",
       "metrics": {
         "business_purity_score": 50,
-        "margin_balance": 3196808479.0,
-        "margin_buy": 160912974.0,
+        "margin_balance": 3181276419.0,
+        "margin_buy": 118648163.0,
         "float_market_cap": null,
         "margin_balance_ratio": null,
-        "turnover_rate": 2.61,
-        "financing_pressure_score": 52.18,
-        "incremental_financing_pressure_score": 65.22,
+        "turnover_rate": 2.63,
+        "financing_pressure_score": 41.84,
+        "incremental_financing_pressure_score": 52.3,
         "margin_burden_score": 0.0,
-        "turnover_heat_score": 20.88
+        "turnover_heat_score": 21.04
       },
-      "trap_score": 45.16
+      "trap_score": 40.54
     },
     {
       "code": "002261",
       "name": "拓维信息",
-      "margin_date": "20261214",
+      "margin_date": "20261215",
       "metrics": {
         "business_purity_score": 50,
-        "margin_balance": 2232771762.0,
-        "margin_buy": 680075297.0,
+        "margin_balance": 2072536627.0,
+        "margin_buy": 546942227.0,
         "float_market_cap": null,
         "margin_balance_ratio": null,
-        "turnover_rate": 18.19,
+        "turnover_rate": 16.64,
         "financing_pressure_score": 80.0,
         "incremental_financing_pressure_score": 100.0,
         "margin_burden_score": 0.0,
@@ -15126,243 +15265,230 @@ window.__QUANT_DATA__ = {
     {
       "code": "002273",
       "name": "水晶光电",
-      "margin_date": "20261214",
+      "margin_date": "20261215",
       "metrics": {
         "business_purity_score": 50,
-        "margin_balance": 2207851518.0,
-        "margin_buy": 30027853.0,
+        "margin_balance": 2208506631.0,
+        "margin_buy": 37012176.0,
         "float_market_cap": null,
         "margin_balance_ratio": null,
-        "turnover_rate": 1.75,
-        "financing_pressure_score": 19.04,
-        "incremental_financing_pressure_score": 23.8,
+        "turnover_rate": 3.42,
+        "financing_pressure_score": 23.46,
+        "incremental_financing_pressure_score": 29.33,
         "margin_burden_score": 0.0,
-        "turnover_heat_score": 14.0
+        "turnover_heat_score": 27.36
       },
-      "trap_score": 28.87
+      "trap_score": 33.53
     },
     {
       "code": "002281",
       "name": "光迅科技",
-      "margin_date": "20261214",
+      "margin_date": "20261215",
       "metrics": {
         "business_purity_score": 50,
-        "margin_balance": 2781977564.0,
-        "margin_buy": 240618531.0,
+        "margin_balance": 2787455840.0,
+        "margin_buy": 961849841.0,
         "float_market_cap": null,
         "margin_balance_ratio": null,
-        "turnover_rate": 9.18,
-        "financing_pressure_score": 69.95,
-        "incremental_financing_pressure_score": 87.43,
+        "turnover_rate": 7.13,
+        "financing_pressure_score": 80.0,
+        "incremental_financing_pressure_score": 100.0,
         "margin_burden_score": 0.0,
-        "turnover_heat_score": 73.44
+        "turnover_heat_score": 57.04
       },
-      "trap_score": 63.67
+      "trap_score": 64.91
     },
     {
       "code": "002415",
       "name": "海康威视",
-      "margin_date": "20261214",
+      "margin_date": "20261215",
       "metrics": {
         "business_purity_score": 50,
-        "margin_balance": 3002272739.0,
-        "margin_buy": 128577396.0,
+        "margin_balance": 2995594464.0,
+        "margin_buy": 161920016.0,
         "float_market_cap": null,
         "margin_balance_ratio": null,
-        "turnover_rate": 0.53,
-        "financing_pressure_score": 46.26,
-        "incremental_financing_pressure_score": 57.83,
+        "turnover_rate": 0.4,
+        "financing_pressure_score": 54.16,
+        "incremental_financing_pressure_score": 67.7,
         "margin_burden_score": 0.0,
-        "turnover_heat_score": 4.24
+        "turnover_heat_score": 3.2
       },
-      "trap_score": 39.16
+      "trap_score": 42.51
     },
     {
       "code": "002916",
       "name": "深南电路",
-      "margin_date": "20261214",
+      "margin_date": "20261215",
       "metrics": {
         "business_purity_score": 50,
-        "margin_balance": 1533692134.0,
-        "margin_buy": 174262327.0,
+        "margin_balance": 1596886754.0,
+        "margin_buy": 243561957.0,
         "float_market_cap": null,
         "margin_balance_ratio": null,
-        "turnover_rate": 1.75,
-        "financing_pressure_score": 78.09,
-        "incremental_financing_pressure_score": 97.61,
+        "turnover_rate": 3.06,
+        "financing_pressure_score": 80.0,
+        "incremental_financing_pressure_score": 100.0,
         "margin_burden_score": 0.0,
-        "turnover_heat_score": 14.0
+        "turnover_heat_score": 24.48
       },
-      "trap_score": 55.44
+      "trap_score": 58.4
     },
     {
       "code": "002517",
       "name": "恺英网络",
-      "margin_date": "20261214",
+      "margin_date": "20261215",
       "metrics": {
         "business_purity_score": 50,
-        "margin_balance": 1401139520.0,
-        "margin_buy": 49765736.0,
+        "margin_balance": 1397972224.0,
+        "margin_buy": 22640172.0,
         "float_market_cap": null,
         "margin_balance_ratio": null,
-        "turnover_rate": 1.51,
-        "financing_pressure_score": 40.41,
-        "incremental_financing_pressure_score": 50.52,
+        "turnover_rate": 1.28,
+        "financing_pressure_score": 22.67,
+        "incremental_financing_pressure_score": 28.34,
         "margin_burden_score": 0.0,
-        "turnover_heat_score": 12.08
+        "turnover_heat_score": 10.24
       },
-      "trap_score": 38.1
+      "trap_score": 29.75
     },
     {
       "code": "002049",
       "name": "紫光国微",
-      "margin_date": "20261214",
+      "margin_date": "20261215",
       "metrics": {
         "business_purity_score": 50,
-        "margin_balance": 3538820866.0,
-        "margin_buy": 176397959.0,
+        "margin_balance": 3554544910.0,
+        "margin_buy": 84467890.0,
         "float_market_cap": null,
         "margin_balance_ratio": null,
-        "turnover_rate": 1.29,
-        "financing_pressure_score": 51.88,
-        "incremental_financing_pressure_score": 64.85,
+        "turnover_rate": 1.38,
+        "financing_pressure_score": 31.01,
+        "incremental_financing_pressure_score": 38.76,
         "margin_burden_score": 0.0,
-        "turnover_heat_score": 10.32
+        "turnover_heat_score": 11.04
       },
-      "trap_score": 42.91
+      "trap_score": 33.66
     },
     {
       "code": "002138",
       "name": "顺络电子",
-      "margin_date": "20261214",
+      "margin_date": "20261215",
       "metrics": {
         "business_purity_score": 50,
-        "margin_balance": 1066870042.0,
-        "margin_buy": 17281965.0,
+        "margin_balance": 1068100809.0,
+        "margin_buy": 23825870.0,
         "float_market_cap": null,
         "margin_balance_ratio": null,
-        "turnover_rate": 1.29,
-        "financing_pressure_score": 22.68,
-        "incremental_financing_pressure_score": 28.35,
+        "turnover_rate": 1.13,
+        "financing_pressure_score": 29.85,
+        "incremental_financing_pressure_score": 37.31,
         "margin_burden_score": 0.0,
-        "turnover_heat_score": 10.32
+        "turnover_heat_score": 9.04
       },
-      "trap_score": 29.77
+      "trap_score": 32.74
     },
     {
       "code": "002185",
       "name": "华天科技",
-      "margin_date": "20261214",
+      "margin_date": "20261215",
       "metrics": {
         "business_purity_score": 50,
-        "margin_balance": 2036881494.0,
-        "margin_buy": 80728214.0,
+        "margin_balance": 2024280106.0,
+        "margin_buy": 59501166.0,
         "float_market_cap": null,
         "margin_balance_ratio": null,
-        "turnover_rate": 2.47,
-        "financing_pressure_score": 43.71,
-        "incremental_financing_pressure_score": 54.63,
+        "turnover_rate": 2.33,
+        "financing_pressure_score": 35.51,
+        "incremental_financing_pressure_score": 44.39,
         "margin_burden_score": 0.0,
-        "turnover_heat_score": 19.76
+        "turnover_heat_score": 18.64
       },
-      "trap_score": 41.12
+      "trap_score": 37.21
     },
     {
       "code": "000063",
       "name": "中兴通讯",
-      "margin_date": "20261214",
+      "margin_date": "20261215",
       "metrics": {
         "business_purity_score": 50,
-        "margin_balance": 7759802643.0,
-        "margin_buy": 121985910.0,
+        "margin_balance": 7730910778.0,
+        "margin_buy": 90986014.0,
         "float_market_cap": null,
         "margin_balance_ratio": null,
-        "turnover_rate": 0.93,
-        "financing_pressure_score": 22.01,
-        "incremental_financing_pressure_score": 27.51,
+        "turnover_rate": 0.89,
+        "financing_pressure_score": 16.48,
+        "incremental_financing_pressure_score": 20.6,
         "margin_burden_score": 0.0,
-        "turnover_heat_score": 7.44
+        "turnover_heat_score": 7.12
       },
-      "trap_score": 28.89
+      "trap_score": 26.34
     },
     {
       "code": "000977",
       "name": "浪潮信息",
-      "margin_date": "20261214",
+      "margin_date": "20261215",
       "metrics": {
         "business_purity_score": 50,
-        "margin_balance": 3591949414.0,
-        "margin_buy": 196332219.0,
+        "margin_balance": 3580001545.0,
+        "margin_buy": 150010270.0,
         "float_market_cap": null,
         "margin_balance_ratio": null,
-        "turnover_rate": 1.7,
-        "financing_pressure_score": 54.48,
-        "incremental_financing_pressure_score": 68.11,
+        "turnover_rate": 2.0,
+        "financing_pressure_score": 45.52,
+        "incremental_financing_pressure_score": 56.9,
         "margin_burden_score": 0.0,
-        "turnover_heat_score": 13.6
+        "turnover_heat_score": 16.0
       },
-      "trap_score": 44.74
+      "trap_score": 41.18
     },
     {
       "code": "000938",
       "name": "紫光股份",
-      "margin_date": "20261214",
+      "margin_date": "20261215",
       "metrics": {
         "business_purity_score": 50,
-        "margin_balance": 4062856128.0,
-        "margin_buy": 240864325.0,
+        "margin_balance": 4034992247.0,
+        "margin_buy": 148265307.0,
         "float_market_cap": null,
         "margin_balance_ratio": null,
-        "turnover_rate": 2.12,
-        "financing_pressure_score": 56.95,
-        "incremental_financing_pressure_score": 71.19,
+        "turnover_rate": 2.28,
+        "financing_pressure_score": 41.4,
+        "incremental_financing_pressure_score": 51.74,
         "margin_burden_score": 0.0,
-        "turnover_heat_score": 16.96
+        "turnover_heat_score": 18.24
       },
-      "trap_score": 46.52
+      "trap_score": 39.78
     },
     {
       "code": "000988",
       "name": "华工科技",
-      "margin_date": "20261214",
+      "margin_date": "20261215",
       "metrics": {
         "business_purity_score": 50,
-        "margin_balance": 5209649274.0,
-        "margin_buy": 255027647.0,
+        "margin_balance": 5211330083.0,
+        "margin_buy": 342355296.0,
         "float_market_cap": null,
         "margin_balance_ratio": null,
-        "turnover_rate": 4.65,
-        "financing_pressure_score": 51.16,
-        "incremental_financing_pressure_score": 63.95,
+        "turnover_rate": 3.45,
+        "financing_pressure_score": 60.37,
+        "incremental_financing_pressure_score": 75.46,
         "margin_burden_score": 0.0,
-        "turnover_heat_score": 37.2,
-        "turnover_z_score": -0.21
+        "turnover_heat_score": 27.6
       },
-      "trap_score": 47.96,
-      "trend": {
-        "available": true,
-        "down_streak": 0,
-        "return_3d_pct": -1.63,
-        "return_5d_pct": -2.4,
-        "return_8d_pct": -11.12,
-        "ma5_gap_pct": 0.14,
-        "ma10_gap_pct": -3.3,
-        "drawdown_8d_pct": -5.05,
-        "trend_penalty": 0.0,
-        "trend_label": "趋势中性"
-      }
+      "trap_score": 50.19
     },
     {
       "code": "000034",
       "name": "神州数码",
-      "margin_date": "20261214",
+      "margin_date": "20261215",
       "metrics": {
         "business_purity_score": 50,
-        "margin_balance": 1771930860.0,
-        "margin_buy": 431907363.0,
+        "margin_balance": 1833479451.0,
+        "margin_buy": 415699577.0,
         "float_market_cap": null,
         "margin_balance_ratio": null,
-        "turnover_rate": 17.0,
+        "turnover_rate": 15.15,
         "financing_pressure_score": 80.0,
         "incremental_financing_pressure_score": 100.0,
         "margin_burden_score": 0.0,
@@ -15373,634 +15499,634 @@ window.__QUANT_DATA__ = {
     {
       "code": "000066",
       "name": "中国长城",
-      "margin_date": "20261214",
+      "margin_date": "20261215",
       "metrics": {
         "business_purity_score": 50,
-        "margin_balance": 1772350663.0,
-        "margin_buy": 407318068.0,
+        "margin_balance": 1765698108.0,
+        "margin_buy": 234117718.0,
         "float_market_cap": null,
         "margin_balance_ratio": null,
-        "turnover_rate": 6.94,
+        "turnover_rate": 5.57,
         "financing_pressure_score": 80.0,
         "incremental_financing_pressure_score": 100.0,
         "margin_burden_score": 0.0,
-        "turnover_heat_score": 55.52,
-        "turnover_z_score": 0.11
+        "turnover_heat_score": 44.56
       },
-      "trap_score": 64.6,
-      "trend": {
-        "available": true,
-        "down_streak": 4,
-        "return_3d_pct": -8.36,
-        "return_5d_pct": -0.98,
-        "return_8d_pct": 2.1,
-        "ma5_gap_pct": -6.55,
-        "ma10_gap_pct": -4.7,
-        "drawdown_8d_pct": -9.99,
-        "trend_penalty": 34.0,
-        "trend_label": "短线趋势走弱"
-      }
+      "trap_score": 62.41
     },
     {
       "code": "000725",
       "name": "京东方Ａ",
-      "margin_date": "20261214",
+      "margin_date": "20261215",
       "metrics": {
         "business_purity_score": 50,
-        "margin_balance": 8987167510.0,
-        "margin_buy": 252183140.0,
+        "margin_balance": 8982916533.0,
+        "margin_buy": 300055820.0,
         "float_market_cap": null,
         "margin_balance_ratio": null,
-        "turnover_rate": 1.19,
-        "financing_pressure_score": 34.45,
-        "incremental_financing_pressure_score": 43.06,
+        "turnover_rate": 0.99,
+        "financing_pressure_score": 38.72,
+        "incremental_financing_pressure_score": 48.4,
         "margin_burden_score": 0.0,
-        "turnover_heat_score": 9.52
+        "turnover_heat_score": 7.92
       },
-      "trap_score": 34.91
+      "trap_score": 36.51
     },
     {
       "code": "000100",
       "name": "TCL科技",
-      "margin_date": "20261214",
+      "margin_date": "20261215",
       "metrics": {
         "business_purity_score": 50,
-        "margin_balance": 3389659308.0,
-        "margin_buy": 149433015.0,
+        "margin_balance": 3400529593.0,
+        "margin_buy": 113483060.0,
         "float_market_cap": null,
         "margin_balance_ratio": null,
-        "turnover_rate": 1.03,
-        "financing_pressure_score": 47.27,
-        "incremental_financing_pressure_score": 59.08,
+        "turnover_rate": 0.99,
+        "financing_pressure_score": 38.7,
+        "incremental_financing_pressure_score": 48.37,
         "margin_burden_score": 0.0,
-        "turnover_heat_score": 8.24
+        "turnover_heat_score": 7.92
       },
-      "trap_score": 40.42
+      "trap_score": 36.5
     },
     {
       "code": "600584",
       "name": "长电科技",
-      "margin_date": "20261214",
+      "margin_date": "20261215",
       "metrics": {
         "business_purity_score": 50,
-        "margin_balance": 4780518434.0,
-        "margin_buy": 270281303.0,
+        "margin_balance": 4735933627.0,
+        "margin_buy": 220341649.0,
         "float_market_cap": null,
         "margin_balance_ratio": null,
-        "turnover_rate": 2.6,
-        "financing_pressure_score": 55.49,
-        "incremental_financing_pressure_score": 69.36,
+        "turnover_rate": 2.69,
+        "financing_pressure_score": 49.22,
+        "incremental_financing_pressure_score": 61.53,
         "margin_burden_score": 0.0,
-        "turnover_heat_score": 20.8
+        "turnover_heat_score": 21.52
       },
-      "trap_score": 46.63
+      "trap_score": 43.95
     },
     {
       "code": "600570",
       "name": "恒生电子",
-      "margin_date": "20261214",
+      "margin_date": "20261215",
       "metrics": {
         "business_purity_score": 50,
-        "margin_balance": 2084036691.0,
-        "margin_buy": 98034239.0,
+        "margin_balance": 2081264816.0,
+        "margin_buy": 54793154.0,
         "float_market_cap": null,
         "margin_balance_ratio": null,
-        "turnover_rate": 1.65,
-        "financing_pressure_score": 49.63,
-        "incremental_financing_pressure_score": 62.04,
+        "turnover_rate": 1.5,
+        "financing_pressure_score": 33.06,
+        "incremental_financing_pressure_score": 41.33,
         "margin_burden_score": 0.0,
-        "turnover_heat_score": 13.2
+        "turnover_heat_score": 12.0
       },
-      "trap_score": 42.47
+      "trap_score": 34.78
     },
     {
       "code": "600845",
       "name": "宝信软件",
-      "margin_date": "20261214",
+      "margin_date": "20261215",
       "metrics": {
         "business_purity_score": 50,
-        "margin_balance": 541510152.0,
-        "margin_buy": 42877881.0,
+        "margin_balance": 539993211.0,
+        "margin_buy": 24524245.0,
         "float_market_cap": null,
         "margin_balance_ratio": null,
-        "turnover_rate": 0.76,
-        "financing_pressure_score": 67.56,
-        "incremental_financing_pressure_score": 84.45,
+        "turnover_rate": 0.43,
+        "financing_pressure_score": 48.33,
+        "incremental_financing_pressure_score": 60.42,
         "margin_burden_score": 0.0,
-        "turnover_heat_score": 6.08
+        "turnover_heat_score": 3.44
       },
-      "trap_score": 49.12
+      "trap_score": 39.94
     },
     {
       "code": "600536",
       "name": "中国软件",
-      "margin_date": "20261214",
+      "margin_date": "20261215",
       "metrics": {
         "business_purity_score": 50,
-        "margin_balance": 1299371910.0,
-        "margin_buy": 33955795.0,
+        "margin_balance": 1294609621.0,
+        "margin_buy": 24953456.0,
         "float_market_cap": null,
         "margin_balance_ratio": null,
-        "turnover_rate": 1.55,
-        "financing_pressure_score": 32.91,
-        "incremental_financing_pressure_score": 41.13,
+        "turnover_rate": 1.3,
+        "financing_pressure_score": 26.98,
+        "incremental_financing_pressure_score": 33.73,
         "margin_burden_score": 0.0,
-        "turnover_heat_score": 12.4
+        "turnover_heat_score": 10.4
       },
-      "trap_score": 34.79
+      "trap_score": 31.72
     },
     {
       "code": "600588",
       "name": "用友网络",
-      "margin_date": "20261214",
+      "margin_date": "20261215",
       "metrics": {
         "business_purity_score": 50,
-        "margin_balance": 1178591799.0,
-        "margin_buy": 36507044.0,
+        "margin_balance": 1207364157.0,
+        "margin_buy": 65083712.0,
         "float_market_cap": null,
         "margin_balance_ratio": null,
-        "turnover_rate": 2.19,
-        "financing_pressure_score": 36.78,
-        "incremental_financing_pressure_score": 45.98,
+        "turnover_rate": 3.05,
+        "financing_pressure_score": 54.08,
+        "incremental_financing_pressure_score": 67.6,
         "margin_burden_score": 0.0,
-        "turnover_heat_score": 17.52
+        "turnover_heat_score": 24.4
       },
-      "trap_score": 37.55
+      "trap_score": 46.72
     },
     {
       "code": "600602",
       "name": "云赛智联",
-      "margin_date": "20261214",
+      "margin_date": "20261215",
       "metrics": {
         "business_purity_score": 50,
-        "margin_balance": 600463710.0,
-        "margin_buy": 19327834.0,
+        "margin_balance": 601367257.0,
+        "margin_buy": 14245452.0,
         "float_market_cap": null,
         "margin_balance_ratio": null,
-        "turnover_rate": 1.09,
-        "financing_pressure_score": 37.75,
-        "incremental_financing_pressure_score": 47.19,
+        "turnover_rate": 1.1,
+        "financing_pressure_score": 30.95,
+        "incremental_financing_pressure_score": 38.69,
         "margin_burden_score": 0.0,
-        "turnover_heat_score": 8.72
+        "turnover_heat_score": 8.8
       },
-      "trap_score": 36.23
+      "trap_score": 33.19
     },
     {
       "code": "600171",
       "name": "上海贝岭",
-      "margin_date": "20261214",
+      "margin_date": "20261215",
       "metrics": {
         "business_purity_score": 50,
-        "margin_balance": 781374628.0,
-        "margin_buy": 112902129.0,
+        "margin_balance": 752648116.0,
+        "margin_buy": 95707716.0,
         "float_market_cap": null,
         "margin_balance_ratio": null,
-        "turnover_rate": 7.36,
+        "turnover_rate": 16.14,
         "financing_pressure_score": 80.0,
         "incremental_financing_pressure_score": 100.0,
         "margin_burden_score": 0.0,
-        "turnover_heat_score": 58.88
+        "turnover_heat_score": 100.0
       },
-      "trap_score": 65.28
+      "trap_score": 73.5
     },
     {
       "code": "600498",
       "name": "烽火通信",
-      "margin_date": "20261214",
+      "margin_date": "20261215",
       "metrics": {
         "business_purity_score": 50,
-        "margin_balance": 1715039555.0,
-        "margin_buy": 209644747.0,
+        "margin_balance": 1702603770.0,
+        "margin_buy": 137311701.0,
         "float_market_cap": null,
         "margin_balance_ratio": null,
-        "turnover_rate": 4.73,
-        "financing_pressure_score": 80.0,
-        "incremental_financing_pressure_score": 100.0,
+        "turnover_rate": 3.65,
+        "financing_pressure_score": 68.19,
+        "incremental_financing_pressure_score": 85.24,
         "margin_burden_score": 0.0,
-        "turnover_heat_score": 37.84
+        "turnover_heat_score": 29.2
       },
-      "trap_score": 61.07
+      "trap_score": 54.03
     },
     {
       "code": "600183",
       "name": "生益科技",
-      "margin_date": "20261214",
+      "margin_date": "20261215",
       "metrics": {
         "business_purity_score": 50,
-        "margin_balance": 3566637948.0,
-        "margin_buy": 224939055.0,
+        "margin_balance": 3549056165.0,
+        "margin_buy": 233818963.0,
         "float_market_cap": null,
         "margin_balance_ratio": null,
-        "turnover_rate": 1.71,
-        "financing_pressure_score": 58.97,
-        "incremental_financing_pressure_score": 73.71,
+        "turnover_rate": 2.03,
+        "financing_pressure_score": 60.47,
+        "incremental_financing_pressure_score": 75.59,
         "margin_burden_score": 0.0,
-        "turnover_heat_score": 13.68
+        "turnover_heat_score": 16.24
       },
-      "trap_score": 46.77
+      "trap_score": 47.96
     },
     {
       "code": "600460",
       "name": "士兰微",
-      "margin_date": "20261214",
+      "margin_date": "20261215",
       "metrics": {
         "business_purity_score": 50,
-        "margin_balance": 1772928208.0,
-        "margin_buy": 104912676.0,
+        "margin_balance": 1791451100.0,
+        "margin_buy": 142695827.0,
         "float_market_cap": null,
         "margin_balance_ratio": null,
-        "turnover_rate": 3.41,
-        "financing_pressure_score": 56.89,
-        "incremental_financing_pressure_score": 71.12,
+        "turnover_rate": 2.94,
+        "financing_pressure_score": 67.82,
+        "incremental_financing_pressure_score": 84.77,
         "margin_burden_score": 0.0,
-        "turnover_heat_score": 27.28
+        "turnover_heat_score": 23.52
       },
-      "trap_score": 48.56
+      "trap_score": 52.72
     },
     {
       "code": "600703",
       "name": "三安光电",
-      "margin_date": "20261214",
+      "margin_date": "20261215",
       "metrics": {
         "business_purity_score": 50,
-        "margin_balance": 2799409599.0,
-        "margin_buy": 27858495.0,
+        "margin_balance": 2791088592.0,
+        "margin_buy": 18690910.0,
         "float_market_cap": null,
         "margin_balance_ratio": null,
-        "turnover_rate": 0.95,
-        "financing_pressure_score": 13.93,
-        "incremental_financing_pressure_score": 17.42,
+        "turnover_rate": 0.97,
+        "financing_pressure_score": 9.38,
+        "incremental_financing_pressure_score": 11.72,
         "margin_burden_score": 0.0,
-        "turnover_heat_score": 7.6
+        "turnover_heat_score": 7.76
       },
-      "trap_score": 25.29
+      "trap_score": 23.27
     },
     {
       "code": "601138",
       "name": "工业富联",
-      "margin_date": "20261214",
+      "margin_date": "20261215",
       "metrics": {
         "business_purity_score": 50,
-        "margin_balance": 5942498174.0,
-        "margin_buy": 191100657.0,
+        "margin_balance": 5925039765.0,
+        "margin_buy": 165651686.0,
         "float_market_cap": null,
         "margin_balance_ratio": null,
-        "turnover_rate": 0.33,
-        "financing_pressure_score": 37.73,
-        "incremental_financing_pressure_score": 47.16,
+        "turnover_rate": 0.61,
+        "financing_pressure_score": 34.37,
+        "incremental_financing_pressure_score": 42.96,
         "margin_burden_score": 0.0,
-        "turnover_heat_score": 2.64
+        "turnover_heat_score": 4.88
       },
-      "trap_score": 35.01
+      "trap_score": 33.94
     },
     {
       "code": "601360",
       "name": "三六零",
-      "margin_date": "20261214",
+      "margin_date": "20261215",
       "metrics": {
         "business_purity_score": 50,
-        "margin_balance": 2000223533.0,
-        "margin_buy": 73582107.0,
+        "margin_balance": 2017417645.0,
+        "margin_buy": 52066481.0,
         "float_market_cap": null,
         "margin_balance_ratio": null,
-        "turnover_rate": 0.86,
-        "financing_pressure_score": 41.43,
-        "incremental_financing_pressure_score": 51.79,
+        "turnover_rate": 1.12,
+        "financing_pressure_score": 32.65,
+        "incremental_financing_pressure_score": 40.81,
         "margin_burden_score": 0.0,
-        "turnover_heat_score": 6.88
+        "turnover_heat_score": 8.96
       },
-      "trap_score": 37.52
+      "trap_score": 33.98
     },
     {
       "code": "603000",
       "name": "人民网",
-      "margin_date": "20261214",
+      "margin_date": "20261215",
       "metrics": {
         "business_purity_score": 50,
-        "margin_balance": 437761345.0,
-        "margin_buy": 17667341.0,
+        "margin_balance": 440796544.0,
+        "margin_buy": 12108788.0,
         "float_market_cap": null,
         "margin_balance_ratio": null,
-        "turnover_rate": 0.73,
-        "financing_pressure_score": 44.29,
-        "incremental_financing_pressure_score": 55.36,
+        "turnover_rate": 0.59,
+        "financing_pressure_score": 33.98,
+        "incremental_financing_pressure_score": 42.47,
         "margin_burden_score": 0.0,
-        "turnover_heat_score": 5.84
+        "turnover_heat_score": 4.72
       },
-      "trap_score": 38.6
+      "trap_score": 33.73
     },
     {
       "code": "300054",
       "name": "鼎龙股份",
-      "margin_date": "20261214",
+      "margin_date": "20261215",
       "metrics": {
         "business_purity_score": 50,
-        "margin_balance": 1618545794.0,
-        "margin_buy": 110345871.0,
+        "margin_balance": 1598347992.0,
+        "margin_buy": 71068382.0,
         "float_market_cap": null,
         "margin_balance_ratio": null,
-        "turnover_rate": 2.02,
-        "financing_pressure_score": 61.69,
-        "incremental_financing_pressure_score": 77.12,
+        "turnover_rate": 1.81,
+        "financing_pressure_score": 47.57,
+        "incremental_financing_pressure_score": 59.46,
         "margin_burden_score": 0.0,
-        "turnover_heat_score": 16.16
+        "turnover_heat_score": 14.48
       },
-      "trap_score": 48.49
+      "trap_score": 41.8
     },
     {
       "code": "002192",
       "name": "融捷股份",
-      "margin_date": "20261214",
+      "margin_date": "20261215",
       "metrics": {
         "business_purity_score": 50,
-        "margin_balance": 905326583.0,
-        "margin_buy": 41130283.0,
+        "margin_balance": 898205784.0,
+        "margin_buy": 26994499.0,
         "float_market_cap": null,
         "margin_balance_ratio": null,
-        "turnover_rate": 2.79,
-        "financing_pressure_score": 48.35,
-        "incremental_financing_pressure_score": 60.43,
+        "turnover_rate": 6.65,
+        "financing_pressure_score": 36.04,
+        "incremental_financing_pressure_score": 45.05,
         "margin_burden_score": 0.0,
-        "turnover_heat_score": 22.32
+        "turnover_heat_score": 53.2,
+        "turnover_z_score": 1.95
       },
-      "trap_score": 43.72
-    },
-    {
-      "code": "002466",
-      "name": "天齐锂业",
-      "margin_date": "20261214",
-      "metrics": {
-        "business_purity_score": 50,
-        "margin_balance": 2475939220.0,
-        "margin_buy": 57356174.0,
-        "float_market_cap": null,
-        "margin_balance_ratio": null,
-        "turnover_rate": 1.2,
-        "financing_pressure_score": 30.53,
-        "incremental_financing_pressure_score": 38.17,
-        "margin_burden_score": 0.0,
-        "turnover_heat_score": 9.6
-      },
-      "trap_score": 33.16
-    },
-    {
-      "code": "002837",
-      "name": "英维克",
-      "margin_date": "20261214",
-      "metrics": {
-        "business_purity_score": 50,
-        "margin_balance": 2843113644.0,
-        "margin_buy": 66301051.0,
-        "float_market_cap": null,
-        "margin_balance_ratio": null,
-        "turnover_rate": 1.89,
-        "financing_pressure_score": 30.66,
-        "incremental_financing_pressure_score": 38.32,
-        "margin_burden_score": 0.0,
-        "turnover_heat_score": 15.12
-      },
-      "trap_score": 34.32
-    },
-    {
-      "code": "601869",
-      "name": "长飞光纤",
-      "margin_date": "20261214",
-      "metrics": {
-        "business_purity_score": 50,
-        "margin_balance": 1860432914.0,
-        "margin_buy": 135074502.0,
-        "float_market_cap": null,
-        "margin_balance_ratio": null,
-        "turnover_rate": 1.77,
-        "financing_pressure_score": 64.06,
-        "incremental_financing_pressure_score": 80.07,
-        "margin_burden_score": 0.0,
-        "turnover_heat_score": 14.16
-      },
-      "trap_score": 49.16
-    },
-    {
-      "code": "002938",
-      "name": "鹏鼎控股",
-      "margin_date": "20261214",
-      "metrics": {
-        "business_purity_score": 50,
-        "margin_balance": 989953824.0,
-        "margin_buy": 101766481.0,
-        "float_market_cap": null,
-        "margin_balance_ratio": null,
-        "turnover_rate": 0.83,
-        "financing_pressure_score": 74.84,
-        "incremental_financing_pressure_score": 93.55,
-        "margin_burden_score": 0.0,
-        "turnover_heat_score": 6.64
-      },
-      "trap_score": 52.51
-    },
-    {
-      "code": "000878",
-      "name": "云南铜业",
-      "margin_date": "20261214",
-      "metrics": {
-        "business_purity_score": 50,
-        "margin_balance": 1595814547.0,
-        "margin_buy": 32800413.0,
-        "float_market_cap": null,
-        "margin_balance_ratio": null,
-        "turnover_rate": 0.96,
-        "financing_pressure_score": 28.44,
-        "incremental_financing_pressure_score": 35.55,
-        "margin_burden_score": 0.0,
-        "turnover_heat_score": 7.68
-      },
-      "trap_score": 31.83
-    },
-    {
-      "code": "002155",
-      "name": "湖南黄金",
-      "margin_date": "20261214",
-      "metrics": {
-        "business_purity_score": 50,
-        "margin_balance": 1420345263.0,
-        "margin_buy": 54795512.0,
-        "float_market_cap": null,
-        "margin_balance_ratio": null,
-        "turnover_rate": 1.94,
-        "financing_pressure_score": 42.86,
-        "incremental_financing_pressure_score": 53.58,
-        "margin_burden_score": 0.0,
-        "turnover_heat_score": 15.52
-      },
-      "trap_score": 39.89
-    },
-    {
-      "code": "600378",
-      "name": "昊华科技",
-      "margin_date": "20261214",
-      "metrics": {
-        "business_purity_score": 50,
-        "margin_balance": 1037164672.0,
-        "margin_buy": 60006016.0,
-        "float_market_cap": null,
-        "margin_balance_ratio": null,
-        "turnover_rate": 1.69,
-        "financing_pressure_score": 56.19,
-        "incremental_financing_pressure_score": 70.24,
-        "margin_burden_score": 0.0,
-        "turnover_heat_score": 13.52
-      },
-      "trap_score": 45.49
-    },
-    {
-      "code": "300418",
-      "name": "昆仑万维",
-      "margin_date": "20261214",
-      "metrics": {
-        "business_purity_score": 50,
-        "margin_balance": 2743190234.0,
-        "margin_buy": 193302209.0,
-        "float_market_cap": null,
-        "margin_balance_ratio": null,
-        "turnover_rate": 2.38,
-        "financing_pressure_score": 62.92,
-        "incremental_financing_pressure_score": 78.64,
-        "margin_burden_score": 0.0,
-        "turnover_heat_score": 19.04
-      },
-      "trap_score": 49.62
-    },
-    {
-      "code": "002218",
-      "name": "拓日新能",
-      "margin_date": "20261214",
-      "metrics": {
-        "business_purity_score": 50,
-        "margin_balance": 91269548.0,
-        "margin_buy": 5840363.0,
-        "float_market_cap": null,
-        "margin_balance_ratio": null,
-        "turnover_rate": 1.49,
-        "financing_pressure_score": 59.46,
-        "incremental_financing_pressure_score": 74.33,
-        "margin_burden_score": 0.0,
-        "turnover_heat_score": 11.92
-      },
-      "trap_score": 46.64
-    },
-    {
-      "code": "300617",
-      "name": "安靠智电",
-      "margin_date": "20261214",
-      "metrics": {
-        "business_purity_score": 50,
-        "margin_balance": null,
-        "margin_buy": null,
-        "float_market_cap": null,
-        "margin_balance_ratio": null,
-        "turnover_rate": 11.95,
-        "financing_pressure_score": 0.0,
-        "incremental_financing_pressure_score": 0.0,
-        "margin_burden_score": 0.0,
-        "turnover_heat_score": 95.6
-      },
-      "trap_score": 36.62
-    },
-    {
-      "code": "300738",
-      "name": "奥飞数据",
-      "margin_date": "20261214",
-      "metrics": {
-        "business_purity_score": 50,
-        "margin_balance": 1226361585.0,
-        "margin_buy": 29184523.0,
-        "float_market_cap": null,
-        "margin_balance_ratio": null,
-        "turnover_rate": 1.6,
-        "financing_pressure_score": 31.04,
-        "incremental_financing_pressure_score": 38.8,
-        "margin_burden_score": 0.0,
-        "turnover_heat_score": 12.8
-      },
-      "trap_score": 34.03
-    },
-    {
-      "code": "002126",
-      "name": "银轮股份",
-      "margin_date": "20261214",
-      "metrics": {
-        "business_purity_score": 50,
-        "margin_balance": 479527856.0,
-        "margin_buy": 27947309.0,
-        "float_market_cap": null,
-        "margin_balance_ratio": null,
-        "turnover_rate": 2.77,
-        "financing_pressure_score": 56.42,
-        "incremental_financing_pressure_score": 70.52,
-        "margin_burden_score": 0.0,
-        "turnover_heat_score": 22.16
-      },
-      "trap_score": 47.32
-    },
-    {
-      "code": "002050",
-      "name": "三花智控",
-      "margin_date": "20261214",
-      "metrics": {
-        "business_purity_score": 50,
-        "margin_balance": 4586173332.0,
-        "margin_buy": 128519322.0,
-        "float_market_cap": null,
-        "margin_balance_ratio": null,
-        "turnover_rate": 1.47,
-        "financing_pressure_score": 34.42,
-        "incremental_financing_pressure_score": 43.02,
-        "margin_burden_score": 0.0,
-        "turnover_heat_score": 11.76
-      },
-      "trap_score": 35.34
-    },
-    {
-      "code": "603075",
-      "name": "热威股份",
-      "margin_date": "20261214",
-      "metrics": {
-        "business_purity_score": 50,
-        "margin_balance": 33326255.0,
-        "margin_buy": 2327146.0,
-        "float_market_cap": null,
-        "margin_balance_ratio": null,
-        "turnover_rate": 4.54,
-        "financing_pressure_score": 62.58,
-        "incremental_financing_pressure_score": 78.22,
-        "margin_burden_score": 0.0,
-        "turnover_heat_score": 36.32,
-        "turnover_z_score": 1.53
-      },
-      "trap_score": 52.93,
+      "trap_score": 44.36,
       "trend": {
         "available": true,
         "down_streak": 0,
-        "return_3d_pct": 5.84,
-        "return_5d_pct": 6.09,
-        "return_8d_pct": 5.27,
-        "ma5_gap_pct": 3.45,
-        "ma10_gap_pct": 5.1,
+        "return_3d_pct": 5.88,
+        "return_5d_pct": 6.64,
+        "return_8d_pct": 6.87,
+        "ma5_gap_pct": 3.37,
+        "ma10_gap_pct": 4.38,
         "drawdown_8d_pct": 0.0,
         "trend_penalty": 0.0,
         "trend_label": "趋势中性"
       }
     },
     {
-      "code": "603667",
-      "name": "五洲新春",
-      "margin_date": "20261214",
+      "code": "002466",
+      "name": "天齐锂业",
+      "margin_date": "20261215",
       "metrics": {
         "business_purity_score": 50,
-        "margin_balance": 1197083464.0,
-        "margin_buy": 456346524.0,
+        "margin_balance": 2467442921.0,
+        "margin_buy": 39263711.0,
         "float_market_cap": null,
         "margin_balance_ratio": null,
-        "turnover_rate": 23.2,
+        "turnover_rate": 2.25,
+        "financing_pressure_score": 22.28,
+        "incremental_financing_pressure_score": 27.85,
+        "margin_burden_score": 0.0,
+        "turnover_heat_score": 18.0
+      },
+      "trap_score": 31.13
+    },
+    {
+      "code": "002837",
+      "name": "英维克",
+      "margin_date": "20261215",
+      "metrics": {
+        "business_purity_score": 50,
+        "margin_balance": 2835351342.0,
+        "margin_buy": 65693220.0,
+        "float_market_cap": null,
+        "margin_balance_ratio": null,
+        "turnover_rate": 1.96,
+        "financing_pressure_score": 30.54,
+        "incremental_financing_pressure_score": 38.17,
+        "margin_burden_score": 0.0,
+        "turnover_heat_score": 15.68
+      },
+      "trap_score": 34.38
+    },
+    {
+      "code": "601869",
+      "name": "长飞光纤",
+      "margin_date": "20261215",
+      "metrics": {
+        "business_purity_score": 50,
+        "margin_balance": 1866780337.0,
+        "margin_buy": 150541251.0,
+        "float_market_cap": null,
+        "margin_balance_ratio": null,
+        "turnover_rate": 2.55,
+        "financing_pressure_score": 68.19,
+        "incremental_financing_pressure_score": 85.24,
+        "margin_burden_score": 0.0,
+        "turnover_heat_score": 20.4
+      },
+      "trap_score": 52.27
+    },
+    {
+      "code": "002938",
+      "name": "鹏鼎控股",
+      "margin_date": "20261215",
+      "metrics": {
+        "business_purity_score": 50,
+        "margin_balance": 985324884.0,
+        "margin_buy": 58839771.0,
+        "float_market_cap": null,
+        "margin_balance_ratio": null,
+        "turnover_rate": 0.96,
+        "financing_pressure_score": 57.18,
+        "incremental_financing_pressure_score": 71.48,
+        "margin_burden_score": 0.0,
+        "turnover_heat_score": 7.68
+      },
+      "trap_score": 44.77
+    },
+    {
+      "code": "000878",
+      "name": "云南铜业",
+      "margin_date": "20261215",
+      "metrics": {
+        "business_purity_score": 50,
+        "margin_balance": 1583834694.0,
+        "margin_buy": 28371758.0,
+        "float_market_cap": null,
+        "margin_balance_ratio": null,
+        "turnover_rate": 0.86,
+        "financing_pressure_score": 25.08,
+        "incremental_financing_pressure_score": 31.35,
+        "margin_burden_score": 0.0,
+        "turnover_heat_score": 6.88
+      },
+      "trap_score": 30.16
+    },
+    {
+      "code": "002155",
+      "name": "湖南黄金",
+      "margin_date": "20261215",
+      "metrics": {
+        "business_purity_score": 50,
+        "margin_balance": 1420463738.0,
+        "margin_buy": 50388236.0,
+        "float_market_cap": null,
+        "margin_balance_ratio": null,
+        "turnover_rate": 1.54,
+        "financing_pressure_score": 40.38,
+        "incremental_financing_pressure_score": 50.47,
+        "margin_burden_score": 0.0,
+        "turnover_heat_score": 12.32
+      },
+      "trap_score": 38.14
+    },
+    {
+      "code": "600378",
+      "name": "昊华科技",
+      "margin_date": "20261215",
+      "metrics": {
+        "business_purity_score": 50,
+        "margin_balance": 1015535540.0,
+        "margin_buy": 55176491.0,
+        "float_market_cap": null,
+        "margin_balance_ratio": null,
+        "turnover_rate": 1.42,
+        "financing_pressure_score": 54.31,
+        "incremental_financing_pressure_score": 67.89,
+        "margin_burden_score": 0.0,
+        "turnover_heat_score": 11.36
+      },
+      "trap_score": 44.21
+    },
+    {
+      "code": "300418",
+      "name": "昆仑万维",
+      "margin_date": "20261215",
+      "metrics": {
+        "business_purity_score": 50,
+        "margin_balance": 2742119852.0,
+        "margin_buy": 91704640.0,
+        "float_market_cap": null,
+        "margin_balance_ratio": null,
+        "turnover_rate": 2.42,
+        "financing_pressure_score": 38.75,
+        "incremental_financing_pressure_score": 48.44,
+        "margin_burden_score": 0.0,
+        "turnover_heat_score": 19.36
+      },
+      "trap_score": 38.81
+    },
+    {
+      "code": "002218",
+      "name": "拓日新能",
+      "margin_date": "20261215",
+      "metrics": {
+        "business_purity_score": 50,
+        "margin_balance": 93083212.0,
+        "margin_buy": 6796515.0,
+        "float_market_cap": null,
+        "margin_balance_ratio": null,
+        "turnover_rate": 1.76,
+        "financing_pressure_score": 64.27,
+        "incremental_financing_pressure_score": 80.34,
+        "margin_burden_score": 0.0,
+        "turnover_heat_score": 14.08
+      },
+      "trap_score": 49.24
+    },
+    {
+      "code": "300617",
+      "name": "安靠智电",
+      "margin_date": "20261215",
+      "metrics": {
+        "business_purity_score": 50,
+        "margin_balance": null,
+        "margin_buy": null,
+        "float_market_cap": null,
+        "margin_balance_ratio": null,
+        "turnover_rate": 7.62,
+        "financing_pressure_score": 0.0,
+        "incremental_financing_pressure_score": 0.0,
+        "margin_burden_score": 0.0,
+        "turnover_heat_score": 60.96,
+        "turnover_z_score": 0.55
+      },
+      "trap_score": 29.69,
+      "trend": {
+        "available": true,
+        "down_streak": 2,
+        "return_3d_pct": -4.18,
+        "return_5d_pct": 4.76,
+        "return_8d_pct": 7.97,
+        "ma5_gap_pct": -4.07,
+        "ma10_gap_pct": 1.08,
+        "drawdown_8d_pct": -10.31,
+        "trend_penalty": 18.0,
+        "trend_label": "短线趋势走弱"
+      }
+    },
+    {
+      "code": "300738",
+      "name": "奥飞数据",
+      "margin_date": "20261215",
+      "metrics": {
+        "business_purity_score": 50,
+        "margin_balance": 1219696377.0,
+        "margin_buy": 15665687.0,
+        "float_market_cap": null,
+        "margin_balance_ratio": null,
+        "turnover_rate": 1.91,
+        "financing_pressure_score": 17.98,
+        "incremental_financing_pressure_score": 22.48,
+        "margin_burden_score": 0.0,
+        "turnover_heat_score": 15.28
+      },
+      "trap_score": 28.65
+    },
+    {
+      "code": "002126",
+      "name": "银轮股份",
+      "margin_date": "20261215",
+      "metrics": {
+        "business_purity_score": 50,
+        "margin_balance": 472807230.0,
+        "margin_buy": 29449222.0,
+        "float_market_cap": null,
+        "margin_balance_ratio": null,
+        "turnover_rate": 3.33,
+        "financing_pressure_score": 58.55,
+        "incremental_financing_pressure_score": 73.19,
+        "margin_burden_score": 0.0,
+        "turnover_heat_score": 26.64
+      },
+      "trap_score": 49.18
+    },
+    {
+      "code": "002050",
+      "name": "三花智控",
+      "margin_date": "20261215",
+      "metrics": {
+        "business_purity_score": 50,
+        "margin_balance": 4562365723.0,
+        "margin_buy": 148961503.0,
+        "float_market_cap": null,
+        "margin_balance_ratio": null,
+        "turnover_rate": 3.49,
+        "financing_pressure_score": 38.12,
+        "incremental_financing_pressure_score": 47.65,
+        "margin_burden_score": 0.0,
+        "turnover_heat_score": 27.92
+      },
+      "trap_score": 40.24
+    },
+    {
+      "code": "603075",
+      "name": "热威股份",
+      "margin_date": "20261215",
+      "metrics": {
+        "business_purity_score": 50,
+        "margin_balance": 32367042.0,
+        "margin_buy": 1613683.0,
+        "float_market_cap": null,
+        "margin_balance_ratio": null,
+        "turnover_rate": 3.19,
+        "financing_pressure_score": 51.88,
+        "incremental_financing_pressure_score": 64.86,
+        "margin_burden_score": 0.0,
+        "turnover_heat_score": 25.52
+      },
+      "trap_score": 45.95
+    },
+    {
+      "code": "603667",
+      "name": "五洲新春",
+      "margin_date": "20261215",
+      "metrics": {
+        "business_purity_score": 50,
+        "margin_balance": 1323185787.0,
+        "margin_buy": 852201166.0,
+        "float_market_cap": null,
+        "margin_balance_ratio": null,
+        "turnover_rate": 19.93,
         "financing_pressure_score": 80.0,
         "incremental_financing_pressure_score": 100.0,
         "margin_burden_score": 0.0,
@@ -16011,151 +16137,151 @@ window.__QUANT_DATA__ = {
     {
       "code": "605020",
       "name": "永和股份",
-      "margin_date": "20261214",
+      "margin_date": "20261215",
       "metrics": {
         "business_purity_score": 50,
-        "margin_balance": 340648910.0,
-        "margin_buy": 29281042.0,
+        "margin_balance": 332013236.0,
+        "margin_buy": 24581598.0,
         "float_market_cap": null,
         "margin_balance_ratio": null,
-        "turnover_rate": 1.75,
-        "financing_pressure_score": 69.79,
-        "incremental_financing_pressure_score": 87.23,
+        "turnover_rate": 1.6,
+        "financing_pressure_score": 64.82,
+        "incremental_financing_pressure_score": 81.03,
         "margin_burden_score": 0.0,
-        "turnover_heat_score": 14.0
+        "turnover_heat_score": 12.8
       },
-      "trap_score": 51.71
+      "trap_score": 49.23
     },
     {
       "code": "600160",
       "name": "巨化股份",
-      "margin_date": "20261214",
+      "margin_date": "20261215",
       "metrics": {
         "business_purity_score": 50,
-        "margin_balance": 2972442426.0,
-        "margin_buy": 232570505.0,
+        "margin_balance": 2992283840.0,
+        "margin_buy": 118643514.0,
         "float_market_cap": null,
         "margin_balance_ratio": null,
-        "turnover_rate": 1.34,
-        "financing_pressure_score": 67.06,
-        "incremental_financing_pressure_score": 83.83,
+        "turnover_rate": 1.06,
+        "financing_pressure_score": 43.72,
+        "incremental_financing_pressure_score": 54.65,
         "margin_burden_score": 0.0,
-        "turnover_heat_score": 10.72
+        "turnover_heat_score": 8.48
       },
-      "trap_score": 49.82
+      "trap_score": 38.87
     },
     {
       "code": "603379",
       "name": "三美股份",
-      "margin_date": "20261214",
+      "margin_date": "20261215",
       "metrics": {
         "business_purity_score": 50,
-        "margin_balance": 580089689.0,
-        "margin_buy": 47152133.0,
+        "margin_balance": 601536694.0,
+        "margin_buy": 63086370.0,
         "float_market_cap": null,
         "margin_balance_ratio": null,
-        "turnover_rate": 1.45,
-        "financing_pressure_score": 68.39,
-        "incremental_financing_pressure_score": 85.48,
+        "turnover_rate": 0.95,
+        "financing_pressure_score": 75.46,
+        "incremental_financing_pressure_score": 94.33,
         "margin_burden_score": 0.0,
-        "turnover_heat_score": 11.6
+        "turnover_heat_score": 7.6
       },
-      "trap_score": 50.6
+      "trap_score": 52.98
     },
     {
       "code": "600988",
       "name": "赤峰黄金",
-      "margin_date": "20261214",
+      "margin_date": "20261215",
       "metrics": {
         "business_purity_score": 50,
-        "margin_balance": 1143782118.0,
-        "margin_buy": 115162151.0,
+        "margin_balance": 1164063479.0,
+        "margin_buy": 95069602.0,
         "float_market_cap": null,
         "margin_balance_ratio": null,
-        "turnover_rate": 1.61,
-        "financing_pressure_score": 74.21,
-        "incremental_financing_pressure_score": 92.76,
+        "turnover_rate": 1.52,
+        "financing_pressure_score": 68.5,
+        "incremental_financing_pressure_score": 85.63,
         "margin_burden_score": 0.0,
-        "turnover_heat_score": 12.88
+        "turnover_heat_score": 12.16
       },
-      "trap_score": 53.47
+      "trap_score": 50.76
     },
     {
       "code": "000636",
       "name": "风华高科",
-      "margin_date": "20261214",
+      "margin_date": "20261215",
       "metrics": {
         "business_purity_score": 50,
-        "margin_balance": 2031664339.0,
-        "margin_buy": 88585565.0,
+        "margin_balance": 2017344097.0,
+        "margin_buy": 89981359.0,
         "float_market_cap": null,
         "margin_balance_ratio": null,
-        "turnover_rate": 3.82,
-        "financing_pressure_score": 46.88,
-        "incremental_financing_pressure_score": 58.6,
+        "turnover_rate": 4.23,
+        "financing_pressure_score": 47.68,
+        "incremental_financing_pressure_score": 59.6,
         "margin_burden_score": 0.0,
-        "turnover_heat_score": 30.56,
-        "turnover_z_score": -0.97
+        "turnover_heat_score": 33.84,
+        "turnover_z_score": -0.85
       },
-      "trap_score": 44.71,
+      "trap_score": 45.72,
       "trend": {
         "available": true,
-        "down_streak": 1,
-        "return_3d_pct": -2.48,
-        "return_5d_pct": -5.11,
-        "return_8d_pct": -13.65,
-        "ma5_gap_pct": -0.88,
-        "ma10_gap_pct": -4.7,
-        "drawdown_8d_pct": -5.73,
-        "trend_penalty": 14.0,
-        "trend_label": "近 5 日明显回撤"
+        "down_streak": 0,
+        "return_3d_pct": 0.47,
+        "return_5d_pct": -0.17,
+        "return_8d_pct": -4.91,
+        "ma5_gap_pct": 0.01,
+        "ma10_gap_pct": -2.51,
+        "drawdown_8d_pct": -4.28,
+        "trend_penalty": 0.0,
+        "trend_label": "趋势中性"
       }
     },
     {
       "code": "688825",
       "name": "长鑫科技",
-      "margin_date": "20261214",
+      "margin_date": "20261215",
       "metrics": {
         "business_purity_score": 50,
         "margin_balance": null,
         "margin_buy": null,
         "float_market_cap": null,
         "margin_balance_ratio": null,
-        "turnover_rate": 2.9,
+        "turnover_rate": 2.88,
         "financing_pressure_score": 0.0,
         "incremental_financing_pressure_score": 0.0,
         "margin_burden_score": 0.0,
-        "turnover_heat_score": 23.2
+        "turnover_heat_score": 23.04
       },
-      "trap_score": 22.14
+      "trap_score": 22.11
     },
     {
       "code": "600105",
       "name": "永鼎股份",
-      "margin_date": "20261214",
+      "margin_date": "20261215",
       "metrics": {
         "business_purity_score": 50,
-        "margin_balance": 1283855892.0,
-        "margin_buy": 72056209.0,
+        "margin_balance": 1294579505.0,
+        "margin_buy": 102171216.0,
         "float_market_cap": null,
         "margin_balance_ratio": null,
-        "turnover_rate": 4.68,
-        "financing_pressure_score": 55.27,
-        "incremental_financing_pressure_score": 69.08,
+        "turnover_rate": 6.97,
+        "financing_pressure_score": 67.43,
+        "incremental_financing_pressure_score": 84.28,
         "margin_burden_score": 0.0,
-        "turnover_heat_score": 37.44,
-        "turnover_z_score": -0.76
+        "turnover_heat_score": 55.76,
+        "turnover_z_score": 0.4
       },
-      "trap_score": 49.86,
+      "trap_score": 59.0,
       "trend": {
         "available": true,
         "down_streak": 0,
-        "return_3d_pct": -0.36,
-        "return_5d_pct": -1.38,
-        "return_8d_pct": -8.42,
-        "ma5_gap_pct": 0.82,
-        "ma10_gap_pct": -1.1,
-        "drawdown_8d_pct": -1.38,
+        "return_3d_pct": 4.55,
+        "return_5d_pct": 4.31,
+        "return_8d_pct": 2.06,
+        "ma5_gap_pct": 2.44,
+        "ma10_gap_pct": 1.93,
+        "drawdown_8d_pct": 0.0,
         "trend_penalty": 0.0,
         "trend_label": "趋势中性"
       }
@@ -16163,20 +16289,20 @@ window.__QUANT_DATA__ = {
     {
       "code": "300285",
       "name": "国瓷材料",
-      "margin_date": "20261214",
+      "margin_date": "20261215",
       "metrics": {
         "business_purity_score": 50,
-        "margin_balance": 2422945847.0,
-        "margin_buy": 137691142.0,
+        "margin_balance": 2409855996.0,
+        "margin_buy": 124070612.0,
         "float_market_cap": null,
         "margin_balance_ratio": null,
-        "turnover_rate": 3.63,
-        "financing_pressure_score": 55.64,
-        "incremental_financing_pressure_score": 69.55,
+        "turnover_rate": 4.11,
+        "financing_pressure_score": 52.79,
+        "incremental_financing_pressure_score": 65.99,
         "margin_burden_score": 0.0,
-        "turnover_heat_score": 29.04
+        "turnover_heat_score": 32.88
       },
-      "trap_score": 48.35
+      "trap_score": 47.83
     }
   ]
 };
