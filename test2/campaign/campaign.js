@@ -3079,10 +3079,12 @@
 	let feedInactive = false;
 	window.addEventListener("message", (event) => {
 		if (event.source !== window.parent || !event.data || event.data.type !== "game-feed-active" || typeof event.data.active !== "boolean") return;
+		pauseBtn.hidden = true;
 		feedInactive = !event.data.active;
 		if (feedInactive) {
 			keys.up = keys.down = keys.left = keys.right = false;
 			resetMobileStick();
+			render();
 		}
 	});
 
