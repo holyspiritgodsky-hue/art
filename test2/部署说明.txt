@@ -1,0 +1,50 @@
+双游戏与 AI 修改演示
+
+一、现在能做什么
+1. 双击 index.html 可以试玩原有游戏并切换。AI 修改需要先完成下面的线上部署。
+2. 在线测试时，点击“AI 修改”，输入测试口令和要求，生成后点击“试玩修改版”。
+3. 仅支持修改贞德游戏的第一关预览；修改不覆盖原游戏，也不会让其他人看到。
+4. 修改版保存在当前浏览器标签页；关闭标签页会丢失。修改版不能切换章节。
+5. 所有测试者每天合计最多调用三次，按北京时间零点重置；失败也计入。
+6. 调用时会把游戏代码和修改要求发送给 DeepSeek。请勿在要求里输入密码等隐私。
+7. 预览使用浏览器沙箱限制权限，但不等于绝对安全，只应邀请可信的人测试。
+
+二、需要准备
+- GitHub Pages 网站地址（或者已有的 HTTPS 游戏网站）。
+- Cloudflare 账号，能使用 Workers 和 D1。
+- DeepSeek API 密钥及余额。请在 DeepSeek 平台自行设置预算或余额限制。
+- Node.js。Cloudflare 或 DeepSeek 的实际费用以各自平台为准。
+
+三、配置后台
+以下命令在本文件所在文件夹的 PowerShell 中执行。首次使用 Wrangler 可能提示安装并登录 Cloudflare。
+
+1. 创建数据库：
+   npx wrangler d1 create game-demo-quota
+2. 在 wrangler.toml 中，把 REPLACE_WITH_D1_DATABASE_ID 换成上一步给出的 database_id。
+3. 确认 wrangler.toml 中的 FRONTEND_ORIGIN 是网页的完整域名，不含路径和末尾斜杠。
+   例如：https://用户名.github.io
+   如果使用自定义域名，填实际的 https://域名。
+4. 初始化数据库：
+   npx wrangler d1 execute game-demo-quota --remote --file=quota.sql
+   如果之前创建过只有 day 列的旧表，需在 D1 Console 额外执行一次：
+   ALTER TABLE daily_calls ADD COLUMN calls INTEGER NOT NULL DEFAULT 1;
+5. 分别设置 DeepSeek 密钥和自选的强测试口令：
+   npx wrangler secret put DEEPSEEK_API_KEY
+   npx wrangler secret put ACCESS_CODE
+   按提示输入；不要把密钥或口令写进网页、仓库或发给聊天助手。
+   测试口令只私下交给受邀测试者；重设口令可再次运行第二条命令。
+6. 部署后台：
+   npx wrangler deploy
+7. 打开 ai-config.js，把引号内改为上一步得到的 Worker HTTPS 地址，不带末尾斜杠。
+
+四、上传网页
+将 test2 中的文件和文件夹上传到 GitHub Pages 网站，保留目录结构。
+等待网站更新后，用网站地址打开页面，而不是本地文件地址。
+把网站地址和测试口令分别私下交给测试者。仅上传文件不会自动部署后台。
+
+五、测试与限制
+先确认页面能加载两个游戏，再确认 AI 修改按钮显示口令和输入框。
+第一次真实生成会产生 DeepSeek 费用，并占用当天一次调用。
+可以先在本地运行 node --test ai-worker.test.mjs；该测试使用模拟服务，不调用 DeepSeek。
+每天三次是调用次数限制，不是金额上限。单次输入越长，费用可能越高。
+MOON 依赖联网加载 Three.js；原有素材中缺少 earth.jpg，地球贴图尚未补齐。

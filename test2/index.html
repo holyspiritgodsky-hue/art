@@ -1,0 +1,201 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+	<meta charset="UTF-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+	<title>游戏切换演示</title>
+	<style>
+		* { box-sizing: border-box; }
+		html, body { width: 100%; height: 100%; margin: 0; overflow: hidden; background: #10131d; color: #fff; font-family: "Microsoft YaHei", sans-serif; }
+		body { display: flex; flex-direction: column; }
+		.switcher { flex: none; display: flex; align-items: center; justify-content: center; gap: 18px; min-height: 62px; padding: 6px 12px; background: #171c2a; }
+		.switcher button { width: 40px; height: 40px; border: 1px solid #53617b; border-radius: 50%; background: #293248; color: #fff; font-size: 20px; cursor: pointer; }
+		.game-info { min-width: 150px; text-align: center; }
+		.game-name { font-size: 15px; font-weight: 700; }
+		.switcher .edit-button { width: auto; height: 36px; padding: 0 12px; border-radius: 18px; font-size: 13px; white-space: nowrap; }
+		.games { position: relative; flex: 1; min-height: 0; }
+		iframe { display: block; width: 100%; height: 100%; border: 0; background: #10131d; }
+		iframe[hidden] { display: none; }
+		dialog { width: min(460px, calc(100% - 32px)); padding: 20px; border: 1px solid #53617b; border-radius: 14px; background: #171c2a; color: #fff; }
+		dialog::backdrop { background: rgba(0, 0, 0, .7); }
+		dialog h2 { margin: 0 0 14px; font-size: 18px; }
+		dialog label { display: block; margin: 12px 0 6px; font-size: 14px; }
+		dialog input, dialog textarea { width: 100%; padding: 10px; border: 1px solid #53617b; border-radius: 7px; color: #fff; background: #10131d; font: inherit; }
+		dialog textarea { height: 100px; resize: vertical; }
+		dialog .dialog-actions { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 14px; }
+		dialog button { padding: 8px 12px; border: 1px solid #53617b; border-radius: 7px; background: #293248; color: #fff; cursor: pointer; }
+		dialog button:disabled { opacity: .5; cursor: default; }
+		#aiStatus { min-height: 1.5em; margin: 10px 0 0; color: #cbd6e7; white-space: pre-wrap; overflow-wrap: anywhere; font-size: 13px; }
+		@media (max-width: 480px) { .switcher { gap: 6px; } .game-info { min-width: 0; flex: 1; } .game-name { font-size: 13px; } }
+	</style>
+</head>
+<body>
+	<nav class="switcher" aria-label="切换游戏">
+		<button id="previous" type="button" aria-label="上一个游戏">↑</button>
+		<div class="game-info" aria-live="polite">
+			<div class="game-name" id="gameName">贞德：逆转时空 · 1 / 2</div>
+		</div>
+		<button id="next" type="button" aria-label="下一个游戏">↓</button>
+		<button class="edit-button" id="editGame" type="button">AI 修改</button>
+	</nav>
+	<main class="games">
+		<iframe title="贞德：逆转时空" src="campaign/index.html"></iframe>
+		<iframe title="Crazy Moon" data-src="moon/index.html" hidden></iframe>
+		<iframe id="previewFrame" title="贞德游戏修改版" sandbox="allow-scripts" hidden></iframe>
+	</main>
+	<dialog id="aiDialog">
+		<h2>修改贞德游戏</h2>
+		<label for="accessCode">测试口令</label>
+		<input id="accessCode" type="password" autocomplete="off">
+		<label for="aiRequest">修改要求</label>
+		<textarea id="aiRequest" maxlength="2000" placeholder="例如：让敌方士兵变大"></textarea>
+		<div class="dialog-actions">
+			<button id="generate" type="button">生成修改</button>
+			<button id="playPreview" type="button" disabled>试玩修改版</button>
+			<button id="resetPreview" type="button" disabled>恢复原版</button>
+			<button id="closeDialog" type="button">关闭</button>
+		</div>
+		<p id="aiStatus" role="status" aria-live="polite">每天所有测试者共可生成三次；失败也计入次数。</p>
+	</dialog>
+	<script src="ai-config.js"></script>
+	<script>
+		const frames = Array.from(document.querySelectorAll(".games iframe:not(#previewFrame)"));
+		const names = ["贞德：逆转时空", "Crazy Moon"];
+		const previous = document.getElementById("previous");
+		const next = document.getElementById("next");
+		const previewFrame = document.getElementById("previewFrame");
+		const aiDialog = document.getElementById("aiDialog");
+		const aiStatus = document.getElementById("aiStatus");
+		const generate = document.getElementById("generate");
+		const playPreview = document.getElementById("playPreview");
+		const resetPreview = document.getElementById("resetPreview");
+		const previewKey = "game-demo-jeanne-preview";
+		let current = 0;
+		let previewSource = sessionStorage.getItem(previewKey) || "";
+		let previewShown = false;
+
+		function syncFrames() {
+			frames.forEach((frame, index) => {
+				const active = !aiDialog.open && index === current && !(index === 0 && previewShown);
+				frame.hidden = index !== current || (index === 0 && previewShown);
+				if (!frame.dataset.src) frame.contentWindow.postMessage({ type: "game-feed-active", active }, "*");
+			});
+			previewFrame.hidden = current !== 0 || !previewShown;
+			if (previewFrame.hasAttribute("srcdoc")) {
+				previewFrame.contentWindow.postMessage({ type: "game-feed-active", active: !aiDialog.open && current === 0 && previewShown }, "*");
+			}
+		}
+
+		frames.forEach(frame => frame.addEventListener("load", syncFrames));
+		previewFrame.addEventListener("load", syncFrames);
+
+		function showGame(index) {
+			current = (index + frames.length) % frames.length;
+			frames.forEach((frame, frameIndex) => {
+				if (frameIndex === current && frame.dataset.src) {
+					frame.src = frame.dataset.src;
+					delete frame.dataset.src;
+				}
+			});
+			syncFrames();
+			document.getElementById("gameName").textContent = `${names[current]} · ${current + 1} / ${frames.length}`;
+		}
+
+		[previous, next].forEach((button, index) => {
+			["keydown", "keyup"].forEach(type => {
+				button.addEventListener(type, event => {
+					if (event.code === "Space") event.preventDefault();
+				});
+			});
+			button.addEventListener("click", event => {
+				showGame(current + (index === 0 ? -1 : 1));
+				if (event.detail > 0) (current === 0 && previewShown ? previewFrame : frames[current]).focus();
+			});
+		});
+
+		function setPreviewButtons() {
+			playPreview.disabled = !previewSource;
+			resetPreview.disabled = !previewSource;
+		}
+
+		async function readFile(path) {
+			const response = await fetch(path);
+			if (!response.ok) throw new Error(`无法读取 ${path}（HTTP ${response.status}）。`);
+			return response.text();
+		}
+
+		async function showPreview() {
+			if (!previewSource) return;
+			if (!/^https?:$/.test(location.protocol)) throw new Error("请通过网站地址打开页面后再试玩修改版。");
+			const [html, heroes] = await Promise.all([readFile("campaign/index.html"), readFile("heroes.js")]);
+			const doc = new DOMParser().parseFromString(html, "text/html");
+			doc.querySelectorAll("script").forEach(script => script.remove());
+			doc.querySelectorAll("a").forEach(link => link.removeAttribute("href"));
+			const base = doc.createElement("base");
+			base.href = new URL("campaign/", location.href).href;
+			doc.head.prepend(base);
+			const policy = doc.createElement("meta");
+			policy.httpEquiv = "Content-Security-Policy";
+			policy.content = `default-src 'none'; script-src 'unsafe-inline'; style-src 'unsafe-inline' ${location.origin}; img-src ${location.origin} data:; connect-src 'none'; form-action 'none'; base-uri ${location.origin}`;
+			doc.head.prepend(policy);
+			const script = doc.createElement("script");
+			script.textContent = `(() => { const makeStore = () => { const data = new Map(); return { getItem: key => data.has(key) ? data.get(key) : null, setItem: (key, value) => data.set(key, String(value)), removeItem: key => data.delete(key) }; }; Object.defineProperty(window, "localStorage", { value: makeStore() }); Object.defineProperty(window, "sessionStorage", { value: makeStore() }); })();\n${heroes}\n${previewSource}`.replace(/<\/script/gi, "<\\/script");
+			doc.body.append(script);
+			previewFrame.srcdoc = "<!doctype html>\n" + doc.documentElement.outerHTML;
+			previewShown = true;
+			aiDialog.close();
+			showGame(0);
+		}
+
+		document.getElementById("editGame").addEventListener("click", () => {
+			aiDialog.showModal();
+			syncFrames();
+		});
+		document.getElementById("closeDialog").addEventListener("click", () => aiDialog.close());
+		aiDialog.addEventListener("close", syncFrames);
+		playPreview.addEventListener("click", async () => {
+			try { await showPreview(); }
+			catch (error) { aiStatus.textContent = error.message; }
+		});
+		resetPreview.addEventListener("click", () => {
+			sessionStorage.removeItem(previewKey);
+			previewSource = "";
+			previewShown = false;
+			previewFrame.removeAttribute("srcdoc");
+			setPreviewButtons();
+			syncFrames();
+			aiStatus.textContent = "已恢复原版。";
+		});
+		generate.addEventListener("click", async () => {
+			const code = document.getElementById("accessCode").value;
+			const request = document.getElementById("aiRequest").value.trim();
+			if (!code || !request) { aiStatus.textContent = "请输入测试口令和修改要求。"; return; }
+			if (!window.GAME_AI_API_URL) { aiStatus.textContent = "AI 后台尚未配置，请先完成部署。"; return; }
+			generate.disabled = true;
+			aiStatus.textContent = "正在生成，请稍候……";
+			try {
+				const source = previewSource || await readFile("campaign/campaign.js");
+				const endpoint = new URL("/generate", window.GAME_AI_API_URL);
+				if (endpoint.protocol !== "https:" && endpoint.hostname !== "localhost" && endpoint.hostname !== "127.0.0.1") {
+					throw new Error("AI 后台必须使用 HTTPS。");
+				}
+				const response = await fetch(endpoint, { method: "POST", headers: { "Content-Type": "application/json", "X-Access-Code": code }, body: JSON.stringify({ request, source }) });
+				const result = await response.json();
+				if (!response.ok) throw new Error(result.error || `生成失败（HTTP ${response.status}）。`);
+				if (typeof result.source !== "string" || typeof result.summary !== "string") throw new Error("后台返回的数据格式不正确。");
+				try { new Function(result.source); }
+				catch { throw new Error("生成的代码存在语法错误，未保存。本次已计入今日次数。"); }
+				sessionStorage.setItem(previewKey, result.source);
+				previewSource = result.source;
+				setPreviewButtons();
+				aiStatus.textContent = `${result.summary}\n修改只保存在当前浏览器标签页。`;
+			} catch (error) {
+				aiStatus.textContent = error.message || "生成失败，请检查网络和后台配置。";
+			} finally {
+				generate.disabled = false;
+			}
+		});
+		setPreviewButtons();
+	</script>
+</body>
+</html>

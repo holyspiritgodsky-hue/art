@@ -1,0 +1,11 @@
+name = "game-demo-ai"
+main = "ai-worker.mjs"
+compatibility_date = "2025-01-01"
+
+[vars]
+FRONTEND_ORIGIN = "https://gameart.top"
+
+[[d1_databases]]
+binding = "DB"
+database_name = "game-demo-quota"
+database_id = "537810f6-5859-4e35-a95d-ccb2535d4dac"
