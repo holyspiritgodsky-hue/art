@@ -38,12 +38,18 @@
 			inset: 0;
 		}
 
+		#app canvas {
+			touch-action: none;
+		}
+
 		#ui {
 			position: fixed;
-			top: 14px;
+			bottom: 14px;
 			left: 14px;
 			z-index: 10;
 			width: min(360px, calc(100vw - 28px));
+			max-height: calc(100vh - 28px);
+			overflow-y: auto;
 			background: rgba(5, 9, 19, 0.55);
 			border: 1px solid rgba(255, 255, 255, 0.2);
 			border-radius: 14px;
@@ -81,7 +87,7 @@
 			position: fixed;
 			top: 14px;
 			right: 14px;
-			z-index: 16;
+			z-index: 21;
 			display: flex;
 			gap: 8px;
 		}
@@ -245,7 +251,7 @@
 		@keyframes panel-in {
 			from {
 				opacity: 0;
-				transform: translateY(-8px);
+				transform: translateY(8px);
 			}
 			to {
 				opacity: 1;
@@ -255,7 +261,7 @@
 
 		@media (max-width: 680px) {
 			#ui {
-				top: 10px;
+				bottom: 10px;
 				left: 10px;
 				width: min(250px, calc(100vw - 88px));
 				padding: 10px 12px;
@@ -312,6 +318,7 @@
 		<div id="helpPanel">
 		<ul>
 			<li>移动: W / A / S / D 或方向键</li>
+			<li>触屏: 按住画面并移动手指控制方向</li>
 			<li>升降: Q / E</li>
 			<li>冲刺推进: Shift</li>
 			<li>重置月球: R</li>
@@ -347,6 +354,14 @@
 			var feedInactive = false;
 			var helpExpanded = false;
 			var mouseControl = { active: false, nx: 0, nz: 0 };
+			var controlPointerId = null;
+
+			function resetMouseControl() {
+				controlPointerId = null;
+				mouseControl.active = false;
+				mouseControl.nx = 0;
+				mouseControl.nz = 0;
+			}
 
 			function fail(message) {
 				statusEl.textContent = message;
@@ -367,9 +382,7 @@
 				if (paused) {
 					keys = {};
 					keyCodes = {};
-					mouseControl.active = false;
-					mouseControl.nx = 0;
-					mouseControl.nz = 0;
+					resetMouseControl();
 				} else {
 					clock.getDelta();
 				}
@@ -688,18 +701,14 @@ crosshair.style.display = "none";
 				window.addEventListener("blur", function () {
 					keys = {};
 					keyCodes = {};
-					mouseControl.active = false;
-					mouseControl.nx = 0;
-					mouseControl.nz = 0;
+					resetMouseControl();
 				});
 				window.addEventListener("message", function (event) {
 					if (event.source !== window.parent || !event.data || event.data.type !== "game-feed-active" || typeof event.data.active !== "boolean") return;
 					feedInactive = !event.data.active;
 					keys = {};
 					keyCodes = {};
-					mouseControl.active = false;
-					mouseControl.nx = 0;
-					mouseControl.nz = 0;
+					resetMouseControl();
 					if (!feedInactive) clock.getDelta();
 				});
 				window.addEventListener("keyup", function (ev) {
@@ -723,24 +732,26 @@ crosshair.style.display = "none";
 					mouseControl.nz = Math.max(-1, Math.min(1, nz));
 				}
 
-				renderer.domElement.addEventListener("mousedown", function (ev) {
-					if (ev.button !== 0) return;
+				renderer.domElement.addEventListener("pointerdown", function (ev) {
+					if (ev.button !== 0 || paused || feedInactive || controlPointerId !== null) return;
 					ev.preventDefault();
+					controlPointerId = ev.pointerId;
+					renderer.domElement.setPointerCapture(ev.pointerId);
 					mouseControl.active = true;
 					updateMouseControlFromEvent(ev);
 				}, { passive: false });
 
-				renderer.domElement.addEventListener("mousemove", function (ev) {
-					if (!mouseControl.active) return;
+				renderer.domElement.addEventListener("pointermove", function (ev) {
+					if (!mouseControl.active || ev.pointerId !== controlPointerId) return;
 					updateMouseControlFromEvent(ev);
 				});
 
-				window.addEventListener("mouseup", function (ev) {
-					if (ev.button !== 0) return;
-					mouseControl.active = false;
-					mouseControl.nx = 0;
-					mouseControl.nz = 0;
-				});
+				function releaseControl(ev) {
+					if (ev.pointerId !== controlPointerId) return;
+					resetMouseControl();
+				}
+				window.addEventListener("pointerup", releaseControl);
+				window.addEventListener("pointercancel", releaseControl);
 
 				var missionTargets = ["地球", "火星", "木星"];
 				var mission = { stage: 0, completed: false };
