@@ -3157,7 +3157,6 @@
 				return;
 			}
 		}
-		if (isMobileUI && event.pointerType !== "mouse") return;
 		const point = worldFromClient(event.clientX, event.clientY);
 		state.moveTarget = {
 			x: clamp(point.x, 0, state.worldW),
