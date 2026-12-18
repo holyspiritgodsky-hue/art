@@ -104,6 +104,10 @@
 			text-decoration: none;
 		}
 
+		#pauseButton[hidden] {
+			display: none;
+		}
+
 		#earthLinkButton {
 			background: linear-gradient(135deg, #ffd166, #ff9f1c);
 			border-color: rgba(255, 245, 214, 0.95);
@@ -705,6 +709,7 @@ crosshair.style.display = "none";
 				});
 				window.addEventListener("message", function (event) {
 					if (event.source !== window.parent || !event.data || event.data.type !== "game-feed-active" || typeof event.data.active !== "boolean") return;
+					pauseButtonEl.hidden = true;
 					feedInactive = !event.data.active;
 					keys = {};
 					keyCodes = {};
