@@ -1618,6 +1618,35 @@
         }
       ],
       "outcome": null
+    },
+    {
+      "prediction_at": "2026-12-21T08:57:58+08:00",
+      "trading_date": "2026-12-21",
+      "market_date": "2026-12-18",
+      "mode": "live_forecast",
+      "ranked_sectors": [
+        "通信",
+        "机械设备",
+        "医药生物"
+      ],
+      "ranked_sector_details": [
+        {
+          "name": "通信",
+          "score": 93.5,
+          "up_probability": null
+        },
+        {
+          "name": "机械设备",
+          "score": 86.0,
+          "up_probability": null
+        },
+        {
+          "name": "医药生物",
+          "score": 73.7,
+          "up_probability": null
+        }
+      ],
+      "outcome": null
     }
   ],
   "backtests": [
