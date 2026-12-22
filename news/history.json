@@ -1671,6 +1671,35 @@
         }
       ],
       "outcome": null
+    },
+    {
+      "prediction_at": "2026-12-22T08:49:27+08:00",
+      "trading_date": "2026-12-22",
+      "market_date": "2026-12-21",
+      "mode": "live_forecast",
+      "ranked_sectors": [
+        "医药生物",
+        "国防军工",
+        "机械设备"
+      ],
+      "ranked_sector_details": [
+        {
+          "name": "医药生物",
+          "score": 88.7,
+          "up_probability": null
+        },
+        {
+          "name": "国防军工",
+          "score": 87.1,
+          "up_probability": null
+        },
+        {
+          "name": "机械设备",
+          "score": 82.3,
+          "up_probability": null
+        }
+      ],
+      "outcome": null
     }
   ],
   "backtests": [
