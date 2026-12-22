@@ -1670,7 +1670,31 @@
           "up_probability": null
         }
       ],
-      "outcome": null
+      "outcome": {
+        "reviewed_at": "2026-12-22T15:48:17+08:00",
+        "top1_sector": "通信",
+        "top1_close_change_pct": 0.8037,
+        "top1_correct": true,
+        "top3_up_count": 3,
+        "ranked_sector_results": [
+          {
+            "name": "通信",
+            "close_change_pct": 0.8037,
+            "up": true
+          },
+          {
+            "name": "机械设备",
+            "close_change_pct": 1.6999,
+            "up": true
+          },
+          {
+            "name": "医药生物",
+            "close_change_pct": 1.6135,
+            "up": true
+          }
+        ],
+        "basis": "按预测行业指数预测日收盘价是否高于前一交易日收盘价判定；不代表个股或实际交易收益。"
+      }
     },
     {
       "prediction_at": "2026-12-22T08:49:27+08:00",
