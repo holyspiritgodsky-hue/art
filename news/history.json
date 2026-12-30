@@ -1854,6 +1854,35 @@
         ],
         "basis": "按预测行业指数预测日收盘价是否高于前一交易日收盘价判定；不代表个股或实际交易收益。"
       }
+    },
+    {
+      "prediction_at": "2026-12-30T08:50:43+08:00",
+      "trading_date": "2026-12-30",
+      "market_date": "2026-12-29",
+      "mode": "live_forecast",
+      "ranked_sectors": [
+        "煤炭",
+        "公用事业",
+        "家用电器"
+      ],
+      "ranked_sector_details": [
+        {
+          "name": "煤炭",
+          "score": 86.6,
+          "up_probability": null
+        },
+        {
+          "name": "公用事业",
+          "score": 78.2,
+          "up_probability": null
+        },
+        {
+          "name": "家用电器",
+          "score": 75.0,
+          "up_probability": null
+        }
+      ],
+      "outcome": null
     }
   ],
   "backtests": [
