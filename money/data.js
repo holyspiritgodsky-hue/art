@@ -1,14 +1,14 @@
 window.__QUANT_DATA__ = {
-  "generated_at": "2027-01-01T17:38:37+08:00",
+  "generated_at": "2027-01-02T17:38:55+08:00",
   "data_freshness": {
     "warning_target_date": "2027-01-04",
-    "spot_snapshot_at": "2027-01-01T17:38:37+08:00",
+    "spot_snapshot_at": "2027-01-02T17:38:55+08:00",
     "margin_data_as_of": "20261231",
     "margin_data_dates_by_market": {
       "szse": "20261230",
       "sse": "20261231"
     },
-    "market_phase": "post_close"
+    "market_phase": "weekend"
   },
   "run_source": "manual",
   "whitelist_size": 125,
